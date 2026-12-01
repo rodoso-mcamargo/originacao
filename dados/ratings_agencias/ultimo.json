@@ -1,16 +1,16 @@
 {
  "data_referencia": "2026-12-01",
- "gerado_em": "2026-12-01T00:52:18-03:00",
+ "gerado_em": "2026-12-01T08:18:31-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 19
+   "fitch": 17
   },
   "por_acao": {
-   "afirmacao": 11,
+   "afirmacao": 10,
    "perspectiva_positiva": 1,
    "rebaixamento": 2,
-   "relatorio": 5
+   "relatorio": 4
   },
   "base_total": 95,
   "base_por_agencia": {
@@ -106,11 +106,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 19,
-    "validos": 19,
-    "novos_na_base": 6,
+    "lidos": 17,
+    "validos": 17,
+    "novos_na_base": 0,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 480,
+     "fora_do_brasil_e_fora_do_universo": 482,
      "slug_sem_data": 1
     },
     "erros": [],
@@ -133,23 +133,6 @@
      "codigos": "CLIS11;CLIS13",
      "tipo_match": "fuzzy",
      "score": 93.3
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-11-25",
-   "entidade": "UNIDAS LOCACOES E SERVICOS S A",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/corporate-finance/unidas-locacoes-e-servicos-s-a-25-11-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "UNIDAS LOCACOES E SERVICOS S.A.",
-     "codigos": "CRA02300VBT;OVSAA3;OVSAA8;OVSAA9;OVSAB0;OVSAB1",
-     "tipo_match": "exato",
-     "score": 100
     }
    ]
   }
