@@ -1,28 +1,28 @@
 {
  "fonte": "CVM dados abertos - oferta-distrib (Res. 160)",
  "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
- "data_referencia": "2026-11-28",
- "gerado_em": "2026-11-28T03:40:49+00:00",
+ "data_referencia": "2026-12-01",
+ "gerado_em": "2026-12-01T10:20:31+00:00",
  "janela_meses": 24,
- "ofertas_na_janela": 2429,
+ "ofertas_na_janela": 2427,
  "por_tipo": {
-  "CRA": 257,
-  "CRI": 1082,
-  "DEBENTURE": 1090
+  "CRA": 256,
+  "CRI": 1080,
+  "DEBENTURE": 1091
  },
  "no_universo": 600,
- "volume_debentures_janela": 745155847699.95,
+ "volume_debentures_janela": 744388482954.95,
  "diagnostico": {
-  "lidos": 15319,
+  "lidos": 15350,
   "gravados": {
-   "base": 2554,
-   "novas_ou_alteradas": 12,
-   "primario_vs_secundario": 1264,
+   "base": 2563,
+   "novas_ou_alteradas": 26,
+   "primario_vs_secundario": 1265,
    "pvs_com_diferenca": 119
   },
   "descartados": {
-   "outro_valor_mobiliario": 10736,
-   "fora_janela_24m": 2154
+   "outro_valor_mobiliario": 10758,
+   "fora_janela_24m": 2165
   },
   "erros": {},
   "fonte": {
@@ -30,8 +30,8 @@
    "status_head": 200,
    "origem": "download",
    "status": 200,
-   "bytes": 5787013,
-   "last_modified": "Fri, 27 Nov 2026 05:00:57 GMT"
+   "bytes": 5793585,
+   "last_modified": "Tue, 01 Dec 2026 07:45:15 GMT"
   }
  }
 }
