@@ -1,0 +1,84 @@
+{
+ "data": "2026-11-30",
+ "n": 6,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "B3 SA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms b3 sa at bb aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/fitch-affirms-b3-sa-at-bb-aaa-bra-outlook-stable-30-11-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "REGULATORY REVIEW COULD STRENGTHEN POWER DISTRIBUTORS CASH FLOW",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "regulatory review could strengthen power distributors cash flow",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/regulatory-review-could-strengthen-power-distributors-cash-flow-30-11-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "RATING OF SUNO PROJETOS MADUROS 1ST",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": "debentures",
+   "titulo": "fitch affirms rating of suno projetos maduros 1st debentures issuance outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-rating-of-suno-projetos-maduros-1st-debentures-issuance-outlook-stable-30-11-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "BRAZILIAN LOCAL REGIONAL GOVERNMENTS PEER CREDIT ANALYSIS 2025",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "brazilian local regional governments peer credit analysis 2025",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/brazilian-local-regional-governments-peer-credit-analysis-2025-30-11-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "BRAZILIAN LRGS PEER CREDIT ANALYSIS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch publishes brazilian lrgs peer credit analysis",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-publishes-brazilian-lrgs-peer-credit-analysis-30-11-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-11-30",
+   "entidade": "B3",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms b3 ratings at bb aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/fitch-affirms-b3-ratings-at-bb-aaa-bra-outlook-stable-30-11-2026"
+  }
+ ]
+}

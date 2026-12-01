@@ -1,38 +1,37 @@
 {
- "data_referencia": "2026-11-28",
- "gerado_em": "2026-11-28T01:23:08-03:00",
+ "data_referencia": "2026-12-01",
+ "gerado_em": "2026-12-01T00:52:18-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 15
+   "fitch": 19
   },
   "por_acao": {
-   "afirmacao": 8,
-   "em_revisao": 1,
+   "afirmacao": 11,
    "perspectiva_positiva": 1,
    "rebaixamento": 2,
-   "relatorio": 3
+   "relatorio": 5
   },
-  "base_total": 89,
+  "base_total": 95,
   "base_por_agencia": {
-   "fitch": 87,
+   "fitch": 93,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 30,
+   "afirmacao": 33,
    "atribuicao": 12,
    "elevacao": 5,
    "em_revisao": 3,
    "perspectiva_negativa": 1,
    "perspectiva_positiva": 2,
    "rebaixamento": 7,
-   "relatorio": 26,
+   "relatorio": 29,
    "retirada": 3
   },
   "universo_linhas": 16
  },
  "diagnostico": {
-  "universo_nomes": 465,
+  "universo_nomes": 462,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -107,11 +106,12 @@
       "urls_research": 500
      }
     ],
-    "lidos": 15,
-    "validos": 15,
-    "novos_na_base": 0,
+    "lidos": 19,
+    "validos": 19,
+    "novos_na_base": 6,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 485
+     "fora_do_brasil_e_fora_do_universo": 480,
+     "slug_sem_data": 1
     },
     "erros": [],
     "fonte": "fitchratings.com"
