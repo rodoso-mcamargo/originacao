@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-01",
+ "n": 7,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "VOTORANTIM CIMENTOS",
+   "escala": "internacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms votorantim cimentos at bbb outlook stable",
+   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-votorantim-cimentos-at-bbb-outlook-stable-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "TAESA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms taesa ratings outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-taesa-ratings-outlook-stable-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "VOTORANTIM CIMENTOS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms votorantim cimentos at bbb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-votorantim-cimentos-at-bbb-outlook-stable-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "VOTORANTIM",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms votorantim idrs at bbb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-votorantim-idrs-at-bbb-outlook-stable-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "VIA MOBILIDADE LINES 5 17S",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch assigns aaa bra to via mobilidade lines 5 17s debentures",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-assigns-aaa-bra-to-via-mobilidade-lines-5-17s-debentures-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "OPEAS 488TH CRI ISSUANCE ASSAI RISK",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "cri",
+   "titulo": "fitch affirms aaasf bra rating on opeas 488th cri issuance assai risk",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-affirms-aaasf-bra-rating-on-opeas-488th-cri-issuance-assai-risk-01-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-01",
+   "entidade": "TO DSF BRA WITHDRAWS",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "fidc",
+   "titulo": "fitch downgrades to dsf bra withdraws ratings of fidc infras mezzanine quota",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-downgrades-to-dsf-bra-withdraws-ratings-of-fidc-infras-mezzanine-quota-01-12-2026"
+  }
+ ]
+}
