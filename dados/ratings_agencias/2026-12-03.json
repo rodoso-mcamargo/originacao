@@ -1,7 +1,20 @@
 {
  "data": "2026-12-03",
- "n": 1,
+ "n": 4,
  "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-03",
+   "entidade": "RATING A BRA OF OBA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms rating a bra of oba outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-rating-a-bra-of-oba-outlook-stable-03-12-2026"
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-03",
@@ -14,6 +27,32 @@
    "instrumento": null,
    "titulo": "nrac tax reform water utilities",
    "url": "https://www.fitchratings.com/research/pt/corporate-finance/nrac-tax-reform-water-utilities-03-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-03",
+   "entidade": "LATIN AMERICA LOCAL REGIONAL GOVERNMENTS SECTOR",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "latin america local regional governments sector outlook 2027",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/latin-america-local-regional-governments-sector-outlook-2027-03-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-03",
+   "entidade": "LATIN AMERICAN LRGS SECTOR",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "latin american lrgs sector outlook",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/latin-american-lrgs-sector-outlook-03-12-2026"
   }
  ]
 }
