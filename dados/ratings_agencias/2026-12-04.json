@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-04",
+ "n": 4,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-04",
+   "entidade": "BRADESCO",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms bradesco at bb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-bradesco-at-bb-outlook-stable-04-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-04",
+   "entidade": "BTG PACTUAL BTGH",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms btg pactual btgh idrs at bb idrs outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-btg-pactual-btgh-idrs-at-bb-idrs-outlook-stable-04-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-04",
+   "entidade": "ITAU UNIBANCO HOLDING SA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms itau unibanco holding sa idrs at bb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-itau-unibanco-holding-sa-idrs-at-bb-outlook-stable-04-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-04",
+   "entidade": "RATING ACTIONS ON SENIOR MEZZANINE QUOTAS OF FACTA INSS CB FIDC",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "fidc",
+   "titulo": "fitch takes rating actions on senior mezzanine quotas of facta inss cb fidc",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-takes-rating-actions-on-senior-mezzanine-quotas-of-facta-inss-cb-fidc-04-12-2026"
+  }
+ ]
+}

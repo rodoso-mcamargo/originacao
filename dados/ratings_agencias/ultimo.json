@@ -1,39 +1,39 @@
 {
  "data_referencia": "2026-12-04",
- "gerado_em": "2026-12-04T08:21:05-03:00",
+ "gerado_em": "2026-12-04T18:30:02-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 18
+   "fitch": 15
   },
   "por_acao": {
-   "afirmacao": 8,
-   "atribuicao": 2,
+   "afirmacao": 6,
+   "atribuicao": 1,
    "perspectiva_negativa": 1,
    "perspectiva_positiva": 1,
-   "rebaixamento": 2,
-   "relatorio": 4
+   "rebaixamento": 1,
+   "relatorio": 5
   },
-  "base_total": 113,
+  "base_total": 117,
   "base_por_agencia": {
-   "fitch": 111,
+   "fitch": 115,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 41,
+   "afirmacao": 44,
    "atribuicao": 14,
    "elevacao": 5,
    "em_revisao": 3,
    "perspectiva_negativa": 2,
    "perspectiva_positiva": 3,
    "rebaixamento": 9,
-   "relatorio": 33,
+   "relatorio": 34,
    "retirada": 3
   },
   "universo_linhas": 21
  },
  "diagnostico": {
-  "universo_nomes": 462,
+  "universo_nomes": 472,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -108,11 +108,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 18,
-    "validos": 18,
-    "novos_na_base": 0,
+    "lidos": 15,
+    "validos": 15,
+    "novos_na_base": 4,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 481,
+     "fora_do_brasil_e_fora_do_universo": 484,
      "slug_sem_data": 1
     },
     "erros": [],
@@ -135,74 +135,6 @@
      "codigos": "TOTS16;TOTS17",
      "tipo_match": "exato",
      "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-01",
-   "entidade": "VOTORANTIM",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-votorantim-idrs-at-bbb-outlook-stable-01-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "VOTORANTIM CIMENTOS S/A",
-     "codigos": "VEBMA6;VEBMA8;VEBMA9;VEBMB0",
-     "tipo_match": "fuzzy",
-     "score": 100.0
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-01",
-   "entidade": "VOTORANTIM CIMENTOS",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-votorantim-cimentos-at-bbb-outlook-stable-01-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "VOTORANTIM CIMENTOS S/A",
-     "codigos": "VEBMA6;VEBMA8;VEBMA9;VEBMB0",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-01",
-   "entidade": "VOTORANTIM CIMENTOS",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-votorantim-cimentos-at-bbb-outlook-stable-01-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "VOTORANTIM CIMENTOS S/A",
-     "codigos": "VEBMA6;VEBMA8;VEBMA9;VEBMB0",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-01",
-   "entidade": "OPEAS 488TH CRI ISSUANCE ASSAI RISK",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-affirms-aaasf-bra-rating-on-opeas-488th-cri-issuance-assai-risk-01-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "Assai",
-     "codigos": "23F2455020",
-     "tipo_match": "fuzzy",
-     "score": 100.0
     }
    ]
   }
