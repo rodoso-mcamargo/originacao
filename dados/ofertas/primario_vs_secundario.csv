@@ -1,10 +1,5 @@
 numero_requerimento,data_oferta,cnpj_emissor,emissor,emissao,codigo_primario,familia,remuneracao_primario,taxa_primario,vencimento,duration_ref_anos,duration_ref_fonte,codigo_secundario,duration_secundario_anos,taxa_secundario,data_taxa_secundario,diferenca_bps,diferenca_pct_cdi,observacao
-18496,2024-12-12,42276907000128,VLI Multimodal S.A.,6,VLIM16,IPCA,"IPCA + 6,867%",6.867,2034-11-15,5.555,duration_anbima,VLIM17,5.834,,,,,falta taxa do secundario na data da oferta
-18496,2024-12-12,42276907000128,VLI Multimodal S.A.,6,VLIM26,IPCA,"IPCA + 6,7166%",6.7166,2036-11-15,6.729,duration_anbima,VLIM27,7.198,,,,,falta taxa do secundario na data da oferta
-18528,2024-12-13,61190096000192,EUROFARMA LABORATÓRIOS S.A.,9,EUFA19,DI_SPREAD,"DI + 0,95%",0.95,2031-12-16,2.952,duration_anbima,EUFA17,2.606,,,,,falta taxa do secundario na data da oferta
 18537,2024-12-04,49947676000186,CREDITCORP SECURITIZADORA S.A.,7,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
-18546,2024-12-17,15139629000194,CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA,19,CEEBA9,PRE,"12,776% a.a.",12.776,2030-12-10,5.98,prazo_ate_vencimento,CEEBD1,4.353,,,,,falta taxa do secundario na data da oferta
-18551,2024-12-06,13270520000166,KORA SAUDE PARTICIPACOES S.A.,2,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 18560,2024-12-09,58070452000120,IGUA SERGIPE S.A.,2,ISPE12,DI_SPREAD,"DI + 2,5%",2.5,2029-06-01,2.138,duration_anbima,ISPE13,2.137,,,,,falta taxa do secundario na data da oferta
 18569,2024-12-10,16670085000155,LOCALIZA RENT A CAR SA,40,RENTD0,DI_SPREAD,"DI + 1,55%",1.55,2030-12-10,2.65,duration_anbima,RENTD9,2.697,,,,,falta taxa do secundario na data da oferta
 18604,2024-12-19,04895728000180,EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.,8,EQPA18,IPCA,"IPCA + 7,7477%",7.7477,2036-12-15,6.101,duration_anbima,EQPA19,6.458,,,,,falta taxa do secundario na data da oferta
@@ -1220,7 +1215,7 @@ numero_requerimento,data_oferta,cnpj_emissor,emissor,emissao,codigo_primario,fam
 28304,2026-10-15,33839910000111,VIVARA PARTICIPAÇÕES S.A.,2,VIVA12,DI_SPREAD,"DI + 0,65%",0.65,2031-10-15,5.0,prazo_ate_vencimento,VIVA11,2.593,0.6602,2026-10-15,-1.0,,
 28319,2026-10-16,40215276000101,MEZ 6 ENERGIA S.A.,2,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28337,2026-10-21,45242914000105,C&A MODAS S.A.,5,CEAB15,DI_SPREAD,"DI + 0,8%",0.8,2029-10-15,2.98,prazo_ate_vencimento,CEAB14,1.594,0.9495,2026-10-21,-14.9,,
-28346,2026-10-15,06347409000165,SBF COMÉRCIO DE PRODUTOS ESPORTIVOS S.A.,6,,,,,,,,,,,,,,emissao nao encontrada no SND (CNPJ + numero da emissao)
+28346,2026-12-03,06347409000165,SBF COMÉRCIO DE PRODUTOS ESPORTIVOS S.A.,6,,,,,,,,,,,,,,emissao nao encontrada no SND (CNPJ + numero da emissao)
 28347,2026-10-21,33113309000147,VALID SOLUÇÕES S.A.,12,VLIDA2,DI_SPREAD,"DI + 1,25%",1.25,2031-10-20,5.0,prazo_ate_vencimento,VLIDB1,3.447,1.7409,2026-10-21,-49.1,,
 28348,2026-10-22,53462483000102,360 ENERGY SOLAR BRASIL S.A.,2,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28384,2026-10-23,61974189000108,GLOBAL INFRA TELECOM - GIT S.A.,2,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
@@ -1255,9 +1250,9 @@ numero_requerimento,data_oferta,cnpj_emissor,emissor,emissao,codigo_primario,fam
 28828,2026-12-01,61220052000168,EPR INFRAESTRUTURA 2 S.A,1,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28833,2026-11-30,08623970000155,REVITA ENGENHARIA S.A.,2,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28843,2026-11-26,09296295000160,AZUL LINHAS AEREAS BRASILEIRAS S.A.,13,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
-28853,2026-11-30,42580092000176,COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A,1,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
+28853,2026-12-03,42580092000176,COMPANHIA BRASILEIRA DE DISTRIBUICAO AUTOMOTIVA S.A,1,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28860,2026-11-27,47508411000156,COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO,21,PCARB1,DI_SPREAD,"DI + 2,5%",2.5,2028-11-10,1.95,prazo_ate_vencimento,,,,,,,sem papel do mesmo emissor e indexador no secundario
-28862,2026-11-27,21314559000166,MOVIDA PARTICIPAÇÕES S.A.,30,,,,,,,,,,,,,,emissao nao encontrada no SND (CNPJ + numero da emissao)
+28862,2026-12-03,21314559000166,MOVIDA PARTICIPAÇÕES S.A.,30,,,,,,,,,,,,,,emissao nao encontrada no SND (CNPJ + numero da emissao)
 28881,2026-12-01,34622881000102,WINITY S.A.,3,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28883,2026-11-30,48194615000122,USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO I S.A,1,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
 28885,2026-11-30,48194529000110,USINA DE ENERGIA FOTOVOLTAICA PEDRO LEOPOLDO 2 S.A,1,,,,,,,,,,,,,,emissor fora do universo do painel (sem linhas em dados/snd/caracteristicas.csv)
