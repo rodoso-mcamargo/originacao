@@ -4,28 +4,30 @@
   2025,
   2026
  ],
- "gerado_em": "2026-11-05T18:27:09+00:00",
- "codigos_universo": 334,
- "codigos_com_emissao": 111,
- "relatorios_execucao": 161,
- "relatorios_base": 162,
+ "gerado_em": "2026-12-05T19:07:34+00:00",
+ "codigos_universo": 315,
+ "codigos_com_emissao": 104,
+ "relatorios_execucao": 145,
+ "relatorios_base": 166,
  "por_agente": {
-  "Oliveira Trust": 20,
-  "Pentágono": 40,
-  "Vórtx": 101
+  "Oliveira Trust": 19,
+  "Pentágono": 30,
+  "Vórtx": 96
  },
- "com_flag_alerta": 161,
- "com_flag_sem_negacao": 107,
- "requisicoes": 587,
+ "com_flag_alerta": 143,
+ "com_flag_sem_negacao": 92,
+ "requisicoes": 553,
  "diagnostico": {
   "lidos": {
-   "oliveira_trust": 1278,
+   "oliveira_trust": 1277,
    "pentagono": 325,
-   "vortx_buscas": 334,
-   "vortx_relatorios": 224
+   "vortx_buscas": 315,
+   "vortx_relatorios": 210
   },
-  "gravados": 161,
+  "gravados": 145,
   "descartados": {},
-  "erros": {}
+  "erros": {
+   "arquivo Oliveira Trust Relatório Anual 2025": "sem resposta: https://services-ft.oliveiratrust.com.br/app/v1/titulos/documentos/download?uid[]=c20bf442-96e3-4a3b-bbd5-ed58a03e9860"
+  }
  }
 }
