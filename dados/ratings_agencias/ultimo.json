@@ -1,22 +1,22 @@
 {
- "data_referencia": "2026-12-04",
- "gerado_em": "2026-12-04T18:30:02-03:00",
+ "data_referencia": "2026-12-05",
+ "gerado_em": "2026-12-05T00:55:57-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 15
+   "fitch": 16
   },
   "por_acao": {
    "afirmacao": 6,
    "atribuicao": 1,
    "perspectiva_negativa": 1,
    "perspectiva_positiva": 1,
-   "rebaixamento": 1,
+   "rebaixamento": 2,
    "relatorio": 5
   },
-  "base_total": 117,
+  "base_total": 118,
   "base_por_agencia": {
-   "fitch": 115,
+   "fitch": 116,
    "sp": 2
   },
   "base_por_acao": {
@@ -26,7 +26,7 @@
    "em_revisao": 3,
    "perspectiva_negativa": 2,
    "perspectiva_positiva": 3,
-   "rebaixamento": 9,
+   "rebaixamento": 10,
    "relatorio": 34,
    "retirada": 3
   },
@@ -108,11 +108,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 15,
-    "validos": 15,
-    "novos_na_base": 4,
+    "lidos": 16,
+    "validos": 16,
+    "novos_na_base": 1,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 484,
+     "fora_do_brasil_e_fora_do_universo": 483,
      "slug_sem_data": 1
     },
     "erros": [],

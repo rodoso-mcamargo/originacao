@@ -1,6 +1,6 @@
 {
  "data": "2026-12-04",
- "n": 4,
+ "n": 5,
  "acoes": [
   {
    "agencia": "fitch",
@@ -40,6 +40,19 @@
    "instrumento": null,
    "titulo": "fitch affirms itau unibanco holding sa idrs at bb outlook stable",
    "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-itau-unibanco-holding-sa-idrs-at-bb-outlook-stable-04-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-04",
+   "entidade": "BANCO DO BRASIL",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch downgrades banco do brasil vr to bb affirms idrs at bb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-downgrades-banco-do-brasil-vr-to-bb-affirms-idrs-at-bb-outlook-stable-04-12-2026"
   },
   {
    "agencia": "fitch",
