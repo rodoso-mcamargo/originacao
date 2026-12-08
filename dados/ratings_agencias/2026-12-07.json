@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-07",
+ "n": 4,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-07",
+   "entidade": "VIBRA FIRST TIME BBB",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch assigns vibra first time bbb idrs outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-assigns-vibra-first-time-bbb-idrs-outlook-stable-07-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-07",
+   "entidade": "AT AAA BRA SANTO ANTONIOS 1ST",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": "debentures",
+   "titulo": "fitch affirms at aaa bra santo antonios 1st debentures issuance outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-at-aaa-bra-santo-antonios-1st-debentures-issuance-outlook-stable-07-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-07",
+   "entidade": "RATING AA EXP BRA",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch assigns rating aa exp bra to proposed winity sas 3rd debentures issuance",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-assigns-rating-aa-exp-bra-to-proposed-winity-sas-3rd-debentures-issuance-07-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-07",
+   "entidade": "WINITYS PROPOSED 3RD ISSUANCE WILL NOT AFFECT",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "winitys proposed 3rd issuance will not affect rating of 2nd issuance",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/winitys-proposed-3rd-issuance-will-not-affect-rating-of-2nd-issuance-07-12-2026"
+  }
+ ]
+}
