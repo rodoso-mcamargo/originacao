@@ -1,0 +1,110 @@
+{
+ "data": "2026-12-08",
+ "n": 8,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "MRS LOGISTICA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms mrs logistica ratings at bb aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-mrs-logistica-ratings-at-bb-aaa-bra-outlook-stable-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "SUZANO",
+   "escala": "internacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "positiva",
+   "instrumento": null,
+   "titulo": "fitch affirms suzano idr at bbb outlook positive",
+   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-suzano-idr-at-bbb-outlook-positive-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "MRS LOGISTICA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms mrs logistica ratings at bb aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-mrs-logistica-ratings-at-bb-aaa-bra-outlook-stable-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "SBF",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms sbf ratings at aa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-sbf-ratings-at-aa-bra-outlook-stable-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "SUZANO",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "positiva",
+   "instrumento": null,
+   "titulo": "fitch affirms suzano idr at bbb outlook positive",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-suzano-idr-at-bbb-outlook-positive-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "BESS TO REDUCE CURTAILMENT INCREASE GENERATORS COSTS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "bess to reduce curtailment increase generators costs",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/bess-to-reduce-curtailment-increase-generators-costs-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "BRAZILS FINANCIAL INSTITUTIONS LIQUIDATION WAVE HIGHLIGHTS SPECIFIC WEAKNESSES",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "brazils financial institutions liquidation wave highlights specific weaknesses",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/brazils-financial-institutions-liquidation-wave-highlights-specific-weaknesses-08-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-08",
+   "entidade": "EFI",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "efi rating report 2026",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/efi-rating-report-2026-08-12-2026"
+  }
+ ]
+}
