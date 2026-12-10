@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-09",
+ "n": 2,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-09",
+   "entidade": "ACQUISITION OF QUANTUM ASSETS DOES NOT PRESSURE VERENE SUBHOLDING",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "acquisition of quantum assets does not pressure verene subholding rating",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/acquisition-of-quantum-assets-does-not-pressure-verene-subholding-rating-09-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-09",
+   "entidade": "WITHDRAWS AA BRA",
+   "escala": "nacional",
+   "acao": "retirada",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch affirms withdraws aa bra rating for sulgas",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-withdraws-aa-bra-rating-for-sulgas-09-12-2026"
+  }
+ ]
+}

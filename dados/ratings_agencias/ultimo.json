@@ -1,20 +1,21 @@
 {
- "data_referencia": "2026-12-09",
- "gerado_em": "2026-12-09T04:15:55-03:00",
+ "data_referencia": "2026-12-10",
+ "gerado_em": "2026-12-10T01:10:19-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 17
+   "fitch": 15
   },
   "por_acao": {
-   "afirmacao": 9,
+   "afirmacao": 6,
    "atribuicao": 2,
    "rebaixamento": 1,
-   "relatorio": 5
+   "relatorio": 5,
+   "retirada": 1
   },
-  "base_total": 130,
+  "base_total": 132,
   "base_por_agencia": {
-   "fitch": 128,
+   "fitch": 130,
    "sp": 2
   },
   "base_por_acao": {
@@ -25,13 +26,13 @@
    "perspectiva_negativa": 2,
    "perspectiva_positiva": 3,
    "rebaixamento": 10,
-   "relatorio": 38,
-   "retirada": 3
+   "relatorio": 39,
+   "retirada": 4
   },
-  "universo_linhas": 26
+  "universo_linhas": 27
  },
  "diagnostico": {
-  "universo_nomes": 471,
+  "universo_nomes": 470,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -106,11 +107,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 17,
-    "validos": 17,
-    "novos_na_base": 0,
+    "lidos": 15,
+    "validos": 15,
+    "novos_na_base": 2,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 482,
+     "fora_do_brasil_e_fora_do_universo": 484,
      "slug_sem_data": 1
     },
     "erros": [],
@@ -119,6 +120,23 @@
   }
  },
  "acoes_casadas_no_run": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-09",
+   "entidade": "ACQUISITION OF QUANTUM ASSETS DOES NOT PRESSURE VERENE SUBHOLDING",
+   "acao": "relatorio",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/acquisition-of-quantum-assets-does-not-pressure-verene-subholding-rating-09-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "QUANTUM PARTICIPACOES S.A.",
+     "codigos": "QUNT11",
+     "tipo_match": "fuzzy",
+     "score": 100.0
+    }
+   ]
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-08",
