@@ -2,17 +2,17 @@
  "fonte": "SND - debentures.com.br (ANBIMA/B3)",
  "urls": {
   "caracteristicas": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?Ativo=",
-  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=10/12/2026&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
+  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=11/12/2026&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
  },
- "data_referencia": "2026-12-10",
- "gerado_em": "2026-12-10T00:17:26+00:00",
+ "data_referencia": "2026-12-11",
+ "gerado_em": "2026-12-11T02:49:19+00:00",
  "fonte_gerado_em": {
-  "caracteristicas": "2026-12-09T21:16:55",
-  "agenda": "2026-12-09T21:17:02"
+  "caracteristicas": "2026-12-10T23:48:53",
+  "agenda": "2026-12-10T23:48:58"
  },
- "universo_codigos": 1259,
+ "universo_codigos": 1258,
  "universo_cnpjs": 378,
- "emissores_com_vencimento_24m": 296,
+ "emissores_com_vencimento_24m": 298,
  "top10_vencimento_24m": [
   {
    "cnpj_emissor": "06047087000139",
@@ -43,13 +43,6 @@
    "saldo_estimado": false
   },
   {
-   "cnpj_emissor": "00389481000179",
-   "emissor": "LM TRANSPORTES INTERESTADUAIS SERVICOS E COMERCIO S.A.",
-   "venc_0_24m": 3663085000.0,
-   "pct_saldo_0_24m": 51.4,
-   "saldo_estimado": false
-  },
-  {
    "cnpj_emissor": "16670085000155",
    "emissor": "LOCALIZA RENT A CAR S/A",
    "venc_0_24m": 3647147475.0,
@@ -66,38 +59,45 @@
   {
    "cnpj_emissor": "21314559000166",
    "emissor": "MOVIDA PARTICIPACOES S/A",
-   "venc_0_24m": 3248538534.46,
-   "pct_saldo_0_24m": 18.7,
+   "venc_0_24m": 3248719358.46,
+   "pct_saldo_0_24m": 18.8,
    "saldo_estimado": false
   },
   {
    "cnpj_emissor": "23373000000132",
    "emissor": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS S.A.",
-   "venc_0_24m": 3147977440.95,
-   "pct_saldo_0_24m": 36.6,
+   "venc_0_24m": 3123969945.3,
+   "pct_saldo_0_24m": 36.4,
+   "saldo_estimado": false
+  },
+  {
+   "cnpj_emissor": "09346601000125",
+   "emissor": "B3 S.A. - BRASIL BOLSA BALCAO",
+   "venc_0_24m": 2999999250.0,
+   "pct_saldo_0_24m": 30.0,
    "saldo_estimado": false
   },
   {
    "cnpj_emissor": "33042730000104",
    "emissor": "COMPANHIA SIDERURGICA NACIONAL",
-   "venc_0_24m": 3000000000.0,
-   "pct_saldo_0_24m": 52.5,
+   "venc_0_24m": 2902969000.0,
+   "pct_saldo_0_24m": 51.7,
    "saldo_estimado": false
   }
  ],
  "diagnostico": {
   "lidos": {
-   "caracteristicas": 10127,
-   "agenda": 93874
+   "caracteristicas": 10129,
+   "agenda": 93752
   },
   "gravados": {
-   "caracteristicas": 2018,
-   "agenda": 30329,
+   "caracteristicas": 2019,
+   "agenda": 30307,
    "vencimentos_emissor": 378
   },
   "descartados": {
-   "caracteristicas_fora_do_universo": 8109,
-   "agenda_fora_do_universo": 63545,
+   "caracteristicas_fora_do_universo": 8110,
+   "agenda_fora_do_universo": 63445,
    "motivo": "CNPJ do emissor sem papel em dados/ultimo.json, ou papel excluido do SND fora do painel",
    "codigos_do_universo_sem_snd": []
   },
