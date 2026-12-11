@@ -1,0 +1,71 @@
+{
+ "data": "2026-12-10",
+ "n": 5,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-10",
+   "entidade": "B3 SA BRASIL BOLSA BALCAO",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "b3 sa brasil bolsa balcao ratings navigator",
+   "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/b3-sa-brasil-bolsa-balcao-ratings-navigator-10-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-10",
+   "entidade": "ENEL RIOS CONCESSION RENEWAL IS POSITIVE UNCERTAINTIES CONTINUE TO CONSTRAIN GROUPS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "enel rios concession renewal is positive uncertainties continue to constrain groups ratings",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/enel-rios-concession-renewal-is-positive-uncertainties-continue-to-constrain-groups-ratings-10-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-10",
+   "entidade": "C AMP AS AA BRA",
+   "escala": "nacional",
+   "acao": "perspectiva_positiva",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "positiva",
+   "instrumento": null,
+   "titulo": "fitch affirms c amp as aa bra rating outlook revised to positive",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-c-amp-as-aa-bra-rating-outlook-revised-to-positive-10-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-10",
+   "entidade": "HIGHLINES",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch downgrades highlines rating to bbb bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-highlines-rating-to-bbb-bra-outlook-stable-10-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-10",
+   "entidade": "TO CCC SF BRA OPEA CRIS PACAEMBUS RISK",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch downgrades to ccc sf bra opea cris pacaembus risk",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-to-ccc-sf-bra-opea-cris-pacaembus-risk-10-12-2026"
+  }
+ ]
+}
