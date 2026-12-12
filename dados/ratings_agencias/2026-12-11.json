@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-11",
+ "n": 7,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "RECENT LIQUIDATION HIGHLIGHTS COUNTERPARTY RISK IN SECURITIZATION",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "recent liquidation highlights counterparty risk in securitization",
+   "url": "https://www.fitchratings.com/research/pt/banks/recent-liquidation-highlights-counterparty-risk-in-securitization-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "TAG FC",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "negativa",
+   "instrumento": null,
+   "titulo": "fitch affirms tag fc idr national ratings downgrades lc idr outlook negative",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-tag-fc-idr-national-ratings-downgrades-lc-idr-outlook-negative-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "SABESP PROPOSED 43RD",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch assigns aaa bra rating to sabesp proposed 43rd debenture issuance",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-assigns-aaa-bra-rating-to-sabesp-proposed-43rd-debenture-issuance-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "RATING OF ITAREMAS",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "negativa",
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades rating of itaremas debenture issuance to aa bra outlook negative",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-rating-of-itaremas-debenture-issuance-to-aa-bra-outlook-negative-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "LATIN AMERICAN INSURANCE",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "latin american insurance outlook 2027",
+   "url": "https://www.fitchratings.com/research/pt/insurance/latin-american-insurance-outlook-2027-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "STABLE",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "stable outlook for latam insurance",
+   "url": "https://www.fitchratings.com/research/pt/insurance/stable-outlook-for-latam-insurance-11-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-11",
+   "entidade": "THE STATE OF ALAGOAS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms the state of alagoas idrs at bb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-affirms-the-state-of-alagoas-idrs-at-bb-outlook-stable-11-12-2026"
+  }
+ ]
+}

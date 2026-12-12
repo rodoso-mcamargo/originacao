@@ -1,32 +1,33 @@
 {
- "data_referencia": "2026-12-11",
- "gerado_em": "2026-12-11T08:51:16-03:00",
+ "data_referencia": "2026-12-12",
+ "gerado_em": "2026-12-12T03:34:16-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 15
+   "fitch": 14
   },
   "por_acao": {
-   "afirmacao": 5,
+   "afirmacao": 1,
+   "atribuicao": 1,
    "perspectiva_positiva": 1,
-   "rebaixamento": 2,
+   "rebaixamento": 4,
    "relatorio": 6,
    "retirada": 1
   },
-  "base_total": 137,
+  "base_total": 144,
   "base_por_agencia": {
-   "fitch": 135,
+   "fitch": 142,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 50,
-   "atribuicao": 16,
+   "afirmacao": 51,
+   "atribuicao": 17,
    "elevacao": 5,
    "em_revisao": 3,
    "perspectiva_negativa": 2,
    "perspectiva_positiva": 4,
-   "rebaixamento": 12,
-   "relatorio": 41,
+   "rebaixamento": 14,
+   "relatorio": 44,
    "retirada": 4
   },
   "universo_linhas": 28
@@ -107,12 +108,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 15,
-    "validos": 15,
-    "novos_na_base": 0,
+    "lidos": 14,
+    "validos": 14,
+    "novos_na_base": 7,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 484,
-     "slug_sem_data": 1
+     "fora_do_brasil_e_fora_do_universo": 486
     },
     "erros": [],
     "fonte": "fitchratings.com"
@@ -149,91 +149,6 @@
     {
      "emissor_painel": "QUANTUM PARTICIPACOES S.A.",
      "codigos": "QUNT11",
-     "tipo_match": "fuzzy",
-     "score": 100.0
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-08",
-   "entidade": "SUZANO",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "positiva",
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-suzano-idr-at-bbb-outlook-positive-08-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "SUZANO S.A.",
-     "codigos": "SUZB19;SUZB29;SUZBA0;SUZBA1;SUZBA2;SUZBB1;SUZBC1",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-08",
-   "entidade": "SUZANO",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "positiva",
-   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-suzano-idr-at-bbb-outlook-positive-08-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "SUZANO S.A.",
-     "codigos": "SUZB19;SUZB29;SUZBA0;SUZBA1;SUZBA2;SUZBB1;SUZBC1",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-08",
-   "entidade": "MRS LOGISTICA",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-mrs-logistica-ratings-at-bb-aaa-bra-outlook-stable-08-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "MRS LOGÍSTICA S/A",
-     "codigos": "MRSAA1;MRSAA2;MRSAA3;MRSAA4;MRSAB1;MRSAB2;MRSAB3;MRSAC1;MRSAC2",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-08",
-   "entidade": "MRS LOGISTICA",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-mrs-logistica-ratings-at-bb-aaa-bra-outlook-stable-08-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "MRS LOGÍSTICA S/A",
-     "codigos": "MRSAA1;MRSAA2;MRSAA3;MRSAA4;MRSAB1;MRSAB2;MRSAB3;MRSAC1;MRSAC2",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-08",
-   "entidade": "SBF",
-   "acao": "afirmacao",
-   "nota_nova": null,
-   "perspectiva": "estavel",
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-sbf-ratings-at-aa-bra-outlook-stable-08-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "SBF COMERCIO DE PRODUTOS ESPORTIVOS S.A.",
-     "codigos": "SBFC13",
      "tipo_match": "fuzzy",
      "score": 100.0
     }
