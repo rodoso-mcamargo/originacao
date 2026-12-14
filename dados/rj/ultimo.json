@@ -590,12 +590,40 @@
     },
     {
       "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMixgFBVV95cUxOVHB3b3kzdS0yRnFDaDdwdVJIS3hvWEFDRGRDamxoWF8wbVNlYWlHbFV1VUt5a1pOWG42M082aTJUV19aeVBvTEJvR1ZvQ2FtQzYwMDlzOXZWRWpyXzVwb2xMVzI5WnhNX0ZFRGZGRFFWbE50YWZ0MmU2aFFNNEJvRS1MMUxJT1J3Nml4NzRBZ3NfaWtFZnVndVhHVmZVYUNVbDFMRkNmSGloYUhadTVfaDc1a0dHQzVqdEd5WXFldFpHdFF2TXc?oc=5",
+      "consulta": "\"pedido de recuperação judicial\" empresa",
+      "data_publicacao": "Sun, 13 Dec 2026 12:42:24 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Área da Metalúrgica Martinazzo em Garibaldi vai a leilão por R$ 14,5 milhões",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVHB3b3kzdS0yRnFDaDdwdVJIS3hvWEFDRGRDamxoWF8wbVNlYWlHbFV1VUt5a1pOWG42M082aTJUV19aeVBvTEJvR1ZvQ2FtQzYwMDlzOXZWRWpyXzVwb2xMVzI5WnhNX0ZFRGZGRFFWbE50YWZ0MmU2aFFNNEJvRS1MMUxJT1J3Nml4NzRBZ3NfaWtFZnVndVhHVmZVYUNVbDFMRkNmSGloYUhadTVfaDc1a0dHQzVqdEd5WXFldFpHdFF2TXc?oc=5",
+      "veiculo": "Portal Adesso"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f472309f44a2e98cf4288b9c36a39&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
+      "data_publicacao": "Sat, 12 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para Recuperação Judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f472309f44a2e98cf4288b9c36a39&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXcxbDk0SmZabGsydk1XMEQ4Z01MN3pZZHVfS0xTRm45b1N4NFd2YzVEUFBBQV9Damh5NXp6bnBvOUwtZGlMLTVpV0YteldLTHZlY0YyeVc2Nl9fNjFHdXNxYlBKWFFNbnY5VjhUbDVJOXVmUUFRRG9FTDRjNmNXZU80OUZpNDVrbWNZNm9mRkhWWGYzUVdEbkxwX3pCWlU3dVBqbVpFamI?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
       "data_publicacao": "Sat, 12 Dec 2026 11:50:47 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-13",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, entra em recuperação judicial",
@@ -631,13 +659,27 @@
       "veiculo": "NSC Total"
     },
     {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720d79447c3820c1c83cfaea713&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fjac-motors-pede-recuperacao-judicial-com-dividas-de-r-239-milhoes%2f&c=3539238071704544678&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Fri, 11 Dec 2026 15:59:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "JAC Motors pede recuperação judicial com dívidas de R$ 239 milhões",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720d79447c3820c1c83cfaea713&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fjac-motors-pede-recuperacao-judicial-com-dividas-de-r-239-milhoes%2f&c=3539238071704544678&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY3pyZ3E5dnd4VFNWN3ZJYkdOMkcxbExmNmtWdVpKT0ctRXN5dU5TOE45RlQtdndFM3dxaUFSYzNIRkRNNlJ0dGVjTl9jUTctV0ZFcy13Ykw2UkZVOHItOEZZclMzcVNpXzZDRzk4T1g5X1BjV0NVREFVak13Nkt0b0xadS1JZzJ0RmtqMEtMSk9SdGFNaDNWV1Z1UFBZdzJuMjJZTjYteUIzLThDQ1V6a25HZ3hqLVF2bHlIWF9LYXNwU2NLTXVPOTFfNGFIcUlLSFUzUGVuZ1VqRHU0?oc=5",
       "consulta": "\"pede recuperação judicial\"",
       "data_publicacao": "Fri, 11 Dec 2026 15:00:00 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-13",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "LiveWire, divisão de motos elétricas da Harley-Davidson, pede recuperação judicial nos Estados Unidos",
@@ -674,6 +716,20 @@
     },
     {
       "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMipgFBVV95cUxQYklwbTZGYl9sbmQ3TC1nVnp0Y3dZNHJPdWhycjcyblFnd0w2a0t0LUdRamU2cHRDclV6VGJPMGo2czBPNGdwOWczalM1TU9sODZjcXhxck85VjVaMk5GTHdWb0dWU0dKSzA4djRQMzFjUzlFQllSbTl4R0tJbWtGd29DaTI2UEZxMDRJdkhzanl4ZXM1RTJFNDFoSkoyQzN5NzhORWNB?oc=5",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Fri, 11 Dec 2026 10:59:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Marca de motos elétricas da Harley-Davidson pede recuperação judicial nos EUA",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYklwbTZGYl9sbmQ3TC1nVnp0Y3dZNHJPdWhycjcyblFnd0w2a0t0LUdRamU2cHRDclV6VGJPMGo2czBPNGdwOWczalM1TU9sODZjcXhxck85VjVaMk5GTHdWb0dWU0dKSzA4djRQMzFjUzlFQllSbTl4R0tJbWtGd29DaTI2UEZxMDRJdkhzanl4ZXM1RTJFNDFoSkoyQzN5NzhORWNB?oc=5",
+      "veiculo": "MOTOO"
+    },
+    {
+      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa2x2UkFfZlRSQkJLRTFZbFZfYkdkV2hpR0EyUHdibVZxS0ozZ3RwdUtCUDh1cVNReGYwY1JNSGgwdGV1XzJVQ3RjQjNaMHc4N24zMDBicXhGZGVBNnhKd2lwQVRmT0k5RTNkTjlqS2xzVzVVQkdIbGNDSHhPd2Zla3NoZ284d1JkdGlXc3F1djRXLWM2Wll6RjgwSDlzcnJ5X2Z2ZTR5R0NWb0duUk9tM0tzUTlyUXBNekUxOGttdHJDQzBlN1VuZXhHczlEZExVLUlNbA?oc=5",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Fri, 11 Dec 2026 10:48:06 GMT",
@@ -688,6 +744,20 @@
     },
     {
       "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXFlVDN6a0RodG5QMzRBTndNSk9vZXU3MTdjRjQtNFlPUEU0cFVlSEozZUxjU3N1dUhReVZmblNYWnpOSDlua3B6TWIzb3Y2Z0x5T1N4WVNMQXgtdTVzd3UwNjkxTlpROVRkbEhaN0ozcDFSLTF3SzR4LWl3bmV4TTZwUXA5V19STUt5Qmw4a0RwcTBrV04tYUFWNFJQcDFKd0hzVklpNHdDbFhuYmNqWVNhazBGUQ?oc=5",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Thu, 10 Dec 2026 17:56:36 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "LiveWire, divisão elétrica da Harley-Davidson, pede recuperação judicial",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXFlVDN6a0RodG5QMzRBTndNSk9vZXU3MTdjRjQtNFlPUEU0cFVlSEozZUxjU3N1dUhReVZmblNYWnpOSDlua3B6TWIzb3Y2Z0x5T1N4WVNMQXgtdTVzd3UwNjkxTlpROVRkbEhaN0ozcDFSLTF3SzR4LWl3bmV4TTZwUXA5V19STUt5Qmw4a0RwcTBrV04tYUFWNFJQcDFKd0hzVklpNHdDbFhuYmNqWVNhazBGUQ?oc=5",
+      "veiculo": "Veículo Elétrico Blog"
+    },
+    {
+      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVJIRHplUUZuNW9KRGV3RVpyRVU3WENkalpWVlY5RllpaXkxSDc4dXpXQjgtZkFXSlV6bGgzeFBpeGg2ZmluTG8yRnYxRW0wOFBOUGlhckp6TU9USm0zc1ZDSmJUdko1RktWVlhEQmNnOXIwNmRZbkhrNGtFMlcxLU1lTHdwczFNbXB6aGlEc01uVzI5VFFXS0Z0OUlWSHphZUwwSXY4R3pESXI5NnJIb0Vjcmc4bVZoSXF3Z2xtZDF5V0tMRnhFcGRRclY3Y1pEdmZYWEFkM054WE8wRjJPTFRsdFfSAeoBQVVfeXFMUGtELVZUaXA1QktDckZpUmduUjQzLTJyT3QzNUw2M05BV2tUbUlUOFhyR21yMkx3dXNGcHFxbW1ZV3FReENiZW9HZjZBQTJDQ3RsMS1mT2dBeU9GeVpxNHdBVk1TNmVDaUhuZ0l5ZlRibkRLMkxOYjdqYkZHbVhfTUpPd2NwRzI2YnN1YndYdTltUUc4U2FROHdDLXEwUHNQdU1wOFpnUnVWT3ZjelJUZDhzNjYwUFZVeGJBRGJMRldUaUlRMlJhWkhpMHRuZTJaYTR4VnBLdVFLRUpETGtKMDlVYVZkenY4QWxR?oc=5",
       "consulta": "\"entra com pedido de recuperação judicial\"",
       "data_publicacao": "Thu, 10 Dec 2026 16:23:42 GMT",
@@ -699,6 +769,20 @@
       "titulo": "Raízen conclui aumento de capital de R$ 32,4 bilhões e se prepara para nova fase na Bolsa",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZVJIRHplUUZuNW9KRGV3RVpyRVU3WENkalpWVlY5RllpaXkxSDc4dXpXQjgtZkFXSlV6bGgzeFBpeGg2ZmluTG8yRnYxRW0wOFBOUGlhckp6TU9USm0zc1ZDSmJUdko1RktWVlhEQmNnOXIwNmRZbkhrNGtFMlcxLU1lTHdwczFNbXB6aGlEc01uVzI5VFFXS0Z0OUlWSHphZUwwSXY4R3pESXI5NnJIb0Vjcmc4bVZoSXF3Z2xtZDF5V0tMRnhFcGRRclY3Y1pEdmZYWEFkM054WE8wRjJPTFRsdFfSAeoBQVVfeXFMUGtELVZUaXA1QktDckZpUmduUjQzLTJyT3QzNUw2M05BV2tUbUlUOFhyR21yMkx3dXNGcHFxbW1ZV3FReENiZW9HZjZBQTJDQ3RsMS1mT2dBeU9GeVpxNHdBVk1TNmVDaUhuZ0l5ZlRibkRLMkxOYjdqYkZHbVhfTUpPd2NwRzI2YnN1YndYdTltUUc4U2FROHdDLXEwUHNQdU1wOFpnUnVWT3ZjelJUZDhzNjYwUFZVeGJBRGJMRldUaUlRMlJhWkhpMHRuZTJaYTR4VnBLdVFLRUpETGtKMDlVYVZkenY4QWxR?oc=5",
       "veiculo": "Estadão"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720d79447c3820c1c83cfaea713&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Thu, 10 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "JAC Motors pede recuperação judicial com R$ 239 milhões em dívidas",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720d79447c3820c1c83cfaea713&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -772,6 +856,20 @@
     },
     {
       "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720c4444d74b2e7e9d9582ea6ad&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fcasas-bahia-pedido-recuperacao-judicial-npr%2f&c=9581747771373152560&mkt=pt-br",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
+      "data_publicacao": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-14",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Casas Bahia entra com pedido de recuperação judicial, após prejuízo de R$ 10,1 bi no 2º trimestre",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f4720c4444d74b2e7e9d9582ea6ad&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fcasas-bahia-pedido-recuperacao-judicial-npr%2f&c=9581747771373152560&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1cb8fb040c44bf82742dfd2bf533ef&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
       "consulta": "\"pede recuperação judicial\"",
       "data_publicacao": "Wed, 09 Dec 2026 16:00:00 GMT",
@@ -816,7 +914,7 @@
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMipwFBVV95cUxNX05wRHlGeEJwOWpKUU85V3BfbHRFRGxKNUJqT3ItLXoySVRVU1JOX2ZPUVdwLWl1eTlvZDJaMU9JRkRTOHdUQTBHV1c2dHFfMnhYSUZ6WW1UdEIwMFZKYzczaVJZMWJ0bzNpb2pCQkNEUFQ3SWJrUl9mSTJaeVBnRzBmLXoySUZCUWJPLWN2OWc2Wi0yaDZSWno4OW9nMS1kcTFMY0RDTdIBrAFBVV95cUxNcjIzYklMLTdHN1VHaXktcF9yT0RHcTZ2aHRaQzdRME5rc1k3ZHc0Y1NXUWZkMnlpdVhLN2JRUnJoYVdfWk54WWtBMmtqQkhMSTlMZlVtV1RlUDVNMHJvNHhza1d0NkNZYzNsUHkyWkV0bV92Q09lY2JmVnNvSWtfa2xJWHlHSzlrbTZxYlh6cE9aUGM2b0MtekhSWDBqaHh2MUMyNks2SmZUQW9E?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Wed, 09 Dec 2026 13:13:00 GMT",
+      "data_publicacao": "Wed, 09 Dec 2026 14:13:53 GMT",
       "empresa": null,
       "fonte": "noticia",
       "novo": false,
@@ -1015,7 +1113,7 @@
       "data_publicacao": "Tue, 08 Dec 2026 10:00:00 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-13",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Caso BMP: Agrogalaxy abriu contas antibloqueio antes de pedir maior recuperação judicial do agro",
@@ -7296,20 +7394,6 @@
     },
     {
       "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUY4Z1VXejFRRThYd2FSSHZuRldtdTBrdHdFREhXV0VzREMzMV9wTVlyMF82Zkd4dG1iLURZRmhfM2ZmanliSXhWUS0wR01pMTFWa09YS19NUHdmUTEyMFVGTmg2ekRndkpaVm5ZSy0tT3B5RDNzWUg3NEFvUDZON2pOdXltdDI5c19oWUFvbnpKd0xselE?oc=5",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Sat, 14 Nov 2026 00:56:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-14",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Credores aprovam plano de recuperação da Tanac",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUY4Z1VXejFRRThYd2FSSHZuRldtdTBrdHdFREhXV0VzREMzMV9wTVlyMF82Zkd4dG1iLURZRmhfM2ZmanliSXhWUS0wR01pMTFWa09YS19NUHdmUTEyMFVGTmg2ekRndkpaVm5ZSy0tT3B5RDNzWUg3NEFvUDZON2pOdXltdDI5c19oWUFvbnpKd0xselE?oc=5",
-      "veiculo": "Jornal Ibiá"
-    },
-    {
-      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMinwFBVV95cUxNWklnazU3Zk1oWVliUEw5TDEtWUxBajktWTRLVzN6Vjl1T050a2Z5TFg3SkJEMU5OTTJUdThRWnVsMThNY3ppVmh2ajNJMm13M2FpemtEZ2w3d3VqQV80b2pSdkRuYmk3ZlR0QnZvOHJXbW9sYXY4REs0cnpVZFgtdFFIN0dfWjBDM0VFc3JCNF9WVm5OT2d6cGpQSERIMW8?oc=5",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Fri, 13 Nov 2026 19:40:51 GMT",
@@ -7338,20 +7422,6 @@
     },
     {
       "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMifEFVX3lxTFBaYTZlcEdQQ1F6djNWQjRPc1BNWnJyTXBQNFBHS0tFaVRIcWIxMXFYNTQ3YVZPZ0JRcDY1Z0g3ZW5nQ0lNRDhZUVc0YXRJcVRCa3g0OUxIZkF6RTY1OTFqQmZlQk9CU2tVOUtBT014WnNKN3BudHc1eXFCRDI?oc=5",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Fri, 13 Nov 2026 13:20:11 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-13",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Grupo Le Cartier em recuperação judicial – A noticia começa sempre pela Manchete",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaYTZlcEdQQ1F6djNWQjRPc1BNWnJyTXBQNFBHS0tFaVRIcWIxMXFYNTQ3YVZPZ0JRcDY1Z0g3ZW5nQ0lNRDhZUVc0YXRJcVRCa3g0OUxIZkF6RTY1OTFqQmZlQk9CU2tVOUtBT014WnNKN3BudHc1eXFCRDI?oc=5",
-      "veiculo": "Maringá Manchete"
-    },
-    {
-      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVRFTVoySWM3TnpVaFJVam1XeHJCUTFXY1lCSjMzNWxQV3lhR0lKLTJZazJuMElBYmd6bGpaeHFMeUpuXzV2eERlQy1USFRPYTRwYlZObXVGUERrWnRKaHFiRGxQQnNnUDM0cGVxbDVHWFpWbW1DVDBGeXJTNGFEVkMyeklxZUx5QnQ2QTlHWQ?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
       "data_publicacao": "Fri, 13 Nov 2026 10:08:04 GMT",
@@ -7363,20 +7433,6 @@
       "titulo": "Mariosan - 13 de novembro de 2026",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVRFTVoySWM3TnpVaFJVam1XeHJCUTFXY1lCSjMzNWxQV3lhR0lKLTJZazJuMElBYmd6bGpaeHFMeUpuXzV2eERlQy1USFRPYTRwYlZObXVGUERrWnRKaHFiRGxQQnNnUDM0cGVxbDVHWFpWbW1DVDBGeXJTNGFEVkMyeklxZUx5QnQ2QTlHWQ?oc=5",
       "veiculo": "Jornal do Tocantins"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnRaNmhMMWtSUzdhWU9MS1czV2RUTjh5N1ZHajJSRWNrUUxycktUbE11d3h3cnNoNGZxSl90NkVnUnV4LUdfcEdVR2Y0NzhPSkp5RTBYMXAzOHNwTDlyNGVuSlNPWS1hRUtrOVotaTlEM0ZuUnZhbDJRODh6b21UMFUzcEttNk1PeW5wT2ZSbnlXRlVFbXp1Q0dNaXBRMmpQN1dsOXp0QnhQU2ZRdUpNTEY5M3l4cjJOWEV5SmRMcGtEZjlWZ0tR0gHMAUFVX3lxTFBJcU1DQjY2cE1uTVlZZTgyVG40aDBUYm5abVU4SkR3QmQ5VW5YQlY5dllpbDZtZzd5WkM2aWVYWmdZb2hTM2FvR1gxcG9BeWgwQS0wRkFCNHF4RXJIcV9sWFMxeUtOdHNYRHRIWjRMd19iVDZlRlY0b3N1WmxLMXh2Nl9ZUlV3S05jTXIxN21SV1g5eEpYOHFndVZ5Nzh3TUtuQ2F2RWhYSm1oTWI5NFlYWnVJYXF2R3VGLUU2TU1lWkdGNDA4ZXdqTy1SRA?oc=5",
-      "consulta": "\"pede recuperação judicial\"",
-      "data_publicacao": "Thu, 12 Nov 2026 22:03:47 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-13",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "O rastro impiedoso deixado pela recuperação judicial das Lojas Americanas",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUnRaNmhMMWtSUzdhWU9MS1czV2RUTjh5N1ZHajJSRWNrUUxycktUbE11d3h3cnNoNGZxSl90NkVnUnV4LUdfcEdVR2Y0NzhPSkp5RTBYMXAzOHNwTDlyNGVuSlNPWS1hRUtrOVotaTlEM0ZuUnZhbDJRODh6b21UMFUzcEttNk1PeW5wT2ZSbnlXRlVFbXp1Q0dNaXBRMmpQN1dsOXp0QnhQU2ZRdUpNTEY5M3l4cjJOWEV5SmRMcGtEZjlWZ0tR0gHMAUFVX3lxTFBJcU1DQjY2cE1uTVlZZTgyVG40aDBUYm5abVU4SkR3QmQ5VW5YQlY5dllpbDZtZzd5WkM2aWVYWmdZb2hTM2FvR1gxcG9BeWgwQS0wRkFCNHF4RXJIcV9sWFMxeUtOdHNYRHRIWjRMd19iVDZlRlY0b3N1WmxLMXh2Nl9ZUlV3S05jTXIxN21SV1g5eEpYOHFndVZ5Nzh3TUtuQ2F2RWhYSm1oTWI5NFlYWnVJYXF2R3VGLUU2TU1lWkdGNDA4ZXdqTy1SRA?oc=5",
-      "veiculo": "Jornal da Cidade Online"
     },
     {
       "buscador": "google_news",
@@ -7548,20 +7604,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c881f4a470a9c05ac5178576709&url=https%3a%2f%2fwww.infomoney.com.br%2fminhas-financas%2frecuperacao-judicial-bate-recorde-e-atinge-85-mil-empresas-no-brasil-ate-o-3o-tri%2f&c=17818661780364620769&mkt=pt-br",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Tue, 10 Nov 2026 11:32:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-14",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Recuperação judicial bate recorde e atinge 8,5 mil empresas no Brasil até o 3º tri",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c881f4a470a9c05ac5178576709&url=https%3a%2f%2fwww.infomoney.com.br%2fminhas-financas%2frecuperacao-judicial-bate-recorde-e-atinge-85-mil-empresas-no-brasil-ate-o-3o-tri%2f&c=17818661780364620769&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aff547d21744162afad4ffc51fe67ae&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 10 Nov 2026 08:43:00 GMT",
@@ -7628,20 +7670,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Petrobras deixa a mesa e Braskem deve entrar em recuperação judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af9ef39a43d47d4a4ee12383dd21d5a&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c89753348af82f1cd2d562c6d13&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 10 Nov 2026 08:43:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-14",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Petrobras deixa a mesa e Braskem deve entrar em recuperação judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c89753348af82f1cd2d562c6d13&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -7799,20 +7827,6 @@
       "veiculo": ""
     },
     {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c85ba6442baac1be7d6afc0a5de&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
-      "consulta": "\"pede recuperação judicial\"",
-      "data_publicacao": "Tue, 10 Nov 2026 04:40:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-14",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Mercer International (MERC) pede recuperação judicial nos EUA e prevê reduzir dívida em 88%",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6af89c85ba6442baac1be7d6afc0a5de&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWwySWhac3RBX2hGWXNmajJwX1RFb01vWHNzcmtULWdsN1AwOVNBdG1wU0lXZ3l1M0FkWVdnc05ZdE9aV3lQbk9IU25SdGdBdmFXcU1aaFFzSXE4ZVZheVZ3ZU1URjVqR2c0WGhZSDI5UTJmQkh0b1BIUjlNcUJDOXpkZk5pUWwwd2ZBcHhMaVVjZGNQbjl6N0kyelY5SlFYNlRHajhva1hnbWpwN3c?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
@@ -7839,20 +7853,6 @@
       "titulo": "Recuperação judicial da Braskem: reunião fracassa",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LMFRxWHZPX1dKNmR3YU1NRklNaldMelRjSUdHUEo4bG5TU1pSUHllMXFPZWYxS2JRbHJGMWZZXzU4M2ZNYXpjX3h0U1NCcmVoX3p3RE9rRVZFS3FjTjVWSjU4ckRNX0dVdjByUDY4aDlCUk1yVk5sbDhIUQ?oc=5",
       "veiculo": "Acia Araçatuba"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMitAFBVV95cUxNeVVWako0dUhhUjFLZXZYYk5ONmZDTGp3T2FPYzFfWHlxc2ZWV1dicjZPcUtJZWJqaV9rbmVsN1pybE5HRTE2bXFlR2lBSDNwLWZMc2tLSzNMUFZ2SmV4dFVzbG1hQlYwRUJYU3g4TzBBQUROUnlkVGZtWkU1dC1OVkpTakJITlduX2QxM0JWM085U1h3TnRtRzY0MmpseVd3eVVDd3FuZzBEMXJCS09xRzluTUQ?oc=5",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Mon, 09 Nov 2026 13:41:27 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-09",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Justiça decreta falência de empresa de Guabiruba e encerramento das atividades",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeVVWako0dUhhUjFLZXZYYk5ONmZDTGp3T2FPYzFfWHlxc2ZWV1dicjZPcUtJZWJqaV9rbmVsN1pybE5HRTE2bXFlR2lBSDNwLWZMc2tLSzNMUFZ2SmV4dFVzbG1hQlYwRUJYU3g4TzBBQUROUnlkVGZtWkU1dC1OVkpTakJITlduX2QxM0JWM085U1h3TnRtRzY0MmpseVd3eVVDd3FuZzBEMXJCS09xRzluTUQ?oc=5",
-      "veiculo": "O Município"
     },
     {
       "buscador": "google_news",
@@ -7884,48 +7884,6 @@
     },
     {
       "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMitgFBVV95cUxObzhNM3E3S3NiSEpTc1ZPVUFBOHZWUXJaU2pqdkEwSHpFbUdfZDFBVGRfYV9XSmJkN1BtdTludDQtVVRtVEhNRXBTZ0JqWkdjbzVfc1VFRTdXQ090dVJQUkVkT0t0RExzNjJ4elp5RjhpUU1wYWRQeXUyNDVoYUJ5LXp0S1NnOXF4ckZVbUpPNjlxRG1KX0g3amlMSVVxNm5rTEx0emZtbnZiZGJibGhiQjI3U0JLZ9IBuwFBVV95cUxQc093enFQTUlVaFdTaDVfWEk0RHBKbXdsWW9TTHhTZEl1eFpwSnVRQkFpbHNwZFJMQUwzalNJUUxhbHNRTU1TZkM2OW1NTE43aFQ1LXhKd0Q0UWcxbjFHbkI4MFBoMlM3T0ZvQlJidndEUmFBTldoR3FpUVR1VWJBbVRKczRpOVkzc212MXJhU3RZUEtnSjZkT0V4TW5DcFZ4eGJUaEpWMGtyeld6NjE4UGlCY0VmSE1Ka1c4?oc=5",
-      "consulta": "\"entra com pedido de recuperação judicial\"",
-      "data_publicacao": "Sun, 08 Nov 2026 22:35:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-09",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Deputado pede demissão de petistas e recebe ordem da Justiça",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzhNM3E3S3NiSEpTc1ZPVUFBOHZWUXJaU2pqdkEwSHpFbUdfZDFBVGRfYV9XSmJkN1BtdTludDQtVVRtVEhNRXBTZ0JqWkdjbzVfc1VFRTdXQ090dVJQUkVkT0t0RExzNjJ4elp5RjhpUU1wYWRQeXUyNDVoYUJ5LXp0S1NnOXF4ckZVbUpPNjlxRG1KX0g3amlMSVVxNm5rTEx0emZtbnZiZGJibGhiQjI3U0JLZ9IBuwFBVV95cUxQc093enFQTUlVaFdTaDVfWEk0RHBKbXdsWW9TTHhTZEl1eFpwSnVRQkFpbHNwZFJMQUwzalNJUUxhbHNRTU1TZkM2OW1NTE43aFQ1LXhKd0Q0UWcxbjFHbkI4MFBoMlM3T0ZvQlJidndEUmFBTldoR3FpUVR1VWJBbVRKczRpOVkzc212MXJhU3RZUEtnSjZkT0V4TW5DcFZ4eGJUaEpWMGtyeld6NjE4UGlCY0VmSE1Ka1c4?oc=5",
-      "veiculo": "Jornal da Cidade Online"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMiugFBVV95cUxONFZINERjU0s2UzFBQVpIdk14OW56aG1oclRUMW1hMVlxVTFZclFpcGs1S084VDlFcnJzRk1MZjFsNXRmemJBSXZCZFBXekhoR0dTSzJ5OWxTUmZuY1BtbWM4MzdxN2VjX0EzOV96QzlDei1XNzk1d1dKeXdqM2FWajhRRlNkUEdWMmJzeXV6cmh4U19sQUdyWXdQZmx0ekppMENLQ2ZCeUd0dlNqYWdFT1MwTTcwSUhRYWfSAb8BQVVfeXFMTVRQdG91LWRfbEpwcy1PZFJ4Qjh6cktQNDB0dzU0T1J2V0l6dUYtay1XcWxaR1VXYzhVaURjY2R0SzdDWWpMQWRpTU1vQkkxTjE3eUZvMnZ4ODNmVFhJd1RvNDc5ekQ4cWZ0eWV2a2NONWxrQmpNbXVQUE0ycGc0LVRZU3NiRHhTNnRRSF9Qcmh2M2FjTzh4a1M2akNQTHhYdllydGE0aG5tRGtxQnVSVnN0NWEzaXhyaV9Sc0hwa3M?oc=5",
-      "consulta": "\"entra com pedido de recuperação judicial\"",
-      "data_publicacao": "Sun, 08 Nov 2026 09:58:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-08",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Desembargadora baiana e o filho têm prisão preventiva decretada",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFZINERjU0s2UzFBQVpIdk14OW56aG1oclRUMW1hMVlxVTFZclFpcGs1S084VDlFcnJzRk1MZjFsNXRmemJBSXZCZFBXekhoR0dTSzJ5OWxTUmZuY1BtbWM4MzdxN2VjX0EzOV96QzlDei1XNzk1d1dKeXdqM2FWajhRRlNkUEdWMmJzeXV6cmh4U19sQUdyWXdQZmx0ekppMENLQ2ZCeUd0dlNqYWdFT1MwTTcwSUhRYWfSAb8BQVVfeXFMTVRQdG91LWRfbEpwcy1PZFJ4Qjh6cktQNDB0dzU0T1J2V0l6dUYtay1XcWxaR1VXYzhVaURjY2R0SzdDWWpMQWRpTU1vQkkxTjE3eUZvMnZ4ODNmVFhJd1RvNDc5ekQ4cWZ0eWV2a2NONWxrQmpNbXVQUE0ycGc0LVRZU3NiRHhTNnRRSF9Qcmh2M2FjTzh4a1M2akNQTHhYdllydGE0aG5tRGtxQnVSVnN0NWEzaXhyaV9Sc0hwa3M?oc=5",
-      "veiculo": "Jornal da Cidade Online"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUnVQY1dwalhSYk1UU0F3MmhCTTJENXNEZ0V3NnAwVG5MQ1JCR0dOeHlYNzFYbjJ1b1VIUlgxRUFFRG9NNm92NlI0NkRwS2d1OTJ4b1p0TEJ6ck1BRUFuZkI0QmhVYVFGVXdIS0ltNTZyTmxSOHp0MmxrSmZHSExzWVlPam5Cb1VOQ2lxZE10eEg1cm9YeEs1cjVLbEhaZ3NWRnZGeDB5ZmpaMVFsUGxsYkRYTElXcm4xOHZqNWppc2tObVZ5VW9QNUpXUUpCY0RiSHBXNlF1MWwtZFp0bGdMZTRB0gHnAUFVX3lxTE9pNlhZeU1vVDUwZDJSMWZtRThsNUdVNzkxOU1jclRzM2Z1NU1BVTVlSVZBRWM1bnVsTkxRZmpZSFl0LUd2djRMT01NcmZCYktaMXF0Y2psdGdyak5nbndOZk1sV25JdDJaaDJkemJ4czZKaFB2dUFDNFFUaU8xbDBtam5ockVnRFlLWW5XVnVtN21ZZ2g0NmRhajJjRHZWQzM4a1o1QnBDVEF6UXZJQURLQU1zMmVlbnc5LXRUaFZxWlp1NGp5bV9vOFNLVWRwdnFLS0FXNzBON3RqRjliYzZtam85cy1lSQ?oc=5",
-      "consulta": "\"entra com pedido de recuperação judicial\"",
-      "data_publicacao": "Sun, 08 Nov 2026 08:57:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-08",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Família recebe pedido de resgate e em seguida empresário capixaba é achado morto em Cabo Frio",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUnVQY1dwalhSYk1UU0F3MmhCTTJENXNEZ0V3NnAwVG5MQ1JCR0dOeHlYNzFYbjJ1b1VIUlgxRUFFRG9NNm92NlI0NkRwS2d1OTJ4b1p0TEJ6ck1BRUFuZkI0QmhVYVFGVXdIS0ltNTZyTmxSOHp0MmxrSmZHSExzWVlPam5Cb1VOQ2lxZE10eEg1cm9YeEs1cjVLbEhaZ3NWRnZGeDB5ZmpaMVFsUGxsYkRYTElXcm4xOHZqNWppc2tObVZ5VW9QNUpXUUpCY0RiSHBXNlF1MWwtZFp0bGdMZTRB0gHnAUFVX3lxTE9pNlhZeU1vVDUwZDJSMWZtRThsNUdVNzkxOU1jclRzM2Z1NU1BVTVlSVZBRWM1bnVsTkxRZmpZSFl0LUd2djRMT01NcmZCYktaMXF0Y2psdGdyak5nbndOZk1sV25JdDJaaDJkemJ4czZKaFB2dUFDNFFUaU8xbDBtam5ockVnRFlLWW5XVnVtN21ZZ2g0NmRhajJjRHZWQzM4a1o1QnBDVEF6UXZJQURLQU1zMmVlbnc5LXRUaFZxWlp1NGp5bV9vOFNLVWRwdnFLS0FXNzBON3RqRjliYzZtam85cy1lSQ?oc=5",
-      "veiculo": "Jornal da Cidade Online"
-    },
-    {
-      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTTNDRGhQQURmNU03ZXR5U0poY3JYSU4xTUo0ZU9kQWxVM3I4UW9HS2VQYkxKMmlsekN5MzctUWpYR0pvOUUxM2lCNWZBc1g2T1lkNEJqNWdYTUJyYnNybVl6TndlQ2JKN29PeWZrOXlGRndEbWwtRm5PTkVONXVlcl9VTzY3ZjQ3UUsyM1JSeXd1X0VreDhpNjF4T2tHZ1phdDJ3VGNwajBFdUlzV2hreWV1bEhCNFRuRS1J0gHKAUFVX3lxTE9tSDZEeEs0czBjVUNNdEdiRW42NDdFOENMWERUaWxvd3JRdHczbHdzQkViaEZxUU54VUtybWxEeTl2ZGRXT0M5dGJXa1BkdURIeUtYWWJfZ3V3c0RFZG9TdFRJSnhWb2xzUmhRbWRwVGRfTUhtWUdJeThiMi00Y2JnOE91NHloUkFkYWJxaHRRNkVFSUxrNVM5bTUwTTlpSk1XQU1vaGg4bGg2WWZ3dTZKLTdIZFRjS2t6eHBYN1lrcDEzX0ZBbHByX1E?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
       "data_publicacao": "Sat, 07 Nov 2026 13:19:09 GMT",
@@ -7939,12 +7897,12 @@
       "veiculo": "Valor Econômico"
     }
   ],
-  "gerado_em": "2026-12-13T01:44:06.129551+00:00",
+  "gerado_em": "2026-12-14T01:30:54.579099+00:00",
   "janela_dias": 30,
-  "novos_hoje": 3,
+  "novos_hoje": 7,
   "por_tipo": {
     "falencia": 16,
-    "noticia_rj_ou_cautelar": 525,
+    "noticia_rj_ou_cautelar": 522,
     "recuperacao_judicial": 26
   },
   "por_tribunal": {
@@ -7959,5 +7917,5 @@
     "TJRN": 1,
     "TJRO": 1
   },
-  "total": 567
+  "total": 564
 }
