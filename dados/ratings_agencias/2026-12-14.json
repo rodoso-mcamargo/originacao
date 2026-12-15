@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-14",
+ "n": 7,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "FITCH AFIRMA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch afirma rating aa bra da tucano iii perspectiva revisada para estavel",
+   "url": "https://www.fitchratings.com/research/corporate-finance/fitch-afirma-rating-aa-bra-da-tucano-iii-perspectiva-revisada-para-estavel-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "TRANSMISSORA ALIANCA DE ENERGIA ELETRICA SA",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "transmissora alianca de energia eletrica sa",
+   "url": "https://www.fitchratings.com/research/corporate-finance/transmissora-alianca-de-energia-eletrica-sa-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "RINCAO DOS ALBINOS",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades rincao dos albinos debenture rating to bb bra negative outlook",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-rincao-dos-albinos-debenture-rating-to-bb-bra-negative-outlook-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "RINCAO SAO MIGUELS 1ST",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades rincao sao miguels 1st debentures issuance to cc bra",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-rincao-sao-miguels-1st-debentures-issuance-to-cc-bra-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "TO A BRA WITHDRAWS PARATY GD",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades to a bra withdraws paraty gd debentures rating",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-to-a-bra-withdraws-paraty-gd-debentures-rating-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "MONITOR OF VEHICLE ACQUISITION FINANCING IN BRAZIL AUTO LOANS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch publishes monitor of vehicle acquisition financing in brazil auto loans",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-publishes-monitor-of-vehicle-acquisition-financing-in-brazil-auto-loans-14-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-14",
+   "entidade": "MONITOR OF VEHICLE ACQUISITION FINANCING IN BRAZIL AUTO LOANS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "monitor of vehicle acquisition financing in brazil auto loans",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/monitor-of-vehicle-acquisition-financing-in-brazil-auto-loans-14-12-2026"
+  }
+ ]
+}
