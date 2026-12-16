@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-15",
+ "n": 7,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "B3 SA BRASIL BOLSA BALCAO",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "b3 sa brasil bolsa balcao",
+   "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/b3-sa-brasil-bolsa-balcao-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "BANCOSEGUROS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms bancoseguros national long term rating at aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-bancoseguros-national-long-term-rating-at-aaa-bra-outlook-stable-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "ALUPARS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch revises alupars outlook on local currency rating to negative affirms idr at bb",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-revises-alupars-outlook-on-local-currency-rating-to-negative-affirms-idr-at-bb-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "WITHDRAWS",
+   "escala": "nacional",
+   "acao": "retirada",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch affirms withdraws rating d bra of thopen solar 07 1st debentures issuance",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-withdraws-rating-d-bra-of-thopen-solar-07-1st-debentures-issuance-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "RATING ACTIONS ON WINITYS",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch takes rating actions on winitys debentures issuances",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-takes-rating-actions-on-winitys-debentures-issuances-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "CREDITO UNIVERSITARIO III FIDC",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "fidc",
+   "titulo": "fitch assigns expected ratings to credito universitario iii fidc quotas",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-assigns-expected-ratings-to-credito-universitario-iii-fidc-quotas-15-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-15",
+   "entidade": "OPEA SAS 236TH CRAS ISSUANCE RAIZENS RISK",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch assigns rdsf bra rating to opea sas 236th cras issuance raizens risk",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-assigns-rdsf-bra-rating-to-opea-sas-236th-cras-issuance-raizens-risk-15-12-2026"
+  }
+ ]
+}
