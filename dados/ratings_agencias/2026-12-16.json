@@ -1,0 +1,97 @@
+{
+ "data": "2026-12-16",
+ "n": 7,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "PETROLEO BRASILEIRO SA PETROBRAS",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "petroleo brasileiro sa petrobras",
+   "url": "https://www.fitchratings.com/research/corporate-finance/petroleo-brasileiro-sa-petrobras-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "IMPARS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms impars rating at aa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-impars-rating-at-aa-bra-outlook-stable-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "RUMO STAKE SALE DOES NOT ALLEVIATE COSANS CASH FLOW PRESSURES",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "rumo stake sale does not alleviate cosans cash flow pressures",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/rumo-stake-sale-does-not-alleviate-cosans-cash-flow-pressures-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "AT AA BRA RDVE SUBHOLDINGS DEBENTURE",
+   "escala": "nacional",
+   "acao": "perspectiva_negativa",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "negativa",
+   "instrumento": "debentures",
+   "titulo": "fitch affirms at aa bra rdve subholdings debenture rating outlook revised to negative",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-at-aa-bra-rdve-subholdings-debenture-rating-outlook-revised-to-negative-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "RATING AAA EXP BRA",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch assigns rating aaa exp bra to proposed debentures issuance cox t1 stable outlook",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-assigns-rating-aaa-exp-bra-to-proposed-debentures-issuance-cox-t1-stable-outlook-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "PLACARPAY FROM",
+   "escala": "nacional",
+   "acao": "em_revisao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "em_revisao_negativa",
+   "instrumento": null,
+   "titulo": "fitch removes placarpay from rating watch negative outlook negative",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/fitch-removes-placarpay-from-rating-watch-negative-outlook-negative-16-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "VERT PROPOSED 56TH DEBENTURES ISSUANCE SANTANDER AUTO LOANS",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch assigns ratings to vert proposed 56th debentures issuance santander auto loans",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-assigns-ratings-to-vert-proposed-56th-debentures-issuance-santander-auto-loans-16-12-2026"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "data_referencia": "2026-12-16",
- "gerado_em": "2026-12-16T06:59:58-03:00",
+ "gerado_em": "2026-12-16T18:45:41-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
@@ -8,28 +8,30 @@
   },
   "por_acao": {
    "afirmacao": 4,
-   "atribuicao": 3,
-   "rebaixamento": 5,
-   "relatorio": 8,
+   "atribuicao": 4,
+   "em_revisao": 1,
+   "perspectiva_negativa": 1,
+   "rebaixamento": 3,
+   "relatorio": 7,
    "retirada": 1
   },
-  "base_total": 158,
+  "base_total": 165,
   "base_por_agencia": {
-   "fitch": 156,
+   "fitch": 163,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 54,
-   "atribuicao": 19,
+   "afirmacao": 55,
+   "atribuicao": 21,
    "elevacao": 5,
-   "em_revisao": 3,
-   "perspectiva_negativa": 2,
+   "em_revisao": 4,
+   "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
    "rebaixamento": 17,
-   "relatorio": 49,
+   "relatorio": 51,
    "retirada": 5
   },
-  "universo_linhas": 30
+  "universo_linhas": 32
  },
  "diagnostico": {
   "universo_nomes": 468,
@@ -109,7 +111,7 @@
     ],
     "lidos": 21,
     "validos": 21,
-    "novos_na_base": 0,
+    "novos_na_base": 7,
     "descartados": {
      "fora_do_brasil_e_fora_do_universo": 478,
      "slug_sem_data": 1
@@ -120,6 +122,40 @@
   }
  },
  "acoes_casadas_no_run": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "RUMO STAKE SALE DOES NOT ALLEVIATE COSANS CASH FLOW PRESSURES",
+   "acao": "relatorio",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/rumo-stake-sale-does-not-alleviate-cosans-cash-flow-pressures-16-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "RUMO S/A",
+     "codigos": "RUMOA2;RUMOA3;RUMOA4;RUMOA5;RUMOA6;RUMOA7;RUMOB3;RUMOB5;RUMOB6;RUMOB7",
+     "tipo_match": "fuzzy",
+     "score": 100.0
+    }
+   ]
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-16",
+   "entidade": "PETROLEO BRASILEIRO SA PETROBRAS",
+   "acao": "relatorio",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/corporate-finance/petroleo-brasileiro-sa-petrobras-16-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "PETRÓLEO BRASILEIRO S/A - PETROBRAS",
+     "codigos": "22K0001201;22K0001203;PETR17;PETR18;PETR26;PETR27;PETR28;PETR38",
+     "tipo_match": "exato",
+     "score": 100
+    }
+   ]
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-15",
