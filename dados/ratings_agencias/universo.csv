@@ -1,4 +1,6 @@
 agencia,data,entidade,acao,nota_anterior,nota_nova,perspectiva,codigos,emissor_painel,tipo_match,score,url
+fitch,2026-12-17,ITAUSA SA,relatorio,,,,ITSA17;ITSA18,ITAUSA S/A,exato,100,https://www.fitchratings.com/research/pt/non-bank-financial-institutions/itausa-sa-17-12-2026
+fitch,2026-12-17,VIBRA ENERGIA SA,relatorio,,,,VBBR16;VBBR17;VBBR18;VBBR26;VBBRA0;VBBRA1,VIBRA ENERGIA S.A,exato,100,https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026
 fitch,2026-12-16,RUMO STAKE SALE DOES NOT ALLEVIATE COSANS CASH FLOW PRESSURES,relatorio,,,,RUMOA2;RUMOA3;RUMOA4;RUMOA5;RUMOA6;RUMOA7;RUMOB3;RUMOB5;RUMOB6;RUMOB7,RUMO S/A,fuzzy,100.0,https://www.fitchratings.com/research/pt/corporate-finance/rumo-stake-sale-does-not-alleviate-cosans-cash-flow-pressures-16-12-2026
 fitch,2026-12-16,PETROLEO BRASILEIRO SA PETROBRAS,relatorio,,,,22K0001201;22K0001203;PETR17;PETR18;PETR26;PETR27;PETR28;PETR38,PETRÓLEO BRASILEIRO S/A - PETROBRAS,exato,100,https://www.fitchratings.com/research/corporate-finance/petroleo-brasileiro-sa-petrobras-16-12-2026
 fitch,2026-12-15,B3 SA BRASIL BOLSA BALCAO,relatorio,,,,BSA312;BSA318;BSA319;BSA3A0,"B3 S/A - BRASIL, BOLSA, BALCÃO",exato,100,https://www.fitchratings.com/research/non-bank-financial-institutions/b3-sa-brasil-bolsa-balcao-15-12-2026

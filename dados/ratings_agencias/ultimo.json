@@ -1,23 +1,23 @@
 {
- "data_referencia": "2026-12-16",
- "gerado_em": "2026-12-16T23:54:57-03:00",
+ "data_referencia": "2026-12-17",
+ "gerado_em": "2026-12-17T15:27:45-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 21
+   "fitch": 22
   },
   "por_acao": {
-   "afirmacao": 4,
+   "afirmacao": 3,
    "atribuicao": 4,
    "em_revisao": 1,
    "perspectiva_negativa": 1,
    "rebaixamento": 3,
-   "relatorio": 7,
+   "relatorio": 9,
    "retirada": 1
   },
-  "base_total": 165,
+  "base_total": 169,
   "base_por_agencia": {
-   "fitch": 163,
+   "fitch": 167,
    "sp": 2
   },
   "base_por_acao": {
@@ -28,13 +28,13 @@
    "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
    "rebaixamento": 17,
-   "relatorio": 51,
+   "relatorio": 55,
    "retirada": 5
   },
-  "universo_linhas": 32
+  "universo_linhas": 34
  },
  "diagnostico": {
-  "universo_nomes": 468,
+  "universo_nomes": 467,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -109,11 +109,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 21,
-    "validos": 21,
-    "novos_na_base": 0,
+    "lidos": 22,
+    "validos": 22,
+    "novos_na_base": 4,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 478,
+     "fora_do_brasil_e_fora_do_universo": 477,
      "slug_sem_data": 1
     },
     "erros": [],
@@ -122,6 +122,40 @@
   }
  },
  "acoes_casadas_no_run": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "ITAUSA SA",
+   "acao": "relatorio",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/itausa-sa-17-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "ITAUSA S/A",
+     "codigos": "ITSA17;ITSA18",
+     "tipo_match": "exato",
+     "score": 100
+    }
+   ]
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "VIBRA ENERGIA SA",
+   "acao": "relatorio",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "VIBRA ENERGIA S.A",
+     "codigos": "VBBR16;VBBR17;VBBR18;VBBR26;VBBRA0;VBBRA1",
+     "tipo_match": "exato",
+     "score": 100
+    }
+   ]
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-16",

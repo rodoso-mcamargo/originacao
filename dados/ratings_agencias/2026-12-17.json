@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-17",
+ "n": 4,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "VIBRA ENERGIA SA",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "vibra energia sa",
+   "url": "https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "BRAZILIAN LOCAL REGIONAL GOVERNMENTS FRAMEWORK REPORT 2026",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "brazilian local regional governments framework report 2026",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/brazilian-local-regional-governments-framework-report-2026-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "FITCH",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch ratings publishes brazilian lrg framework 2026",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-ratings-publishes-brazilian-lrg-framework-2026-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "ITAUSA SA",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "itausa sa",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/itausa-sa-17-12-2026"
+  }
+ ]
+}
