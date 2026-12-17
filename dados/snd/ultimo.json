@@ -2,16 +2,16 @@
  "fonte": "SND - debentures.com.br (ANBIMA/B3)",
  "urls": {
   "caracteristicas": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?Ativo=",
-  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=16/12/2026&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
+  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=17/12/2026&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
  },
- "data_referencia": "2026-12-16",
- "gerado_em": "2026-12-16T19:35:27+00:00",
+ "data_referencia": "2026-12-17",
+ "gerado_em": "2026-12-17T15:58:19+00:00",
  "fonte_gerado_em": {
-  "caracteristicas": "2026-12-16T16:35:00",
-  "agenda": "2026-12-16T16:35:05"
+  "caracteristicas": "2026-12-17T12:57:54",
+  "agenda": "2026-12-17T12:57:58"
  },
  "universo_codigos": 1249,
- "universo_cnpjs": 375,
+ "universo_cnpjs": 376,
  "emissores_com_vencimento_24m": 303,
  "top10_vencimento_24m": [
   {
@@ -59,15 +59,15 @@
   {
    "cnpj_emissor": "21314559000166",
    "emissor": "MOVIDA PARTICIPACOES S/A",
-   "venc_0_24m": 3249424454.46,
+   "venc_0_24m": 3249777583.46,
    "pct_saldo_0_24m": 18.7,
    "saldo_estimado": false
   },
   {
    "cnpj_emissor": "23373000000132",
    "emissor": "VAMOS LOCACAO DE CAMINHOES MAQUINAS E EQUIPAMENTOS S.A.",
-   "venc_0_24m": 3151882448.21,
-   "pct_saldo_0_24m": 36.6,
+   "venc_0_24m": 3147014940.85,
+   "pct_saldo_0_24m": 36.5,
    "saldo_estimado": false
   },
   {
@@ -80,24 +80,24 @@
   {
    "cnpj_emissor": "33042730000104",
    "emissor": "COMPANHIA SIDERURGICA NACIONAL",
-   "venc_0_24m": 2894471000.0,
-   "pct_saldo_0_24m": 51.6,
+   "venc_0_24m": 2880954000.0,
+   "pct_saldo_0_24m": 51.5,
    "saldo_estimado": false
   }
  ],
  "diagnostico": {
   "lidos": {
-   "caracteristicas": 10145,
-   "agenda": 93667
+   "caracteristicas": 10150,
+   "agenda": 93956
   },
   "gravados": {
-   "caracteristicas": 2015,
-   "agenda": 30245,
-   "vencimentos_emissor": 375
+   "caracteristicas": 2016,
+   "agenda": 30242,
+   "vencimentos_emissor": 376
   },
   "descartados": {
-   "caracteristicas_fora_do_universo": 8130,
-   "agenda_fora_do_universo": 63422,
+   "caracteristicas_fora_do_universo": 8134,
+   "agenda_fora_do_universo": 63714,
    "motivo": "CNPJ do emissor sem papel em dados/ultimo.json, ou papel excluido do SND fora do painel",
    "codigos_do_universo_sem_snd": []
   },
