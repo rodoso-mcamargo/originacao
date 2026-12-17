@@ -505,20 +505,6 @@
       "vara": "MARINGÁ - 1ª VARA CÍVEL"
     },
     {
-      "chave": "datajud:10042471820268130241",
-      "classe": "Recuperação Judicial",
-      "data_ajuizamento": "20261008130002",
-      "empresa": null,
-      "fonte": "datajud",
-      "novo": false,
-      "numero_processo": "10042471820268130241",
-      "primeiro_visto": "2026-11-06",
-      "tipo": "recuperacao_judicial",
-      "tribunal": "TJMG",
-      "url": null,
-      "vara": "1ª Vara Cível, Criminal e de Execuções Penais da Comarca de Esmeraldas"
-    },
-    {
       "chave": "datajud:00043825520268160179",
       "classe": "Recuperação Judicial",
       "data_ajuizamento": "20261007200256",
@@ -533,18 +519,32 @@
       "vara": "CURITIBA - 24ª VARA CÍVEL"
     },
     {
-      "chave": "datajud:10017997120268130694",
-      "classe": "Recuperação Judicial",
-      "data_ajuizamento": "20261007183607",
+      "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMifkFVX3lxTE5MVVotOWhUOVhUajJOZGJCeHJRUXJBdnBOSVVKVm9sMG02OUFvRThiTlljZ1BRMmplazRydnM3cm9pWjJkNkE2UGprVXExZWxxcUFFMlgtV1BwUjZGUVlUMFJMeWkxRTFRQzJzNUxWMDM2LUpZMmFUVDMtX2pzQQ?oc=5",
+      "consulta": "\"pedido de recuperação judicial\" empresa",
+      "data_publicacao": "Thu, 17 Dec 2026 10:49:06 GMT",
       "empresa": null,
-      "fonte": "datajud",
-      "novo": false,
-      "numero_processo": "10017997120268130694",
-      "primeiro_visto": "2026-10-24",
-      "tipo": "recuperacao_judicial",
-      "tribunal": "TJMG",
-      "url": null,
-      "vara": "1ª Vara Cível da Comarca de Três Pontas"
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Qintess entra em recuperação judicial",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MVVotOWhUOVhUajJOZGJCeHJRUXJBdnBOSVVKVm9sMG02OUFvRThiTlljZ1BRMmplazRydnM3cm9pWjJkNkE2UGprVXExZWxxcUFFMlgtV1BwUjZGUVlUMFJMeWkxRTFRQzJzNUxWMDM2LUpZMmFUVDMtX2pzQQ?oc=5",
+      "veiculo": "Baguete"
+    },
+    {
+      "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMid0FVX3lxTE5IbFZBbzBDX1NMNDRCV2c0U1dBVUphWUJXQm9DTTcxdnlnaWI1RnJWUUpFTTJ0MXBILWVoUlR1OFcyeE1uZWZGbjBuaFFqUk16VWVpeElyYm9RRlZVUEUzTTFxNzRjNnNMUWRiU1Q2dGhvZ2Y5X1o4?oc=5",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Thu, 17 Dec 2026 06:49:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Optimum Communications, de Drahi, pede recuperação judicial",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IbFZBbzBDX1NMNDRCV2c0U1dBVUphWUJXQm9DTTcxdnlnaWI1RnJWUUpFTTJ0MXBILWVoUlR1OFcyeE1uZWZGbjBuaFFqUk16VWVpeElyYm9RRlZVUEUzTTFxNzRjNnNMUWRiU1Q2dGhvZ2Y5X1o4?oc=5",
+      "veiculo": "TradingView"
     },
     {
       "buscador": "google_news",
@@ -553,7 +553,7 @@
       "data_publicacao": "Wed, 16 Dec 2026 18:50:27 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-16",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Quando a recuperação judicial vira o segundo ato da fraude",
@@ -567,7 +567,7 @@
       "data_publicacao": "Wed, 16 Dec 2026 16:20:00 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-16",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Grupo Fictor, que tentou comprar o Banco Master, apresenta laudos à Justiça e contesta pedido de falência",
@@ -595,12 +595,26 @@
       "data_publicacao": "Wed, 16 Dec 2026 11:33:00 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": true,
+      "novo": false,
       "primeiro_visto": "2026-12-16",
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Em MT, piloto da Porsche Cup pede recuperação judicial de R$ 180 milhões, aponta BBC",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajNWaWFjZUxEMkNLeHdMUHl3YXctVk52dDhMTGhTQVNsUFF3VHduRkFSUjItN2dpdWljTGNQLTRWdklCb2tFb25TaXRpSDBjOExnUjdqUDFTdmNCREttTy11RGNuNTQ4eUdYZmdFQ2hqQklCRmt6REp5bHlrb1lMOXpzOGJoaGdyV1RYOHhZLVVpNnBTVFlRSjlqTmpLQ211Z1loVDhJdGh2Umo1eVVlaFpQcjJtTDU2YWx3Z2F1cw?oc=5",
       "veiculo": "Rdnews"
+    },
+    {
+      "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMiygFBVV95cUxNRmlUYlRKT0p3NTlnOGN0UlAyQ0lsSXU2M2hhUnhUT28xcDNLOWR6cENjdXFpS0wzTDJtckR5aGtYRTl0ZXZjMDFBNmxEcFJrU3ppUGZLT3dpZ1ZFWnR1WmpIWkZ1Z3FYWkdnYWluaWdfd0JEU2l1bndtcUw5U3JzWnY1ZEF5dEZjM1hES0ZtZmdSSlBhcUNLREo2VHBvNk1Wa2RRZW42dURya1FkSHByekJEOUd5T21LelNIMnN5NHI2NXN5enAxc3d30gHYAUFVX3lxTFBjMmFKb3ozOGdPcjFFdVNETk1rekVtNXhQUWdOS2NtLXROTXVhYlZ2UmhwajN3RFBzUmgyN1lWV1oyLWdYU0oxX1dnLXV2Sno0cHAxdVIwcXJPb0tvTW5RZkpSRGx0Y3lHNmdmdFJqOFNXS24waGgwdERHajVDY25yQnp0Q2c0b25YYXM3c2FNYmNETVk4VjU5VEdTaEVLVWNtWlpvVE9FSm4tT3V1YmRQWEtZY0tkWWxWdGJrQXM2dWxPUnZtMXdYNWZ0M201ZHphOXhYYllvRQ?oc=5",
+      "consulta": "\"pedido de recuperação judicial\" empresa",
+      "data_publicacao": "Tue, 15 Dec 2026 23:53:02 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": false,
+      "primeiro_visto": "2026-12-16",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Credores aprovam plano de recuperação judicial da Casa & Vídeo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRmlUYlRKT0p3NTlnOGN0UlAyQ0lsSXU2M2hhUnhUT28xcDNLOWR6cENjdXFpS0wzTDJtckR5aGtYRTl0ZXZjMDFBNmxEcFJrU3ppUGZLT3dpZ1ZFWnR1WmpIWkZ1Z3FYWkdnYWluaWdfd0JEU2l1bndtcUw5U3JzWnY1ZEF5dEZjM1hES0ZtZmdSSlBhcUNLREo2VHBvNk1Wa2RRZW42dURya1FkSHByekJEOUd5T21LelNIMnN5NHI2NXN5enAxc3d30gHYAUFVX3lxTFBjMmFKb3ozOGdPcjFFdVNETk1rekVtNXhQUWdOS2NtLXROTXVhYlZ2UmhwajN3RFBzUmgyN1lWV1oyLWdYU0oxX1dnLXV2Sno0cHAxdVIwcXJPb0tvTW5RZkpSRGx0Y3lHNmdmdFJqOFNXS24waGgwdERHajVDY25yQnp0Q2c0b25YYXM3c2FNYmNETVk4VjU5VEdTaEVLVWNtWlpvVE9FSm4tT3V1YmRQWEtZY0tkWWxWdGJrQXM2dWxPUnZtMXdYNWZ0M201ZHphOXhYYllvRQ?oc=5",
+      "veiculo": "O GLOBO"
     },
     {
       "buscador": "google_news",
@@ -615,6 +629,20 @@
       "titulo": "Dono do Habib's e Ragazzo declara dívida de R$ 265 milhões, usa fazenda de gado para blindar bens e enfrenta bloqueio de bancos em SP",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOck9kU2Z6VkhadWxlaGNJOUZnOVY2bktBTVNiMUp5QnY5VXFkbFgxd3BqQmw2eEZOZExOQ0tna2VHM3RpdnF6Vjc3Wk5POVNqYnQwWTVVV0FDTUlaZXVRbUNMMHhLQk95NDlneWVyWWluLU0zWEJCZXNyZHZ6QmJYNXRXQ3dDZTdzR0ZwYnlOdjBqMVF0dTRNc1AxQkZnemp4RVNjYkpvVU0wOHgzaGd6WkdibHJiZjJRUkx1VjM1WHVKV29VejU1ZFNmQnBqVklmSjFSbXVhd2xIOEV1VVQ0WVVhd2U4T1A1MGItVTZobTl2MnozMW9fV3BMalk?oc=5",
       "veiculo": "Gazeta de São Paulo"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a870503465e956e8a90b07be138&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fsafira-energia-entra-com-pedido-de-recuperacao-judicial%2f&c=16599545340925354458&mkt=pt-br",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
+      "data_publicacao": "Tue, 15 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Safira Energia entra com pedido de recuperação judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a870503465e956e8a90b07be138&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fsafira-energia-entra-com-pedido-de-recuperacao-judicial%2f&c=16599545340925354458&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -713,6 +741,34 @@
       "titulo": "Grupo Becker consegue recuperação judicial com dívida de R$ 66,8 milhões e aponta garantias a empresa da filha",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc0Nza3FKRXI2QzZNUExQUXJyeGFDaUxOMFZ5RnJSRTZLM1J2dktJMV83d1hrNUFKaVZUYmJwN3FPTG5TY05XSWx6SmxRQmVENHZNRGNTRF9Dd1VZZVpCMmZISjg0cUhVcWxheTNEdGRrSGFwX0s1bmRWYWh3M0wxaktYRmFOTDk3dkQwYWVXaHdxNTdHWDZ5Vl9wYjI4Ui02aXl0RFJwakxZSjdvUDVqLUhWNzlmZ2tId0U1SGRxX0RXTkhxMU9fNUFRdG81OFZwcUFGblM0MmY5ZmtldjYtZldTVF9NWmljS1E?oc=5",
       "veiculo": "Infoverus"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a873bf8486faf5726ea04103520&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "JAC Motors pede recuperação judicial com R$ 239 milhões em dívidas",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a873bf8486faf5726ea04103520&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a8a67ec435ebb3ef7adefc6878f&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
+      "data_publicacao": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para Recuperação Judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a8a67ec435ebb3ef7adefc6878f&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -853,6 +909,20 @@
       "titulo": "Com dívida de R$ 43 milhões, dona da marca infantil Boca Grande pede recuperação judicial em Jaraguá do Sul",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNOW5IajVacXc1b1JsbGVWbHhMQVQtSzFQWWRuTzhiT0lKd0xnR0ZUSUlhZWVvVUkwZUszaFRCQ3FNZGFpRHEzVHRpTHFMWmZiLUJFUlZjbWRraVgwdlJpWkN4TWp0LXBDaXZldGRRU0VQWUwydmNmSjI0RjhPeTVyM2hQWFlNT0p0RkhPd3p4RnJKYXc3U3VERTZlbWh6bHhFbWphSlhhdXlnUmlaMnVVQlB5eWp2MVNPdHZsZWdlUGF1LWZRZ2VYSXdMT3UzRWpfMkNJTndnNUxJb1RnWHVQUXJlMkJERzZ6MEZYcnR3?oc=5",
       "veiculo": "NSC Total"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a873bf8486faf5726ea04103520&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fjac-motors-pede-recuperacao-judicial-com-dividas-de-r-239-milhoes%2f&c=3539238071704544678&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Fri, 11 Dec 2026 15:59:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "JAC Motors pede recuperação judicial com dívidas de R$ 239 milhões",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a873bf8486faf5726ea04103520&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fjac-motors-pede-recuperacao-judicial-com-dividas-de-r-239-milhoes%2f&c=3539238071704544678&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -1065,18 +1135,18 @@
       "veiculo": "ESPN Brasil"
     },
     {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZUbnlObDZkLUNPbjVQZlgxRngwbWJnQWg3OGpBZm1rOUxpa0FyN1RxdXZuOU12X3lTeS1RQWdZc0VZakJVVndrRS1wTVY4RXZmcERZQjdCRFRham8xUzBacFYzM19ONmVtYk5tTWZ0U3JxRzUtUi1CTHd0Q291OFBvaHJ0a2ZocExva3RWTS1MR2JmdGpEbnhaU29UdDBrTjZvQkRYTUhkUWZTajdwUXJfOFE?oc=5",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Wed, 09 Dec 2026 19:46:04 GMT",
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a870503465e956e8a90b07be138&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fcasas-bahia-pedido-recuperacao-judicial-npr%2f&c=9581747771373152560&mkt=pt-br",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
+      "data_publicacao": "Wed, 09 Dec 2026 16:00:00 GMT",
       "empresa": null,
       "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-12-10",
+      "novo": true,
+      "primeiro_visto": "2026-12-17",
       "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Ponte Preta recorre à recuperação judicial em meio à grave crise financeira",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZUbnlObDZkLUNPbjVQZlgxRngwbWJnQWg3OGpBZm1rOUxpa0FyN1RxdXZuOU12X3lTeS1RQWdZc0VZakJVVndrRS1wTVY4RXZmcERZQjdCRFRham8xUzBacFYzM19ONmVtYk5tTWZ0U3JxRzUtUi1CTHd0Q291OFBvaHJ0a2ZocExva3RWTS1MR2JmdGpEbnhaU29UdDBrTjZvQkRYTUhkUWZTajdwUXJfOFE?oc=5",
-      "veiculo": "Hortonews"
+      "titulo": "Casas Bahia entra com pedido de recuperação judicial, após prejuízo de R$ 10,1 bi no 2º trimestre",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b240a870503465e956e8a90b07be138&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fcasas-bahia-pedido-recuperacao-judicial-npr%2f&c=9581747771373152560&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -1175,6 +1245,20 @@
       "titulo": "Casas Bahia enfrenta pedidos de despejo de três centros de distribuição e cobrança de R$ 58,5 mi",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbEk0NDM4WmdydmVIOXNLcFQ3dmxzNFV0a3Q0TERBSDkybzFUNjNYOGxxRUFydzdsMlZaZjhSX0gyWEpsNmN3N1EtUGpFVWx2endrZlhmTjVRTUt5QmlZV28yN3lqSnRBbFZOV0lHQ0V3aUJxbEgwNGpnVEpkREs3Mm5HNGZNNFJFbjJoNVpJbmZiQ1BlQ1NldkRVQm1YYXh3Tkc2RDFEbzJCaElTUjdOUGpkV1V3TjVxeWVOaEF1czJxM294a0t5c19XZXgwbjczcVBBSWRvQkYzeFdYZFFRV3NBbDg0dWJB0gHuAUFVX3lxTE84SllCM2VOOFRBMkNNMUZyMDdlQWFOTXd1STlQUGd5bFVlRDEwV2dhelVHN3FaOU1RSndEN2xaLWRhOXp3Q21aWnM4YUtmb2pXRXFQNGZxYkUxZ2NJbjdVVXNDU1JrQzVmODlZMXdEMENNdnRZU2Rva2MtZ1gzV0R1aE1kVTRuTmF3MjRwWHptZzAzRmxQcFNuQUVlSnJ1NE12U0dORlM2eHJnRUVueXVaek1IWE9XVFNqWGFxSDVNZ1gtZi1fRDFvQnhmQllEdDYzaTdHdEQzRllsbFR1UGxKanJ5VXpjRnZLWmJmU2c?oc=5",
       "veiculo": "Estadão"
+    },
+    {
+      "buscador": "google_news",
+      "chave": "noticia:https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZUbnlObDZkLUNPbjVQZlgxRngwbWJnQWg3OGpBZm1rOUxpa0FyN1RxdXZuOU12X3lTeS1RQWdZc0VZakJVVndrRS1wTVY4RXZmcERZQjdCRFRham8xUzBacFYzM19ONmVtYk5tTWZ0U3JxRzUtUi1CTHd0Q291OFBvaHJ0a2ZocExva3RWTS1MR2JmdGpEbnhaU29UdDBrTjZvQkRYTUhkUWZTajdwUXJfOFE?oc=5",
+      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
+      "data_publicacao": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": false,
+      "primeiro_visto": "2026-12-10",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Ponte Preta recorre à recuperação judicial em meio à grave crise financeira",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZUbnlObDZkLUNPbjVQZlgxRngwbWJnQWg3OGpBZm1rOUxpa0FyN1RxdXZuOU12X3lTeS1RQWdZc0VZakJVVndrRS1wTVY4RXZmcERZQjdCRFRham8xUzBacFYzM19ONmVtYk5tTWZ0U3JxRzUtUi1CTHd0Q291OFBvaHJ0a2ZocExva3RWTS1MR2JmdGpEbnhaU29UdDBrTjZvQkRYTUhkUWZTajdwUXJfOFE?oc=5",
+      "veiculo": "Hortonews"
     },
     {
       "buscador": "google_news",
@@ -5784,20 +5868,6 @@
     },
     {
       "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMidEFVX3lxTE1QY2dXQVBJbEthU1ZNOThNbThxU0M1X2NETzNKclI1cW9lSVVNRm8wUFBZamJ5V1hUY01WQ2VyOEJ5b094ckhSeS1kbmZEQWpoWHFHR3dxaWlUVkFJRUFQUlZaS3VVYlBtMVdFUmZZanVFa0lU?oc=5",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 18:59:46 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "__loma_test_1794924873",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QY2dXQVBJbEthU1ZNOThNbThxU0M1X2NETzNKclI1cW9lSVVNRm8wUFBZamJ5V1hUY01WQ2VyOEJ5b094ckhSeS1kbmZEQWpoWHFHR3dxaWlUVkFJRUFQUlZaS3VVYlBtMVdFUmZZanVFa0lU?oc=5",
-      "veiculo": "Itamaraju Notícias"
-    },
-    {
-      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTENXVk56emFzSWpBRVJ3Y0NqWVozOE9PUHJHeF9Wa3FsdVJFb3oxcXB5SmVnMHVqMGotYkNuY0hjNkFzOWtheW5aS1NiMUwwVFJ0QUtyU04zRVNlSzBtU1h1RjZ2UWQzOGhCSENwS05HTWxxMjhQZWhjd0lNaXZKcHMwZ3oxNGVFNlNEWmlzdkJWZ3c2dVgyOHp5MHBqN0JtTzU5dFhveHZNN1dUR1ZxUEljcHhMUU1ZSFhzMUktNUduWmsxamJ4VW4wTEtGMWJjU1dnSHEtYUFJa21kT1JpMVdQbU0?oc=5",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 17 Nov 2026 18:57:00 GMT",
@@ -5823,20 +5893,6 @@
       "titulo": "Recuperação judicial do Corinthians: clube pede cautelar",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZWFJMNkZKckMweFEtZkRsUUx3cFNWR3hQRGRiLWFPUmdrRS1uNk9yS1BmcUhtR2ZOVkI5QmxRbFdfaVFXbkQtRjEzMVpLZm9XTTM5VmxGYlBuenpBdHVTS0NVWlhOcC1jWFB0Y2ZuWVpQcEl1dXdnQVUtTFhwZw?oc=5",
       "veiculo": "comunhao.com.br"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMifkFVX3lxTE96b1d5OFl6SGJ4YlVDQ1kybERFWE1NZm9SSG1fWU1FT2h3SmM5NmNvYkhMcGRWOC1WRG12UTd3UElfTVhwbzFTTlYwVERpeFp6VU1Jd19UQUQ3UkNjT2pUeDVSSERjbDRKcVBfWC1URk9mVnVGRVBYWHJiQnYzZw?oc=5",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 18:55:13 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Recuperação judicial do Corinthians: clube pede cautelar",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96b1d5OFl6SGJ4YlVDQ1kybERFWE1NZm9SSG1fWU1FT2h3SmM5NmNvYkhMcGRWOC1WRG12UTd3UElfTVhwbzFTTlYwVERpeFp6VU1Jd19UQUQ3UkNjT2pUeDVSSERjbDRKcVBfWC1URk9mVnVGRVBYWHJiQnYzZw?oc=5",
-      "veiculo": "ES Brasil"
     },
     {
       "buscador": "google_news",
@@ -5921,20 +5977,6 @@
       "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para Recuperação Judicial",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSzdkMF82RDZkQnhGUUpLel9rU2R4RTFtcFRaTWRqNjM2R2g3WnZ0cllPMEtjZlFNNVhaS2pMT05OQnhsMmkzWFlPS0VtZ0p3eWpUdDBIVUNyc3pTVmlXR2phdXhJWXoxd3pXWktHVEhQOWNBMFNBeHZ6X09ONVB4RU1raV9Cc2pHMXNaN2hDZnJ4ajFfYUtlSTlOd3lzS3l0Zmw5YjhkMEtReHFUd1lsWUV5TTN2R0VGM2FTczAzYzRXcVIwRm9SNTJKSGMtUktkN0E?oc=5",
       "veiculo": "Estadão"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkhvU0R2TXBVRXZDQ2F2MnRsLVNoV1AtY05BX3lNQzZ1Yi1QNVRoUHJjV3JZRFk2WjJ4aTg5elVUNEE4RFNiRkFDMTIyYWk0NFBobjlOTzA4V2VlcHBOTjVrNWJRNkRWOVBwZjNWU0xOb1Q2VzVUVnhUSGNOTHRKSA?oc=5",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 16:07:56 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians entra com pedido de tutela cautelar e pensa em Recuperação Judicial",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSkhvU0R2TXBVRXZDQ2F2MnRsLVNoV1AtY05BX3lNQzZ1Yi1QNVRoUHJjV3JZRFk2WjJ4aTg5elVUNEE4RFNiRkFDMTIyYWk0NFBobjlOTzA4V2VlcHBOTjVrNWJRNkRWOVBwZjNWU0xOb1Q2VzVUVnhUSGNOTHRKSA?oc=5",
-      "veiculo": "Portal ABC do ABC"
     },
     {
       "buscador": "google_news",
@@ -6260,20 +6302,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fesbrasil.com.br%2frecuperacao-judicial-corinthians-tutela-cautelar%2f&c=16196869504498270533&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 10:55:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians pede tutela cautelar e caminha para recuperação",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fesbrasil.com.br%2frecuperacao-judicial-corinthians-tutela-cautelar%2f&c=16196869504498270533&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b08975556f24af485f2653b7a647bf5&url=https%3a%2f%2fveja.abril.com.br%2fcoluna%2ffaria-lima-news%2fcorinthians-pede-tutela-cautelar-para-renegociar-divida-de-r-28-bilhoes%2f&c=17455431928966512179&mkt=pt-br",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 17 Nov 2026 10:18:00 GMT",
@@ -6354,20 +6382,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Corinthians pede tutela cautelar para renegociar dívida de R$ 2,8 bilhões",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff4aaf734f39a93402bf5aa635e3&url=https%3a%2f%2fveja.abril.com.br%2fcoluna%2ffaria-lima-news%2fcorinthians-pede-tutela-cautelar-para-renegociar-divida-de-r-28-bilhoes%2f&c=17455431928966512179&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fveja.abril.com.br%2fcoluna%2ffaria-lima-news%2fcorinthians-pede-tutela-cautelar-para-renegociar-divida-de-r-28-bilhoes%2f&c=17455431928966512179&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 10:18:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians pede tutela cautelar para renegociar dívida de R$ 2,8 bilhões",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fveja.abril.com.br%2fcoluna%2ffaria-lima-news%2fcorinthians-pede-tutela-cautelar-para-renegociar-divida-de-r-28-bilhoes%2f&c=17455431928966512179&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -6494,20 +6508,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para recuperação judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff4aaf734f39a93402bf5aa635e3&url=https%3a%2f%2fesportes.r7.com%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial-17112026%2f&c=4468966600998021726&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fesportes.r7.com%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial-17112026%2f&c=4468966600998021726&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 10:09:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para recuperação judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fesportes.r7.com%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial-17112026%2f&c=4468966600998021726&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -6648,20 +6648,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Corinthians pede tutela cautelar na Justiça de SP e se aproxima de recuperação judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff4aaf734f39a93402bf5aa635e3&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fother%2fcorinthians-pede-tutela-cautelar-na-justi%25C3%25A7a-de-sp-e-se-aproxima-de-recupera%25C3%25A7%25C3%25A3o-judicial%2far-AA2hDQMn&c=2580856320716311508&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fother%2fcorinthians-pede-tutela-cautelar-na-justi%25C3%25A7a-de-sp-e-se-aproxima-de-recupera%25C3%25A7%25C3%25A3o-judicial%2far-AA2hDQMn&c=2580856320716311508&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 09:00:32 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians pede tutela cautelar na Justiça de SP e se aproxima de recuperação judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fother%2fcorinthians-pede-tutela-cautelar-na-justi%25C3%25A7a-de-sp-e-se-aproxima-de-recupera%25C3%25A7%25C3%25A3o-judicial%2far-AA2hDQMn&c=2580856320716311508&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -6876,20 +6862,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.meutimao.com.br%2fnoticias-do-corinthians%2f544212%2fcorinthians-protocola-pedido-de-tutela-cautelar-de-olho-em-processo-de-recuperacao-judicial&c=14169219104773679858&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 06:22:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians protocola pedido de tutela cautelar de olho em processo de Recuperação Judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.meutimao.com.br%2fnoticias-do-corinthians%2f544212%2fcorinthians-protocola-pedido-de-tutela-cautelar-de-olho-em-processo-de-recuperacao-judicial&c=14169219104773679858&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b08975556f24af485f2653b7a647bf5&url=https%3a%2f%2ftribunadejundiai.com.br%2fmais%2fesportes%2fcorinthians-solicita-tutela-cautelar-medida-anterior-a-uma-recuperacao-judicial%2f&c=3636726167366487396&mkt=pt-br",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 17 Nov 2026 05:12:00 GMT",
@@ -7016,20 +6988,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2ftribunadejundiai.com.br%2fmais%2fesportes%2fcorinthians-solicita-tutela-cautelar-medida-anterior-a-uma-recuperacao-judicial%2f&c=3636726167366487396&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 05:12:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians solicita tutela cautelar, medida anterior a uma recuperação judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2ftribunadejundiai.com.br%2fmais%2fesportes%2fcorinthians-solicita-tutela-cautelar-medida-anterior-a-uma-recuperacao-judicial%2f&c=3636726167366487396&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b08975556f24af485f2653b7a647bf5&url=https%3a%2f%2fabcdoabc.com.br%2fcorinthians-entra-com-pedido-de-tutela-cautela%2f&c=17374123934746040953&mkt=pt-br",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 17 Nov 2026 05:07:00 GMT",
@@ -7152,20 +7110,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Corinthians entra com pedido de tutela cautelar e pensa em Recuperação Judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff4aaf734f39a93402bf5aa635e3&url=https%3a%2f%2fabcdoabc.com.br%2fcorinthians-entra-com-pedido-de-tutela-cautela%2f&c=17374123934746040953&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fabcdoabc.com.br%2fcorinthians-entra-com-pedido-de-tutela-cautela%2f&c=17374123934746040953&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 17 Nov 2026 05:07:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians entra com pedido de tutela cautelar e pensa em Recuperação Judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fabcdoabc.com.br%2fcorinthians-entra-com-pedido-de-tutela-cautela%2f&c=17374123934746040953&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -7407,20 +7351,6 @@
       "veiculo": ""
     },
     {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.vavel.com%2fbr%2ffutebol%2f2026%2f11%2f16%2fcorinthians%2f1279555-corinthians-prepara-pedido-de-recuperacao-judicial-em-meio-a-pedido-de-intervencao-e-crise-politica.html&c=9769722268245729684&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Mon, 16 Nov 2026 15:37:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Corinthians prepara pedido de Recuperação Judicial em meio a pedido de Intervenção e crise política",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fwww.vavel.com%2fbr%2ffutebol%2f2026%2f11%2f16%2fcorinthians%2f1279555-corinthians-prepara-pedido-de-recuperacao-judicial-em-meio-a-pedido-de-intervencao-e-crise-politica.html&c=9769722268245729684&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMigAJBVV95cUxPZURaMnBnYjUyR2xvSzUyRXdJc3ItTjhsSWpldVV3RlFOdTBfTER6ZzV1eGRWbGMyaFhmZnpfVjlRekk4WHB4UklEZXdxWTZZN1NEcnVoYjhWR042ZVdlZ0p0Y25aT3lMNUc3OTdDeW5Id19PWVFlYnhNdUFXM1hQLVVOMURUalRNTWYyYVQtU2h0WVVKN3JzcGZXVU45NDBPcklRSXJkMTk2cGEzSnBvWHJtamVDaXdqQkN3T2JCZW55THBIMklYYTM2TUJNTnBBUVgwTmNMYlM1WHlNTDV0MEszTlBTeVdDbmZ6ZGNnd3YzVFBZWTJkUk1QVDZtUHhO?oc=5",
       "consulta": "\"pede recuperação judicial\"",
@@ -7575,20 +7505,6 @@
       "veiculo": ""
     },
     {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb1584afc485a81751b4f66a1d387&url=https%3a%2f%2foantagonista.com.br%2fmundo%2frede-de-piscinas-com-mais-de-850-lojas-pede-recuperacao-judicial-e-fecha-76-unidades-enquanto-tenta-eliminar-cerca-de-90-de-suas-dividas%2f&c=4673068214504105234&mkt=pt-br",
-      "consulta": "\"pede recuperação judicial\"",
-      "data_publicacao": "Sun, 15 Nov 2026 08:23:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Rede de piscinas com mais de 850 lojas pede recuperação judicial e fecha 76 unidades enquanto tenta eliminar cerca de 90% de suas dívidas",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb1584afc485a81751b4f66a1d387&url=https%3a%2f%2foantagonista.com.br%2fmundo%2frede-de-piscinas-com-mais-de-850-lojas-pede-recuperacao-judicial-e-fecha-76-unidades-enquanto-tenta-eliminar-cerca-de-90-de-suas-dividas%2f&c=4673068214504105234&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMjYwZnZpenFReW11Mm03bHh3Rm4yTUpKdGdPYzY0VzBaUHJRMi0xMXBFbnRNNVI3YU8zT19hQW9Lb3NaSlY5TVFla181bVN3ZTBSVjE1LW05RHVCbHVkMVd4b3AzNS1BbUNXT01zWnlYSFA2V2lXb1lMWG1fTDJvcFpHVXgtczA3NENSWVlISC1jSjFHSEhJSmRyVU1vMjNWbDItZWlnZ0JrQW5iU1kzc3BzQndENUJLWVVpUVBvRVRWQUxuc1JpQkRjaGROdW1HMjBta3lhZTBZbHpCTUZQQ01vSmZGU2Fk0gHuAUFVX3lxTE5XZVc2S0YtbThsaDRTTWFnTjlZU05JNGtaMDZ6OVZINWI5UlgwS2Q5eGg2Q25RcnJxTHI1ajI0NUxzWnZBODRSUWJGN2xXakpxX2FPZzlfZks0MFZXNmp4Yk5Qb29uTkxuRVZlN1ZfSUpROFA2VHVjUGJHeUdkekd6am9oeXY5VVBsazFKWl8xdk4tMWVwZHFKNk1pV1I2MjVCN2tUTzdNQjZzX2JmOXZFQWI4WlROMW5rOExjVklCY1B6VGRmRHBNTGpxUFpzQ203NnMtSEJYUjF3UVlIVFA3NlhocFJfa0J0OUZMWVE?oc=5",
       "consulta": "\"entra com pedido de recuperação judicial\"",
@@ -7601,20 +7517,6 @@
       "titulo": "Rombo de R$ 250 bilhões expõe farra de financiamentos com \"fazendas fantasmas\" (veja o vídeo)",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMjYwZnZpenFReW11Mm03bHh3Rm4yTUpKdGdPYzY0VzBaUHJRMi0xMXBFbnRNNVI3YU8zT19hQW9Lb3NaSlY5TVFla181bVN3ZTBSVjE1LW05RHVCbHVkMVd4b3AzNS1BbUNXT01zWnlYSFA2V2lXb1lMWG1fTDJvcFpHVXgtczA3NENSWVlISC1jSjFHSEhJSmRyVU1vMjNWbDItZWlnZ0JrQW5iU1kzc3BzQndENUJLWVVpUVBvRVRWQUxuc1JpQkRjaGROdW1HMjBta3lhZTBZbHpCTUZQQ01vSmZGU2Fk0gHuAUFVX3lxTE5XZVc2S0YtbThsaDRTTWFnTjlZU05JNGtaMDZ6OVZINWI5UlgwS2Q5eGg2Q25RcnJxTHI1ajI0NUxzWnZBODRSUWJGN2xXakpxX2FPZzlfZks0MFZXNmp4Yk5Qb29uTkxuRVZlN1ZfSUpROFA2VHVjUGJHeUdkekd6am9oeXY5VVBsazFKWl8xdk4tMWVwZHFKNk1pV1I2MjVCN2tUTzdNQjZzX2JmOXZFQWI4WlROMW5rOExjVklCY1B6VGRmRHBNTGpxUFpzQ203NnMtSEJYUjF3UVlIVFA3NlhocFJfa0J0OUZMWVE?oc=5",
       "veiculo": "Jornal da Cidade Online"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMinwFBVV95cUxNWklnazU3Zk1oWVliUEw5TDEtWUxBajktWTRLVzN6Vjl1T050a2Z5TFg3SkJEMU5OTTJUdThRWnVsMThNY3ppVmh2ajNJMm13M2FpemtEZ2w3d3VqQV80b2pSdkRuYmk3ZlR0QnZvOHJXbW9sYXY4REs0cnpVZFgtdFFIN0dfWjBDM0VFc3JCNF9WVm5OT2d6cGpQSERIMW8?oc=5",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Fri, 13 Nov 2026 19:40:51 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-15",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Reestruturação agroindustrial: Mediação e tutela cautelar",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWklnazU3Zk1oWVliUEw5TDEtWUxBajktWTRLVzN6Vjl1T050a2Z5TFg3SkJEMU5OTTJUdThRWnVsMThNY3ppVmh2ajNJMm13M2FpemtEZ2w3d3VqQV80b2pSdkRuYmk3ZlR0QnZvOHJXbW9sYXY4REs0cnpVZFgtdFFIN0dfWjBDM0VFc3JCNF9WVm5OT2d6cGpQSERIMW8?oc=5",
-      "veiculo": "Migalhas"
     },
     {
       "buscador": "google_news",
@@ -7660,20 +7562,6 @@
     },
     {
       "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGpkLWVmWnVORDg1RlQxRXZMRUIzQXBoV2pBSENVeE0wSEhjeV9JaVdzdjFuT0p2aUJsd3JNWXM0UkJpUUVDR3pzYS1vMjJkT1d2VFJWM0QxMDVuc1dXeFg5UTIxTGJ4aG82Q180MGFhV3NCMExObl9GQnZMajhEc2tDS3BobnlQdDU0RUpFc3MzMEdVaTVGbDlrMi1aVHZpZDhwclBKb0k3U1BObXlvdlBaVHdJWjczTXdEWll2LXpIX1o1aTEtWjRucmdXQk4w0gHWAUFVX3lxTE9GSnlDTTBsdjFHUUVjNl8xeEpEM3licGRJd3VqUlRPWEU3akMtMEliRXdvNThQbjB2ZERCeWhNeDVQbnFoTnJQRFh4dkhKdHlDbUVNRWdKYjl1WGNFMEpxSF9HZTZyYXlLZTlDS3ZRUm9aNGtrNFFkalZjV19kTHJrQ05tTkdUWWFMUFV3b0hYanM4bU54d2JzZC1wWHVXbFVPVHRDQ3prSTdBeGV6b2xkUmVHcU1nbzMtQkZKRXN2TnZIOFJBX3V4cWJwUXZpcEttNWVlcUE?oc=5",
-      "consulta": "\"entra com pedido de recuperação judicial\"",
-      "data_publicacao": "Wed, 11 Nov 2026 21:10:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-12",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Piloto campeão da Copa Truck é preso no Rio de Janeiro em operação contra fraude",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeGpkLWVmWnVORDg1RlQxRXZMRUIzQXBoV2pBSENVeE0wSEhjeV9JaVdzdjFuT0p2aUJsd3JNWXM0UkJpUUVDR3pzYS1vMjJkT1d2VFJWM0QxMDVuc1dXeFg5UTIxTGJ4aG82Q180MGFhV3NCMExObl9GQnZMajhEc2tDS3BobnlQdDU0RUpFc3MzMEdVaTVGbDlrMi1aVHZpZDhwclBKb0k3U1BObXlvdlBaVHdJWjczTXdEWll2LXpIX1o1aTEtWjRucmdXQk4w0gHWAUFVX3lxTE9GSnlDTTBsdjFHUUVjNl8xeEpEM3licGRJd3VqUlRPWEU3akMtMEliRXdvNThQbjB2ZERCeWhNeDVQbnFoTnJQRFh4dkhKdHlDbUVNRWdKYjl1WGNFMEpxSF9HZTZyYXlLZTlDS3ZRUm9aNGtrNFFkalZjV19kTHJrQ05tTkdUWWFMUFV3b0hYanM4bU54d2JzZC1wWHVXbFVPVHRDQ3prSTdBeGV6b2xkUmVHcU1nbzMtQkZKRXN2TnZIOFJBX3V4cWJwUXZpcEttNWVlcUE?oc=5",
-      "veiculo": "Jornal da Cidade Online"
-    },
-    {
-      "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjJlZGUxUkpxTmRVM25rUGVwOTNsOG1hOEtpTzRfdkZDVEVtSjFReTJJUDlRV3VxUUtCUEl3UjJwZGNSOEc4Q2VxcDNid1ZKVHlfbVR2RWJRelNPM2RwNG1GZ2l5YjFmckE3YV9ua3VuSnBUMlZrVlFkQWthMTlZZThfR2p0ZUxoRTBDM0RXMy13Uy1CNlJqbXM4M0NWX3JMMHk5QmxYb292VEpmNENuWkpEck1GNG83TWtR0gHAAUFVX3lxTE52ZGFIbUdINmZOOV9odGpRTnlpUXVYa3V6dDIxRy1oOWxGYnMyaEF4YVBPZVVMUU81ZzZqWXBkdmZtaVlDVF8yWVgwQ2hJdGt1bkY5c2lRMzFlRjBjQVdmWGd6VklXc0hUZXl0QndJd3kxQjBuMnpRckJUcnNqTVNneEFzZTJlanBqVlRLTVBuaGlQdlpVNlZsb0lsWEtaVXNxV1VaWG9mUFFlWkFLck5pOU01R1RxTWdjVVloVnktag?oc=5",
       "consulta": "\"pedido de recuperação judicial\" empresa",
       "data_publicacao": "Wed, 11 Nov 2026 13:29:50 GMT",
@@ -7685,20 +7573,6 @@
       "titulo": "Braskem informa que negociação com credores foi prorrogada até esta quinta-feira",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjJlZGUxUkpxTmRVM25rUGVwOTNsOG1hOEtpTzRfdkZDVEVtSjFReTJJUDlRV3VxUUtCUEl3UjJwZGNSOEc4Q2VxcDNid1ZKVHlfbVR2RWJRelNPM2RwNG1GZ2l5YjFmckE3YV9ua3VuSnBUMlZrVlFkQWthMTlZZThfR2p0ZUxoRTBDM0RXMy13Uy1CNlJqbXM4M0NWX3JMMHk5QmxYb292VEpmNENuWkpEck1GNG83TWtR0gHAAUFVX3lxTE52ZGFIbUdINmZOOV9odGpRTnlpUXVYa3V6dDIxRy1oOWxGYnMyaEF4YVBPZVVMUU81ZzZqWXBkdmZtaVlDVF8yWVgwQ2hJdGt1bkY5c2lRMzFlRjBjQVdmWGd6VklXc0hUZXl0QndJd3kxQjBuMnpRckJUcnNqTVNneEFzZTJlanBqVlRLTVBuaGlQdlpVNlZsb0lsWEtaVXNxV1VaWG9mUFFlWkFLck5pOU01R1RxTWdjVVloVnktag?oc=5",
       "veiculo": "InfoMoney"
-    },
-    {
-      "buscador": "google_news",
-      "chave": "noticia:https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEFtN0V4UVZfZVZvaHlsXzM1RkdHY2VaY1pKYzIxVUg0NU9rVkFUOEpVTm1PZFdrcWR5SXdZUy1yWERzM0VmRWV4ZDdzNE1GREg3N2tQMlZpZkh4dUNVNmlDaUNWb3I3S3I5YzUxdndvMnRvWlJ1a3JSQUNEWV9COGFBZVNPMFRsdkRQUTlRRzZwNE1PVXhIc1UyUFc?oc=5",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Tue, 10 Nov 2026 20:31:23 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": false,
-      "primeiro_visto": "2026-11-11",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Crise no Agronegócio: Recuperação Judicial Atinge 1.416 Empresas",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOEFtN0V4UVZfZVZvaHlsXzM1RkdHY2VaY1pKYzIxVUg0NU9rVkFUOEpVTm1PZFdrcWR5SXdZUy1yWERzM0VmRWV4ZDdzNE1GREg3N2tQMlZpZkh4dUNVNmlDaUNWb3I3S3I5YzUxdndvMnRvWlJ1a3JSQUNEWV9COGFBZVNPMFRsdkRQUTlRRzZwNE1PVXhIc1UyUFc?oc=5",
-      "veiculo": "Diário do Estado"
     },
     {
       "buscador": "google_news",
@@ -7744,20 +7618,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15bdbd64b9eaa3c62c1c40b6d98&url=https%3a%2f%2fwww.infomoney.com.br%2fminhas-financas%2frecuperacao-judicial-bate-recorde-e-atinge-85-mil-empresas-no-brasil-ate-o-3o-tri%2f&c=17818661780364620769&mkt=pt-br",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Tue, 10 Nov 2026 11:32:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Recuperação judicial bate recorde e atinge 8,5 mil empresas no Brasil até o 3º tri",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15bdbd64b9eaa3c62c1c40b6d98&url=https%3a%2f%2fwww.infomoney.com.br%2fminhas-financas%2frecuperacao-judicial-bate-recorde-e-atinge-85-mil-empresas-no-brasil-ate-o-3o-tri%2f&c=17818661780364620769&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aff547d21744162afad4ffc51fe67ae&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
       "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
       "data_publicacao": "Tue, 10 Nov 2026 08:43:00 GMT",
@@ -7782,20 +7642,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Petrobras deixa a mesa e Braskem deve entrar em recuperação judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff4aaf734f39a93402bf5aa635e3&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
-      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
-      "data_publicacao": "Tue, 10 Nov 2026 08:43:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Petrobras deixa a mesa e Braskem deve entrar em recuperação judicial",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15c2fcb433a9477bab5e40ad1cc&url=https%3a%2f%2fpainelpolitico.com%2fpetrobras-deixa-a-mesa-e-braskem-deve-entrar-em-recuperacao-judicial&c=4609495094718694133&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -7870,20 +7716,6 @@
     },
     {
       "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15bdbd64b9eaa3c62c1c40b6d98&url=https%3a%2f%2fdiario360.com.br%2f2026%2f11%2f10%2fbrasil-bate-novo-recorde-de-empresas-em-recuperacao-judicial-e-numero-chega-a-8-478-casos%2f&c=4376883774924472778&mkt=pt-br",
-      "consulta": "\"pedido de recuperação judicial\" empresa",
-      "data_publicacao": "Tue, 10 Nov 2026 04:46:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "BRASIL BATE NOVO RECORDE DE EMPRESAS EM RECUPERAÇÃO JUDICIAL E NÚMERO CHEGA A 8.478 CASOS",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb15bdbd64b9eaa3c62c1c40b6d98&url=https%3a%2f%2fdiario360.com.br%2f2026%2f11%2f10%2fbrasil-bate-novo-recorde-de-empresas-em-recuperacao-judicial-e-numero-chega-a-8-478-casos%2f&c=4376883774924472778&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff46a59e427b984ca161572dfa62&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
       "consulta": "\"pede recuperação judicial\"",
       "data_publicacao": "Tue, 10 Nov 2026 04:40:00 GMT",
@@ -7894,20 +7726,6 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Mercer International (MERC) pede recuperação judicial nos EUA e prevê reduzir dívida em 88%",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afdff46a59e427b984ca161572dfa62&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
-      "veiculo": ""
-    },
-    {
-      "buscador": "bing_news",
-      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb1584afc485a81751b4f66a1d387&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
-      "consulta": "\"pede recuperação judicial\"",
-      "data_publicacao": "Tue, 10 Nov 2026 04:40:00 GMT",
-      "empresa": null,
-      "fonte": "noticia",
-      "novo": true,
-      "primeiro_visto": "2026-11-17",
-      "tipo": "noticia_rj_ou_cautelar",
-      "titulo": "Mercer International (MERC) pede recuperação judicial nos EUA e prevê reduzir dívida em 88%",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afcb1584afc485a81751b4f66a1d387&url=https%3a%2f%2fbr.advfn.com%2fjornal%2f2026%2f11%2fmercer-international-merc-recuperacao-judicial-eua-reducao-divida-88&c=3784130023509053707&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -7939,19 +7757,19 @@
       "veiculo": "Brasil do Trecho"
     }
   ],
-  "gerado_em": "2026-12-16T19:45:12.109791+00:00",
+  "gerado_em": "2026-12-17T16:13:15.418000+00:00",
   "janela_dias": 30,
-  "novos_hoje": 12,
+  "novos_hoje": 7,
   "por_tipo": {
     "falencia": 14,
-    "noticia_rj_ou_cautelar": 528,
-    "recuperacao_judicial": 25
+    "noticia_rj_ou_cautelar": 517,
+    "recuperacao_judicial": 23
   },
   "por_tribunal": {
     "TJAM": 10,
     "TJBA": 1,
     "TJES": 3,
-    "TJMG": 5,
+    "TJMG": 3,
     "TJMT": 4,
     "TJPA": 5,
     "TJPI": 1,
@@ -7959,5 +7777,5 @@
     "TJRN": 1,
     "TJRO": 1
   },
-  "total": 567
+  "total": 554
 }
