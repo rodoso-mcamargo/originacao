@@ -1,7 +1,20 @@
 {
  "data": "2026-12-17",
- "n": 4,
+ "n": 10,
  "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "MRS LOGISTICA SA",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "mrs logistica sa",
+   "url": "https://www.fitchratings.com/research/corporate-finance/mrs-logistica-sa-17-12-2026"
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-17",
@@ -14,6 +27,45 @@
    "instrumento": null,
    "titulo": "vibra energia sa",
    "url": "https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "AND WITHDRAWS D BRA",
+   "escala": "nacional",
+   "acao": "retirada",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch affirms and withdraws d bra ratings of two ambipar subsidiaries",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-and-withdraws-d-bra-ratings-of-two-ambipar-subsidiaries-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "NISSEIS",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch downgrades nisseis rating to bb bra watch negative",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-nisseis-rating-to-bb-bra-watch-negative-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "PREVIS INVESTMENT MANAGEMENT QUALITY",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch assigns previs investment management quality rating at excellent",
+   "url": "https://www.fitchratings.com/research/pt/fund-asset-managers/fitch-assigns-previs-investment-management-quality-rating-at-excellent-17-12-2026"
   },
   {
    "agencia": "fitch",
@@ -31,6 +83,19 @@
   {
    "agencia": "fitch",
    "data": "2026-12-17",
+   "entidade": "BAHIAGAS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms bahiagas rating outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-affirms-bahiagas-rating-outlook-stable-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
    "entidade": "FITCH",
    "escala": "nacional",
    "acao": "relatorio",
@@ -40,6 +105,19 @@
    "instrumento": null,
    "titulo": "fitch ratings publishes brazilian lrg framework 2026",
    "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-ratings-publishes-brazilian-lrg-framework-2026-17-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-17",
+   "entidade": "PORTOSEGS AAA BRA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms portosegs aaa bra rating outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/fitch-affirms-portosegs-aaa-bra-rating-outlook-stable-17-12-2026"
   },
   {
    "agencia": "fitch",
