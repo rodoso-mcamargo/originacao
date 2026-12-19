@@ -1,42 +1,42 @@
 {
  "fonte": "Fundos.NET (B3) - documentos de CRI/CRA",
  "url": "https://fnet.bmfbovespa.com.br/fnet/publico/abrirGerenciadorDocumentosCVM?paginaCertificados=true",
- "data_referencia": "2026-12-18",
+ "data_referencia": "2026-12-19",
  "janela": [
-  "2026-12-14",
-  "2026-12-18"
+  "2026-12-15",
+  "2026-12-19"
  ],
- "gerado_em": "2026-12-18T01:36:48.862965+00:00",
- "documentos_janela": 321,
- "documentos_base": 17159,
- "linhas_universo": 728,
+ "gerado_em": "2026-12-19T01:27:56.438593+00:00",
+ "documentos_janela": 350,
+ "documentos_base": 17254,
+ "linhas_universo": 731,
  "por_classe_universo": {
+  "credito": 35,
   "estrutural": 8,
-  "credito": 32,
   "sem_pauta": 675,
   "nao_classificado": 13
  },
  "por_match_base": {
-  "nenhum": 16766,
-  "codigo": 171,
+  "nenhum": 16860,
+  "codigo": 172,
   "serie_devedor": 222
  },
  "por_categoria_janela": {
-  "Assembleia": 264,
-  "Fato Relevante": 33,
-  "Comunicado ao Mercado": 22,
-  "Aviso aos Investidores": 2
+  "Assembleia": 280,
+  "Fato Relevante": 43,
+  "Comunicado ao Mercado": 24,
+  "Aviso aos Investidores": 3
  },
  "diagnostico": {
-  "lidos": 340,
-  "gravados": 321,
+  "lidos": 374,
+  "gravados": 350,
   "descartados": {
-   "nao_cri_cra (DEB)": 10,
-   "nao_cri_cra (sem emissao: documento da propria securitizadora)": 4,
-   "nao_cri_cra (OTS)": 5
+   "nao_cri_cra (OTS)": 7,
+   "nao_cri_cra (sem emissao: documento da propria securitizadora)": 5,
+   "nao_cri_cra (DEB)": 12
   },
   "erros": {},
-  "requisicoes": 9,
-  "textos_baixados": 0
+  "requisicoes": 10,
+  "textos_baixados": 1
  }
 }
