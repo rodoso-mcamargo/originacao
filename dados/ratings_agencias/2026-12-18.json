@@ -1,7 +1,72 @@
 {
  "data": "2026-12-18",
- "n": 1,
+ "n": 10,
  "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "UNICRED PORTO ALEGRES A BRA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms unicred porto alegres a bra rating outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-unicred-porto-alegres-a-bra-rating-outlook-stable-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "UNICRED RAIZES",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms unicred raizes ratings at a bra f1 bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-unicred-raizes-ratings-at-a-bra-f1-bra-outlook-stable-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "UNICRED SAO PAULOS NATIONAL LT",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms unicred sao paulos national lt rating at a bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-unicred-sao-paulos-national-lt-rating-at-a-bra-outlook-stable-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "UNICRED UNIAOS A BRA F2 BRA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms unicred uniaos a bra f2 bra ratings revises outlook to stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-affirms-unicred-uniaos-a-bra-f2-bra-ratings-revises-outlook-to-stable-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "UNICRED CENTRO SUL",
+   "escala": "nacional",
+   "acao": "elevacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch upgrades unicred centro sul ratings to a bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/banks/fitch-upgrades-unicred-centro-sul-ratings-to-a-bra-outlook-stable-18-12-2026"
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-18",
@@ -14,6 +79,58 @@
    "instrumento": "debentures",
    "titulo": "fitch assigns rating a bra to obas sixth proposed debentures issuance",
    "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-assigns-rating-a-bra-to-obas-sixth-proposed-debentures-issuance-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "SICOOB DTVM_RATING REPORT_DEC2026",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "sicoob dtvm_rating report_dec2026",
+   "url": "https://www.fitchratings.com/research/pt/fund-asset-managers/sicoob-dtvm_rating-report_dec2026-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "TRANSMISSORA JMM 1ST",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch affirms aaa bra rating of transmissora jmm 1st debentures issuance stable outlook",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-aaa-bra-rating-of-transmissora-jmm-1st-debentures-issuance-stable-outlook-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "CONFLUENCIAS 1ST",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": "debentures",
+   "titulo": "fitch affirms confluencias 1st debenture issuance at aa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-confluencias-1st-debenture-issuance-at-aa-bra-outlook-stable-18-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-18",
+   "entidade": "MUNICIPALITY OF NITEROIS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": null,
+   "titulo": "fitch affirms municipality of niterois idrs at bb outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/international-public-finance/fitch-affirms-municipality-of-niterois-idrs-at-bb-outlook-stable-18-12-2026"
   }
  ]
 }

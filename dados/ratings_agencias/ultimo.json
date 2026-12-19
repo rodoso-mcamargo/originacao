@@ -1,34 +1,35 @@
 {
  "data_referencia": "2026-12-18",
- "gerado_em": "2026-12-18T15:09:03-03:00",
+ "gerado_em": "2026-12-18T22:46:39-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 22
+   "fitch": 27
   },
   "por_acao": {
-   "afirmacao": 5,
-   "atribuicao": 5,
+   "afirmacao": 10,
+   "atribuicao": 4,
+   "elevacao": 1,
    "em_revisao": 1,
    "perspectiva_negativa": 1,
    "rebaixamento": 1,
    "relatorio": 8,
    "retirada": 1
   },
-  "base_total": 176,
+  "base_total": 185,
   "base_por_agencia": {
-   "fitch": 174,
+   "fitch": 183,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 57,
+   "afirmacao": 64,
    "atribuicao": 23,
-   "elevacao": 5,
+   "elevacao": 6,
    "em_revisao": 4,
    "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
    "rebaixamento": 18,
-   "relatorio": 56,
+   "relatorio": 57,
    "retirada": 6
   },
   "universo_linhas": 35
@@ -109,12 +110,12 @@
       "urls_research": 500
      }
     ],
-    "lidos": 22,
-    "validos": 22,
-    "novos_na_base": 1,
+    "lidos": 27,
+    "validos": 27,
+    "novos_na_base": 9,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 477,
-     "slug_sem_data": 1
+     "fora_do_brasil_e_fora_do_universo": 471,
+     "slug_sem_data": 2
     },
     "erros": [],
     "fonte": "fitchratings.com"
@@ -202,23 +203,6 @@
     {
      "emissor_painel": "PETRÓLEO BRASILEIRO S/A - PETROBRAS",
      "codigos": "22K0001201;22K0001203;PETR17;PETR18;PETR26;PETR27;PETR28;PETR38",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-15",
-   "entidade": "B3 SA BRASIL BOLSA BALCAO",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/non-bank-financial-institutions/b3-sa-brasil-bolsa-balcao-15-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "B3 S/A - BRASIL, BOLSA, BALCÃO",
-     "codigos": "BSA312;BSA318;BSA319;BSA3A0",
      "tipo_match": "exato",
      "score": 100
     }
