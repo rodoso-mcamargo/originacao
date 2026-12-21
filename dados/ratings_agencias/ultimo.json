@@ -1,41 +1,39 @@
 {
- "data_referencia": "2026-12-18",
- "gerado_em": "2026-12-18T22:46:39-03:00",
+ "data_referencia": "2026-12-21",
+ "gerado_em": "2026-12-21T18:41:19-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 27
+   "fitch": 23
   },
   "por_acao": {
    "afirmacao": 10,
-   "atribuicao": 4,
+   "atribuicao": 3,
    "elevacao": 1,
-   "em_revisao": 1,
-   "perspectiva_negativa": 1,
-   "rebaixamento": 1,
-   "relatorio": 8,
+   "rebaixamento": 2,
+   "relatorio": 6,
    "retirada": 1
   },
-  "base_total": 185,
+  "base_total": 188,
   "base_por_agencia": {
-   "fitch": 183,
+   "fitch": 186,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 64,
-   "atribuicao": 23,
+   "afirmacao": 65,
+   "atribuicao": 24,
    "elevacao": 6,
    "em_revisao": 4,
    "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
-   "rebaixamento": 18,
+   "rebaixamento": 19,
    "relatorio": 57,
    "retirada": 6
   },
   "universo_linhas": 35
  },
  "diagnostico": {
-  "universo_nomes": 467,
+  "universo_nomes": 480,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -110,11 +108,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 27,
-    "validos": 27,
-    "novos_na_base": 9,
+    "lidos": 23,
+    "validos": 23,
+    "novos_na_base": 3,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 471,
+     "fora_do_brasil_e_fora_do_universo": 475,
      "slug_sem_data": 2
     },
     "erros": [],
@@ -169,40 +167,6 @@
     {
      "emissor_painel": "VIBRA ENERGIA S.A",
      "codigos": "VBBR16;VBBR17;VBBR18;VBBR26;VBBRA0;VBBRA1",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-16",
-   "entidade": "RUMO STAKE SALE DOES NOT ALLEVIATE COSANS CASH FLOW PRESSURES",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/pt/corporate-finance/rumo-stake-sale-does-not-alleviate-cosans-cash-flow-pressures-16-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "RUMO S/A",
-     "codigos": "RUMOA2;RUMOA3;RUMOA4;RUMOA5;RUMOA6;RUMOA7;RUMOB3;RUMOB5;RUMOB6;RUMOB7",
-     "tipo_match": "fuzzy",
-     "score": 100.0
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-16",
-   "entidade": "PETROLEO BRASILEIRO SA PETROBRAS",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/corporate-finance/petroleo-brasileiro-sa-petrobras-16-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "PETRÓLEO BRASILEIRO S/A - PETROBRAS",
-     "codigos": "22K0001201;22K0001203;PETR17;PETR18;PETR26;PETR27;PETR28;PETR38",
      "tipo_match": "exato",
      "score": 100
     }

@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-21",
+ "n": 3,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-21",
+   "entidade": "VIX LETS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "positiva",
+   "instrumento": null,
+   "titulo": "fitch affirms vix lets at aa bra outlook positive",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-vix-lets-at-aa-bra-outlook-positive-21-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-21",
+   "entidade": "SAO TITO",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "negativa",
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades sao tito debentures rating to aa bra outlook negative",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-sao-tito-debentures-rating-to-aa-bra-outlook-negative-21-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-21",
+   "entidade": "FIRST TIME",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "positiva",
+   "instrumento": null,
+   "titulo": "fitch assigns first time rating bbb bra to bullla scd outlook positive",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/fitch-assigns-first-time-rating-bbb-bra-to-bullla-scd-outlook-positive-21-12-2026"
+  }
+ ]
+}
