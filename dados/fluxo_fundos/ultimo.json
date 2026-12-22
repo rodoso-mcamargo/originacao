@@ -1,159 +1,159 @@
 {
- "data_referencia": "2026-12-16",
- "gerado_em": "2026-12-19T00:15:53+00:00",
+ "data_referencia": "2026-12-17",
+ "gerado_em": "2026-12-22T02:38:25+00:00",
  "fonte": "CVM - informe diario de fundos (inf_diario_fi) e cadastro pos-175 (registro_fundo_classe)",
- "universo": 2524,
+ "universo": 2525,
  "totais": {
   "credito_privado": {
-   "n_fundos": 1114.0,
-   "pl": 2566696215790.0,
-   "liquido": -984440148.0,
-   "liq_5d": -7672397808.0,
-   "pct_5d": -0.317,
-   "liq_21d": -21774249873.0,
-   "pct_21d": -0.87,
-   "liq_63d": -13414453772.0,
-   "pct_63d": -0.542
+   "n_fundos": 1129.0,
+   "pl": 2590959236313.0,
+   "liquido": 866940003.0,
+   "liq_5d": -5889587982.0,
+   "pct_5d": -0.24,
+   "liq_21d": -23302869591.0,
+   "pct_21d": -0.925,
+   "liq_63d": -16485982177.0,
+   "pct_63d": -0.659
   },
   "incentivado_infra": {
-   "n_fundos": 1256.0,
-   "pl": 494082233621.0,
-   "liquido": -1784993767.0,
-   "liq_5d": -7133070783.0,
-   "pct_5d": -2.418,
-   "liq_21d": -26253101386.0,
-   "pct_21d": -7.746,
-   "liq_63d": -54767932107.0,
-   "pct_63d": -14.102
+   "n_fundos": 1241.0,
+   "pl": 490351402824.0,
+   "liquido": -1672576094.0,
+   "liq_5d": -6788099932.0,
+   "pct_5d": -2.343,
+   "liq_21d": -27714560570.0,
+   "pct_21d": -8.246,
+   "liq_63d": -58024989009.0,
+   "pct_63d": -15.008
   },
   "outros": {
-   "n_fundos": 45.0,
-   "pl": 243581227878.0,
-   "liquido": 10831775.0,
-   "liq_5d": 663589784.0,
-   "pct_5d": 0.279,
-   "liq_21d": -5458702046.0,
-   "pct_21d": -2.224,
-   "liq_63d": 7493153028.0,
-   "pct_63d": 3.29
+   "n_fundos": 43.0,
+   "pl": 241609914162.0,
+   "liquido": -449150585.0,
+   "liq_5d": -552167781.0,
+   "pct_5d": -0.232,
+   "liq_21d": -5310893602.0,
+   "pct_21d": -2.183,
+   "liq_63d": 8187246557.0,
+   "pct_63d": 3.637
   },
   "todas": {
-   "n_fundos": 2415.0,
-   "pl": 3304359677289.0,
-   "liquido": -2758602140.0,
-   "liq_5d": -14141878807.0,
-   "pct_5d": -0.478,
-   "liq_21d": -53486053305.0,
-   "pct_21d": -1.733,
-   "liq_63d": -60689232851.0,
-   "pct_63d": -1.963
+   "n_fundos": 2413.0,
+   "pl": 3322920553299.0,
+   "liquido": -1254786677.0,
+   "liq_5d": -13229855695.0,
+   "pct_5d": -0.444,
+   "liq_21d": -56328323762.0,
+   "pct_21d": -1.818,
+   "liq_63d": -66323724629.0,
+   "pct_63d": -2.129
   }
  },
  "maiores_resgates_21d": [
-  {
-   "cnpj": "07.408.525/0001-00",
-   "nome": "BB TOP RENDA FIXA INSTITUIÇÕES FINANCEIRAS FIF CRÉDITO PRIVADO LONGO PRAZO RESPONSABILIDADE LIMITADA",
-   "gestor": "BB GESTAO DE RECURSOS DTVM S.A",
-   "classe": "credito_privado",
-   "pl": 60573085242.35,
-   "liq_21d": -1953244637.04,
-   "pct_21d": -3.158
-  },
   {
    "cnpj": "67.089.933/0001-78",
    "nome": "PS SIGMA FUNDO INCENTIVADO DE INVESTIMENTO FINANCEIRO EM INFRAESTRUTURA RENDA FIXA",
    "gestor": "BTG PACTUAL GESTÃO E CONSULTORIA DE INVESTIMENTOS LTDA",
    "classe": "incentivado_infra",
-   "pl": 195800447.94,
-   "liq_21d": -1568528347.81,
-   "pct_21d": -89.193
+   "pl": 195801401.21,
+   "liq_21d": -1586813859.4,
+   "pct_21d": -89.203
   },
   {
    "cnpj": "10.264.255/0001-15",
    "nome": "ITAÚ RENDA FIXA CRÉDITO PRIVADO DIFERENCIADO FIF RESP LIMITADA",
    "gestor": "ITAU UNIBANCO ASSET MANAGEMENT LTDA",
    "classe": "credito_privado",
-   "pl": 39579471459.05,
-   "liq_21d": -1494284066.65,
-   "pct_21d": -3.686
-  },
-  {
-   "cnpj": "27.580.008/0001-20",
-   "nome": "BB CORAL FUNDO DE INVESTIMENTO EM COTAS FIF RENDA FIXA LONGO PRAZO CRED PRIV RESPONSABILIDADE LTDA",
-   "gestor": "BB GESTAO DE RECURSOS DTVM S.A",
-   "classe": "credito_privado",
-   "pl": 380288274.08,
-   "liq_21d": -1424820029.59,
-   "pct_21d": -79.344
+   "pl": 39519788242.24,
+   "liq_21d": -1525734606.73,
+   "pct_21d": -3.766
   },
   {
    "cnpj": "64.203.379/0001-10",
    "nome": "ICATU VANGUARDA VEÍCULO ESPECIAL BANCÁRIO  FIF - CLASSE DE INVESTIMENTO RF CRED PRIV - RESP LIMITADA",
    "gestor": "ICATU VANGUARDA GESTÃO DE RECURSOS LTDA",
    "classe": "credito_privado",
-   "pl": 5154697076.12,
-   "liq_21d": -1367768708.0,
-   "pct_21d": -21.176
+   "pl": 5157226179.98,
+   "liq_21d": -1389968708.0,
+   "pct_21d": -21.435
   },
   {
    "cnpj": "23.215.008/0001-70",
    "nome": "CAIXA BRASIL MATRIZ FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA - RESPONSABILIDADE LIMITADA",
    "gestor": "CAIXA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
    "classe": "outros",
-   "pl": 7396392047.63,
-   "liq_21d": -1259687872.08,
-   "pct_21d": -14.699
-  },
-  {
-   "cnpj": "11.308.040/0001-11",
-   "nome": "FIF  - CLASSE DE INVESTIMENTO MULTIMERCADO SAFIRA CRÉDITO PRIVADO - RESP LIMITADA",
-   "gestor": "FUNDAÇÃO VALE DO RIO DOCE DE SEGURIDADE SOCIAL - VALIA",
-   "classe": "credito_privado",
-   "pl": 161711142.45,
-   "liq_21d": -1049990964.98,
-   "pct_21d": -89.383
-  },
-  {
-   "cnpj": "13.135.901/0001-32",
-   "nome": "MARTE FUNDO DE INVESTIMENTO FINANCEIRO CLASSE DE INVEST RENDA FIXA CRÉDITO PRIVADO RESP LIMITADA",
-   "gestor": "BANCO J. SAFRA S.A",
-   "classe": "credito_privado",
-   "pl": 54224545.97,
-   "liq_21d": -985219114.48,
-   "pct_21d": -95.706
+   "pl": 7384637956.39,
+   "liq_21d": -1271580406.08,
+   "pct_21d": -14.838
   },
   {
    "cnpj": "09.468.618/0001-55",
    "nome": "CAIXA MASTER PLUS 50 FIF RENDA FIXA REFERENCIADO DI LONGO PRAZO - RESPONSABILIDADE LIMITADA",
    "gestor": "CAIXA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
    "classe": "outros",
-   "pl": 74404492271.96,
-   "liq_21d": -967119978.07,
-   "pct_21d": -1.297
+   "pl": 74276892693.38,
+   "liq_21d": -1230945421.27,
+   "pct_21d": -1.648
   },
   {
-   "cnpj": "42.847.784/0001-38",
-   "nome": "BRASILPREV PLUS FIC FIF RENDA FIXA CRÉDITO PRIVADO RESPONSABILIDADE LIMITADA",
-   "gestor": "BRASILPREV SEGUROS E PREVIDÊNCIA S.A",
+   "cnpj": "58.378.060/0001-22",
+   "nome": "BRAM DEB INCENTIVADAS CDI 2412 FIF - CI RF INCENTIVADO DE INVESTIMENTO EM INFRA LP - RESP LIMITADA",
+   "gestor": "BANCO BRADESCO S.A.",
+   "classe": "incentivado_infra",
+   "pl": 2212934037.14,
+   "liq_21d": -1079807846.31,
+   "pct_21d": -33.1
+  },
+  {
+   "cnpj": "11.308.040/0001-11",
+   "nome": "FIF  - CLASSE DE INVESTIMENTO MULTIMERCADO SAFIRA CRÉDITO PRIVADO - RESP LIMITADA",
+   "gestor": "FUNDAÇÃO VALE DO RIO DOCE DE SEGURIDADE SOCIAL - VALIA",
    "classe": "credito_privado",
-   "pl": 36843794923.8,
-   "liq_21d": -960832293.74,
-   "pct_21d": -2.565
+   "pl": 161910171.65,
+   "liq_21d": -1049990964.98,
+   "pct_21d": -89.028
+  },
+  {
+   "cnpj": "54.829.603/0001-20",
+   "nome": "BRADESCO DEBÊNTURES INCENTIVADAS CDI II FIF CIC RF INCENTIVADO DE INV EM INFRA LP RESP LIMITADA",
+   "gestor": "BANCO BRADESCO S.A.",
+   "classe": "incentivado_infra",
+   "pl": 9341024956.26,
+   "liq_21d": -1013370062.1,
+   "pct_21d": -9.892
+  },
+  {
+   "cnpj": "27.580.008/0001-20",
+   "nome": "BB CORAL FUNDO DE INVESTIMENTO EM COTAS FIF RENDA FIXA LONGO PRAZO CRED PRIV RESPONSABILIDADE LTDA",
+   "gestor": "BB GESTAO DE RECURSOS DTVM S.A",
+   "classe": "credito_privado",
+   "pl": 114633039.77,
+   "liq_21d": -1000430025.61,
+   "pct_21d": -90.42
+  },
+  {
+   "cnpj": "13.135.901/0001-32",
+   "nome": "MARTE FUNDO DE INVESTIMENTO FINANCEIRO CLASSE DE INVEST RENDA FIXA CRÉDITO PRIVADO RESP LIMITADA",
+   "gestor": "BANCO J. SAFRA S.A",
+   "classe": "credito_privado",
+   "pl": 54253381.86,
+   "liq_21d": -985219114.48,
+   "pct_21d": -95.658
   }
  ],
- "alertas_ativos": 406,
- "fundos_em_alerta": 294,
+ "alertas_ativos": 401,
+ "fundos_em_alerta": 295,
  "diagnostico": {
   "erros": [],
   "universo": {
-   "fundos": 2524,
+   "fundos": 2525,
    "por_origem": {
-    "filtro_nome": 2299,
+    "filtro_nome": 2300,
     "cda": 341
    },
    "por_classe": {
-    "incentivado_infra": 1300,
-    "credito_privado": 1175,
+    "incentivado_infra": 1299,
+    "credito_privado": 1177,
     "outros": 49
    },
    "descartados_fidc_fii_fip": 0
@@ -192,9 +192,9 @@
    },
    {
     "mes": "202611",
-    "linhas_cnpj_data": 478526,
-    "linhas_brutas": 486779,
-    "fundos": 25526,
+    "linhas_cnpj_data": 478587,
+    "linhas_brutas": 486901,
+    "fundos": 25528,
     "datas": [
      "2026-11-02",
      "2026-11-30"
@@ -202,12 +202,12 @@
    },
    {
     "mes": "202612",
-    "linhas_cnpj_data": 298365,
-    "linhas_brutas": 303693,
-    "fundos": 25306,
+    "linhas_cnpj_data": 324353,
+    "linhas_brutas": 330159,
+    "fundos": 25316,
     "datas": [
      "2026-12-01",
-     "2026-12-17"
+     "2026-12-18"
     ]
    }
   ],
@@ -215,14 +215,14 @@
    "202611",
    "202612"
   ],
-  "linhas_lidas": 2405789,
-  "linhas_universo": 232072,
-  "linhas_gravadas": 77619,
-  "descartadas_fora_universo": 2136252,
-  "dias_uteis_no_calendario": 94,
-  "arquivos_diarios_gravados": 31,
+  "linhas_lidas": 2432377,
+  "linhas_universo": 234387,
+  "linhas_gravadas": 80099,
+  "descartadas_fora_universo": 2159909,
+  "dias_uteis_no_calendario": 95,
+  "arquivos_diarios_gravados": 32,
   "cda_usada": "2026-11.csv",
-  "fundos_com_informe": 2520,
+  "fundos_com_informe": 2521,
   "fundos_sem_informe": 4,
   "amostra_sem_informe": [
    "45.064.129/0001-00",
@@ -231,8 +231,8 @@
    "68.009.155/0001-22"
   ],
   "n_fundos_sem_cadastro": 0,
-  "data_mais_recente": "2026-12-16",
-  "fundos_na_data_mais_recente": 2415,
+  "data_mais_recente": "2026-12-17",
+  "fundos_na_data_mais_recente": 2413,
   "cortes": {
    "resgate_5d_pct": 5.0,
    "resgate_21d_pct": 10.0,
