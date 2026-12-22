@@ -1,17 +1,17 @@
 {
  "data_referencia": "2026-12-22",
- "gerado_em": "2026-12-22T00:36:37-03:00",
+ "gerado_em": "2026-12-22T16:56:01-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 23
+   "fitch": 19
   },
   "por_acao": {
    "afirmacao": 10,
    "atribuicao": 3,
    "elevacao": 1,
    "rebaixamento": 2,
-   "relatorio": 6,
+   "relatorio": 2,
    "retirada": 1
   },
   "base_total": 188,
@@ -108,11 +108,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 23,
-    "validos": 23,
+    "lidos": 19,
+    "validos": 19,
     "novos_na_base": 0,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 475,
+     "fora_do_brasil_e_fora_do_universo": 479,
      "slug_sem_data": 2
     },
     "erros": [],
@@ -133,40 +133,6 @@
     {
      "emissor_painel": "MRS LOGÍSTICA S/A",
      "codigos": "MRSAA1;MRSAA2;MRSAA3;MRSAA4;MRSAB1;MRSAB2;MRSAB3;MRSAC1;MRSAC2",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-17",
-   "entidade": "ITAUSA SA",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/itausa-sa-17-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "ITAUSA S/A",
-     "codigos": "ITSA17;ITSA18",
-     "tipo_match": "exato",
-     "score": 100
-    }
-   ]
-  },
-  {
-   "agencia": "fitch",
-   "data": "2026-12-17",
-   "entidade": "VIBRA ENERGIA SA",
-   "acao": "relatorio",
-   "nota_nova": null,
-   "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026",
-   "casamentos": [
-    {
-     "emissor_painel": "VIBRA ENERGIA S.A",
-     "codigos": "VBBR16;VBBR17;VBBR18;VBBR26;VBBRA0;VBBRA1",
      "tipo_match": "exato",
      "score": 100
     }
