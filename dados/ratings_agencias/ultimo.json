@@ -1,36 +1,35 @@
 {
  "data_referencia": "2026-12-22",
- "gerado_em": "2026-12-22T16:56:01-03:00",
+ "gerado_em": "2026-12-22T23:59:25-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
    "fitch": 19
   },
   "por_acao": {
-   "afirmacao": 10,
-   "atribuicao": 3,
+   "afirmacao": 11,
+   "atribuicao": 2,
    "elevacao": 1,
    "rebaixamento": 2,
-   "relatorio": 2,
-   "retirada": 1
+   "relatorio": 3
   },
-  "base_total": 188,
+  "base_total": 194,
   "base_por_agencia": {
-   "fitch": 186,
+   "fitch": 192,
    "sp": 2
   },
   "base_por_acao": {
-   "afirmacao": 65,
+   "afirmacao": 68,
    "atribuicao": 24,
    "elevacao": 6,
    "em_revisao": 4,
    "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
-   "rebaixamento": 19,
-   "relatorio": 57,
+   "rebaixamento": 20,
+   "relatorio": 59,
    "retirada": 6
   },
-  "universo_linhas": 35
+  "universo_linhas": 38
  },
  "diagnostico": {
   "universo_nomes": 480,
@@ -110,7 +109,7 @@
     ],
     "lidos": 19,
     "validos": 19,
-    "novos_na_base": 0,
+    "novos_na_base": 6,
     "descartados": {
      "fora_do_brasil_e_fora_do_universo": 479,
      "slug_sem_data": 2
@@ -123,18 +122,52 @@
  "acoes_casadas_no_run": [
   {
    "agencia": "fitch",
-   "data": "2026-12-17",
-   "entidade": "MRS LOGISTICA SA",
+   "data": "2026-12-22",
+   "entidade": "DEXCO SA",
    "acao": "relatorio",
    "nota_nova": null,
    "perspectiva": null,
-   "url": "https://www.fitchratings.com/research/corporate-finance/mrs-logistica-sa-17-12-2026",
+   "url": "https://www.fitchratings.com/research/corporate-finance/dexco-sa-22-12-2026",
    "casamentos": [
     {
-     "emissor_painel": "MRS LOGÍSTICA S/A",
-     "codigos": "MRSAA1;MRSAA2;MRSAA3;MRSAA4;MRSAB1;MRSAB2;MRSAB3;MRSAC1;MRSAC2",
+     "emissor_painel": "DEXCO S.A",
+     "codigos": "CRA022006MY;DXCO13",
      "tipo_match": "exato",
      "score": 100
+    }
+   ]
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "CSN",
+   "acao": "rebaixamento",
+   "nota_nova": null,
+   "perspectiva": null,
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-csn-idrs-to-ccc-removes-rwn-22-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "CSN MINERACAO S.A.",
+     "codigos": "CMIN11;CMIN12;CMIN21;CMIN22",
+     "tipo_match": "fuzzy",
+     "score": 100.0
+    }
+   ]
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "VPORTS",
+   "acao": "afirmacao",
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-vports-ratings-its-debenture-issuances-at-aaa-bra-outlook-stable-22-12-2026",
+   "casamentos": [
+    {
+     "emissor_painel": "VPORTS AUTORIDADE PORTUARIA S/A",
+     "codigos": "CDES11;CDES12",
+     "tipo_match": "fuzzy",
+     "score": 100.0
     }
    ]
   }

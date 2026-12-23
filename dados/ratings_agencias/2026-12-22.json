@@ -1,0 +1,84 @@
+{
+ "data": "2026-12-22",
+ "n": 6,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "DEXCO SA",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "dexco sa",
+   "url": "https://www.fitchratings.com/research/corporate-finance/dexco-sa-22-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "EDTES 2ND",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch affirms edtes 2nd debentures issuance rating at aaa bra",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-affirms-edtes-2nd-debentures-issuance-rating-at-aaa-bra-22-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "CSN",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch downgrades csn idrs to ccc removes rwn",
+   "url": "https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-csn-idrs-to-ccc-removes-rwn-22-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "VPORTS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": "estavel",
+   "instrumento": "debentures",
+   "titulo": "fitch affirms vports ratings its debenture issuances at aaa bra outlook stable",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-vports-ratings-its-debenture-issuances-at-aaa-bra-outlook-stable-22-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "AGROLEND",
+   "escala": "nacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "agrolend rating report 2026",
+   "url": "https://www.fitchratings.com/research/pt/non-bank-financial-institutions/agrolend-rating-report-2026-22-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-22",
+   "entidade": "AT AAASF BRA",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch affirms at aaasf bra rating of diversified cris originated by caixa",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-affirms-at-aaasf-bra-rating-of-diversified-cris-originated-by-caixa-22-12-2026"
+  }
+ ]
+}

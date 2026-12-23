@@ -1,4 +1,7 @@
 agencia,data,entidade,acao,nota_anterior,nota_nova,perspectiva,codigos,emissor_painel,tipo_match,score,url
+fitch,2026-12-22,VPORTS,afirmacao,,,estavel,CDES11;CDES12,VPORTS AUTORIDADE PORTUARIA S/A,fuzzy,100.0,https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-vports-ratings-its-debenture-issuances-at-aaa-bra-outlook-stable-22-12-2026
+fitch,2026-12-22,CSN,rebaixamento,,,,CMIN11;CMIN12;CMIN21;CMIN22,CSN MINERACAO S.A.,fuzzy,100.0,https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-csn-idrs-to-ccc-removes-rwn-22-12-2026
+fitch,2026-12-22,DEXCO SA,relatorio,,,,CRA022006MY;DXCO13,DEXCO S.A,exato,100,https://www.fitchratings.com/research/corporate-finance/dexco-sa-22-12-2026
 fitch,2026-12-17,ITAUSA SA,relatorio,,,,ITSA17;ITSA18,ITAUSA S/A,exato,100,https://www.fitchratings.com/research/pt/non-bank-financial-institutions/itausa-sa-17-12-2026
 fitch,2026-12-17,VIBRA ENERGIA SA,relatorio,,,,VBBR16;VBBR17;VBBR18;VBBR26;VBBRA0;VBBRA1,VIBRA ENERGIA S.A,exato,100,https://www.fitchratings.com/research/corporate-finance/vibra-energia-sa-17-12-2026
 fitch,2026-12-17,MRS LOGISTICA SA,relatorio,,,,MRSAA1;MRSAA2;MRSAA3;MRSAA4;MRSAB1;MRSAB2;MRSAB3;MRSAC1;MRSAC2,MRS LOGÍSTICA S/A,exato,100,https://www.fitchratings.com/research/corporate-finance/mrs-logistica-sa-17-12-2026
