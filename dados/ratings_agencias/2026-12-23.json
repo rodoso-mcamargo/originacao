@@ -1,7 +1,20 @@
 {
  "data": "2026-12-23",
- "n": 1,
+ "n": 2,
  "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-23",
+   "entidade": "FARO IVS",
+   "escala": "nacional",
+   "acao": "afirmacao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch affirms faro ivs debentures at aa bra negative outlook",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-faro-ivs-debentures-at-aa-bra-negative-outlook-23-12-2026"
+  },
   {
    "agencia": "fitch",
    "data": "2026-12-23",
