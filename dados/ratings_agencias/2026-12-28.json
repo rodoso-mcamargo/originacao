@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-28",
+ "n": 2,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-28",
+   "entidade": "BTG PACTUAL HOLDING SA",
+   "escala": "internacional",
+   "acao": "relatorio",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "btg pactual holding sa",
+   "url": "https://www.fitchratings.com/research/banks/btg-pactual-holding-sa-28-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-28",
+   "entidade": "OPEAS 652ND CRI ISSUANCE IGUATEMI RISK",
+   "escala": "nacional",
+   "acao": "atribuicao",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "cri",
+   "titulo": "fitch assigns aaasf bra rating to opeas 652nd cri issuance iguatemi risk",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-assigns-aaasf-bra-rating-to-opeas-652nd-cri-issuance-iguatemi-risk-28-12-2026"
+  }
+ ]
+}

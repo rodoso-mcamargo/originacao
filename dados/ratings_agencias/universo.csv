@@ -1,4 +1,6 @@
 agencia,data,entidade,acao,nota_anterior,nota_nova,perspectiva,codigos,emissor_painel,tipo_match,score,url
+fitch,2026-12-28,OPEAS 652ND CRI ISSUANCE IGUATEMI RISK,atribuicao,,,,23J0019601,Iguatemi,fuzzy,100.0,https://www.fitchratings.com/research/pt/structured-finance/fitch-assigns-aaasf-bra-rating-to-opeas-652nd-cri-issuance-iguatemi-risk-28-12-2026
+fitch,2026-12-28,BTG PACTUAL HOLDING SA,relatorio,,,,BTGH18,BTG PACTUAL HOLDING S/A,exato,100,https://www.fitchratings.com/research/banks/btg-pactual-holding-sa-28-12-2026
 fitch,2026-12-22,VPORTS,afirmacao,,,estavel,CDES11;CDES12,VPORTS AUTORIDADE PORTUARIA S/A,fuzzy,100.0,https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-affirms-vports-ratings-its-debenture-issuances-at-aaa-bra-outlook-stable-22-12-2026
 fitch,2026-12-22,CSN,rebaixamento,,,,CMIN11;CMIN12;CMIN21;CMIN22,CSN MINERACAO S.A.,fuzzy,100.0,https://www.fitchratings.com/research/pt/corporate-finance/fitch-downgrades-csn-idrs-to-ccc-removes-rwn-22-12-2026
 fitch,2026-12-22,DEXCO SA,relatorio,,,,CRA022006MY;DXCO13,DEXCO S.A,exato,100,https://www.fitchratings.com/research/corporate-finance/dexco-sa-22-12-2026
