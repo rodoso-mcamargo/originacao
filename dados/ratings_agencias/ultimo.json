@@ -1,6 +1,6 @@
 {
- "data_referencia": "2026-12-28",
- "gerado_em": "2026-12-28T20:23:43-03:00",
+ "data_referencia": "2026-12-29",
+ "gerado_em": "2026-12-29T01:29:13-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
@@ -109,7 +109,7 @@
     ],
     "lidos": 21,
     "validos": 21,
-    "novos_na_base": 2,
+    "novos_na_base": 0,
     "descartados": {
      "fora_do_brasil_e_fora_do_universo": 477,
      "slug_sem_data": 2
