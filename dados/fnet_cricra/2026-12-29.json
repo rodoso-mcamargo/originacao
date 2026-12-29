@@ -1,0 +1,3 @@
+{"data": "2026-12-29", "fonte": "https://fnet.bmfbovespa.com.br/fnet/publico/pesquisarGerenciadorDocumentosDados", "documentos": [
+{"id_documento": 1422109, "data_entrega": "2026-12-29T00:08", "data_referencia": "2026-12-22", "securitizadora": "OPEA", "tipo_titulo": "CRI", "emissao": "650", "serie": "1", "series_extra": 1, "devedor_fnet": "Rede D'or", "mes_emissao": "2026-12", "isin": "BRRBRACIR671", "codigo": null, "categoria": "Comunicado ao Mercado", "tipo": "Esclarecimentos de consulta B3 / CVM", "especie": null, "assunto": null, "status": "ativo", "versao": 1, "url": "https://fnet.bmfbovespa.com.br/fnet/publico/exibirDocumento?id=1422109", "match": "nenhum", "codigos_universo": null, "classe": null, "texto": null, "codigos_no_texto": null}
+]}
