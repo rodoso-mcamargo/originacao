@@ -1,30 +1,30 @@
 {
  "data_referencia": "2026-12-23",
- "gerado_em": "2026-12-26T01:02:31+00:00",
+ "gerado_em": "2026-12-29T03:35:06+00:00",
  "fonte": "CVM - informe diario de fundos (inf_diario_fi) e cadastro pos-175 (registro_fundo_classe)",
  "universo": 2529,
  "totais": {
   "credito_privado": {
-   "n_fundos": 1109.0,
-   "pl": 2554065162438.0,
-   "liquido": 611324287.0,
-   "liq_5d": -4486947888.0,
-   "pct_5d": -0.187,
-   "liq_21d": -21453206868.0,
-   "pct_21d": -0.866,
-   "liq_63d": -15842718341.0,
-   "pct_63d": -0.643
+   "n_fundos": 1110.0,
+   "pl": 2554229805123.0,
+   "liquido": 659055076.0,
+   "liq_5d": -4246708118.0,
+   "pct_5d": -0.177,
+   "liq_21d": -21202511246.0,
+   "pct_21d": -0.855,
+   "liq_63d": -15572341176.0,
+   "pct_63d": -0.632
   },
   "incentivado_infra": {
    "n_fundos": 1174.0,
-   "pl": 458152749712.0,
-   "liquido": -1415054723.0,
-   "liq_5d": -6802746019.0,
-   "pct_5d": -2.526,
-   "liq_21d": -24030619841.0,
-   "pct_21d": -7.795,
-   "liq_63d": -59868234418.0,
-   "pct_63d": -16.5
+   "pl": 458151011548.0,
+   "liquido": -1407506528.0,
+   "liq_5d": -6452370328.0,
+   "pct_5d": -2.396,
+   "liq_21d": -23680244151.0,
+   "pct_21d": -7.681,
+   "liq_63d": -59761931367.0,
+   "pct_63d": -16.471
   },
   "outros": {
    "n_fundos": 45.0,
@@ -38,15 +38,15 @@
    "pct_63d": 3.263
   },
   "todas": {
-   "n_fundos": 2328.0,
-   "pl": 3255405170204.0,
-   "liquido": -664407720.0,
-   "liq_5d": -12366765513.0,
-   "pct_5d": -0.427,
-   "liq_21d": -51606915322.0,
-   "pct_21d": -1.702,
-   "liq_63d": -68292794721.0,
-   "pct_63d": -2.236
+   "n_fundos": 2329.0,
+   "pl": 3255568074726.0,
+   "liquido": -609128736.0,
+   "liq_5d": -11776150053.0,
+   "pct_5d": -0.406,
+   "liq_21d": -51005844010.0,
+   "pct_21d": -1.682,
+   "liq_63d": -67916114505.0,
+   "pct_63d": -2.224
   }
  },
  "maiores_resgates_21d": [
@@ -141,8 +141,8 @@
    "pct_21d": -5.552
   }
  ],
- "alertas_ativos": 407,
- "fundos_em_alerta": 299,
+ "alertas_ativos": 397,
+ "fundos_em_alerta": 296,
  "diagnostico": {
   "erros": [],
   "universo": {
@@ -202,9 +202,9 @@
    },
    {
     "mes": "202612",
-    "linhas_cnpj_data": 422958,
-    "linhas_brutas": 430553,
-    "fundos": 25391,
+    "linhas_cnpj_data": 423184,
+    "linhas_brutas": 430773,
+    "fundos": 25393,
     "datas": [
      "2026-12-01",
      "2026-12-24"
@@ -215,10 +215,10 @@
    "202611",
    "202612"
   ],
-  "linhas_lidas": 2532794,
-  "linhas_universo": 244441,
-  "linhas_gravadas": 90108,
-  "descartadas_fora_universo": 2248560,
+  "linhas_lidas": 2533014,
+  "linhas_universo": 244442,
+  "linhas_gravadas": 90109,
+  "descartadas_fora_universo": 2248764,
   "dias_uteis_no_calendario": 99,
   "arquivos_diarios_gravados": 36,
   "cda_usada": "2026-11.csv",
@@ -232,7 +232,7 @@
   ],
   "n_fundos_sem_cadastro": 0,
   "data_mais_recente": "2026-12-23",
-  "fundos_na_data_mais_recente": 2328,
+  "fundos_na_data_mais_recente": 2329,
   "cortes": {
    "resgate_5d_pct": 5.0,
    "resgate_21d_pct": 10.0,
