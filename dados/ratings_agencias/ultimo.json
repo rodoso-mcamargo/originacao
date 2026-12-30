@@ -1,20 +1,20 @@
 {
  "data_referencia": "2026-12-30",
- "gerado_em": "2026-12-30T00:07:12-03:00",
+ "gerado_em": "2026-12-30T17:15:51-03:00",
  "desde": null,
  "contagens": {
   "por_agencia": {
-   "fitch": 14
+   "fitch": 16
   },
   "por_acao": {
    "afirmacao": 5,
    "atribuicao": 2,
-   "rebaixamento": 2,
+   "rebaixamento": 4,
    "relatorio": 5
   },
-  "base_total": 199,
+  "base_total": 201,
   "base_por_agencia": {
-   "fitch": 197,
+   "fitch": 199,
    "sp": 2
   },
   "base_por_acao": {
@@ -24,14 +24,14 @@
    "em_revisao": 4,
    "perspectiva_negativa": 3,
    "perspectiva_positiva": 4,
-   "rebaixamento": 20,
+   "rebaixamento": 22,
    "relatorio": 62,
    "retirada": 6
   },
   "universo_linhas": 41
  },
  "diagnostico": {
-  "universo_nomes": 480,
+  "universo_nomes": 479,
   "grupos": 0,
   "agencias": {
    "moodys_local": {
@@ -106,12 +106,11 @@
       "urls_research": 500
      }
     ],
-    "lidos": 14,
-    "validos": 14,
-    "novos_na_base": 0,
+    "lidos": 16,
+    "validos": 16,
+    "novos_na_base": 2,
     "descartados": {
-     "fora_do_brasil_e_fora_do_universo": 485,
-     "slug_sem_data": 1
+     "fora_do_brasil_e_fora_do_universo": 484
     },
     "erros": [],
     "fonte": "fitchratings.com"

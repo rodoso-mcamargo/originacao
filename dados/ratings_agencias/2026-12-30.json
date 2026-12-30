@@ -1,0 +1,32 @@
+{
+ "data": "2026-12-30",
+ "n": 2,
+ "acoes": [
+  {
+   "agencia": "fitch",
+   "data": "2026-12-30",
+   "entidade": "TUPIS 1ST",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": "debentures",
+   "titulo": "fitch downgrades tupis 1st debentures issuance to a bra negative outlook",
+   "url": "https://www.fitchratings.com/research/pt/infrastructure-project-finance/fitch-downgrades-tupis-1st-debentures-issuance-to-a-bra-negative-outlook-30-12-2026"
+  },
+  {
+   "agencia": "fitch",
+   "data": "2026-12-30",
+   "entidade": "TO CCCSF BRA RIZA CRIS",
+   "escala": "nacional",
+   "acao": "rebaixamento",
+   "nota_anterior": null,
+   "nota_nova": null,
+   "perspectiva": null,
+   "instrumento": null,
+   "titulo": "fitch downgrades to cccsf bra riza cris rating csn cimentos risk",
+   "url": "https://www.fitchratings.com/research/pt/structured-finance/fitch-downgrades-to-cccsf-bra-riza-cris-rating-csn-cimentos-risk-30-12-2026"
+  }
+ ]
+}
