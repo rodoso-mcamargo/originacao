@@ -254,6 +254,48 @@
     },
     {
       "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Tue, 29 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "JAC Motors pede recuperação judicial com R$ 239 milhões em dívidas",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b64152408e80a8196e09362bab&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fsafira-energia-entra-com-pedido-de-recuperacao-judicial%2f&c=16599545340925354458&mkt=pt-br",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
+      "data_publicacao": "Tue, 29 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Safira Energia entra com pedido de recuperação judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b64152408e80a8196e09362bab&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2feconomia%2fnegocios%2fsafira-energia-entra-com-pedido-de-recuperacao-judicial%2f&c=16599545340925354458&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b9f9a24774a46d5204ddd4ed11&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "consulta": "\"tutela cautelar\" \"recuperação judicial\"",
+      "data_publicacao": "Tue, 29 Dec 2026 16:00:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Corinthians entra com pedido de tutela cautelar e caminha para Recuperação Judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b9f9a24774a46d5204ddd4ed11&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fesportes%2ffutebol%2fcorinthians-entra-com-pedido-de-tutela-cautelar-e-caminha-para-recuperacao-judicial%2f&c=3627530611853848554&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b353ece6f66489fa3a31e55538137de&url=https%3a%2f%2fwww.estadao.com.br%2fem-alta%2fjornal-do-carro%2fjac-motors-no-brasil-pede-recuperacao-judicial-com-r-239-milhoes-em-dividas%2f&c=10776517537957449274&mkt=pt-br",
       "consulta": "\"pede recuperação judicial\"",
       "data_publicacao": "Tue, 29 Dec 2026 16:00:00 GMT",
@@ -815,7 +857,7 @@
     {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXpRbGJhSnJPcFNFbFN6d1g2UGEteVBBdzhFWXczcWVBMmhlNWlUSlZPb1RRY2NEUjZlTFlzN2hYdGhyZ0RZNXFubFlmOE1QWE50RWVLb2FLVEFYZndCejNlQmJPd0MyNDlyRFM0dFJvMVRSOG5Scy1KZkRRTGFfMQ?oc=5",
-      "consulta": "\"pede recuperação judicial\"",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
       "data_publicacao": "Wed, 23 Dec 2026 17:17:30 GMT",
       "empresa": null,
       "fonte": "noticia",
@@ -937,6 +979,20 @@
       "titulo": "Com dívida de R$ 983 milhões, sementeira pede recuperação judicial",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWsyMmU4YVhfV1NoSEtSZF9TVEVGRWlsU1BtSjl0X3pmeFJoREJaTWxSb0RTVzRsRkJqNEJpRDk3aU9SUVo1UFlGSGxCSklGeWszNjdTOGdnRnNJQkJSd3REb3Q2bFZjN0Etc0ZpSUdObC1menBYaWJ5bnNkVEhtRndsbWxZSHhWeWloWXIwMW1tdlNjZTUycExMQkYxZUNkdWVMVlZDeUZkZF9TT2VJSS1jT01BZw?oc=5",
       "veiculo": "Agrolink"
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fportal6.com.br%2f2026%2f12%2f23%2fdona-do-arroz-tio-jorge-empresa-de-anapolis-pede-recuperacao-judicial-com-dividas-declaradas-de-quase-r-1-bilhao%2f&c=16943879332144473692&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Wed, 23 Dec 2026 11:12:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Dona do arroz Tio Jorge, empresa de Anápolis pede recuperação judicial com dívidas declaradas de quase R$ 1 bilhão",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fportal6.com.br%2f2026%2f12%2f23%2fdona-do-arroz-tio-jorge-empresa-de-anapolis-pede-recuperacao-judicial-com-dividas-declaradas-de-quase-r-1-bilhao%2f&c=16943879332144473692&mkt=pt-br",
+      "veiculo": ""
     },
     {
       "buscador": "bing_news",
@@ -1062,6 +1118,20 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Grupo Santa Fé pede recuperação judicial em Goiás",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31411e9c804ac7a498d4474a9da008&url=https%3a%2f%2fwww.canalrural.com.br%2feconomia%2fgrupo-santa-fe-pede-recuperacao-judicial-em-goias%2f&c=9356381172531778514&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b64152408e80a8196e09362bab&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fnoticias%2fgrupo-santa-f%25C3%25A9-da-fam%25C3%25ADlia-merola-em-goi%25C3%25A1s-entra-com-pedido-de-recupera%25C3%25A7%25C3%25A3o-judicial%2far-AA2kd9Rx&c=5149202758609816486&mkt=pt-br",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
+      "data_publicacao": "Wed, 23 Dec 2026 09:17:30 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Grupo Santa Fé, da família Merola em Goiás, entra com pedido de recuperação judicial",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b64152408e80a8196e09362bab&url=https%3a%2f%2fwww.msn.com%2fpt-br%2fnoticias%2fnoticias%2fgrupo-santa-f%25C3%25A9-da-fam%25C3%25ADlia-merola-em-goi%25C3%25A1s-entra-com-pedido-de-recupera%25C3%25A7%25C3%25A3o-judicial%2far-AA2kd9Rx&c=5149202758609816486&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -1444,6 +1514,20 @@
     },
     {
       "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.goias246.com.br%2fnoticia%2f36358%2feconomia-e-empresas%2fdona-do-tio-jorge-pede-recuperacao-judicial-e-declara-divida-de-r-961-6-milhoes.html&c=10219443335787966301&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Tue, 22 Dec 2026 16:01:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Dona do Tio Jorge pede recuperação judicial e declara dívida de R$ 961,6 milhões",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.goias246.com.br%2fnoticia%2f36358%2feconomia-e-empresas%2fdona-do-tio-jorge-pede-recuperacao-judicial-e-declara-divida-de-r-961-6-milhoes.html&c=10219443335787966301&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
       "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b353ece6f66489fa3a31e55538137de&url=https%3a%2f%2fwww.goias246.com.br%2fnoticia%2f36358%2feconomia-e-empresas%2fdona-do-tio-jorge-pede-recuperacao-judicial-e-declara-divida-de-r-961-6-milhoes.html&c=10219443335787966301&mkt=pt-br",
       "consulta": "\"pede recuperação judicial\"",
       "data_publicacao": "Tue, 22 Dec 2026 16:01:00 GMT",
@@ -1599,7 +1683,7 @@
     {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnlQWDVQdWk3SHNpX2VXQ1RsNHdwSDhTc01ZMnVfMTl2amR1Tno5aGFlazlnRTdVSGJjN1ExVjZqWDBEbVpZNS1KemZlMUl3Vm5YU3dYbFp5S2hLSVFVZjYwRnpXdVFFRzVTSGlMckZfb2E0SFNUdVdDWmxBOXZjRGRSTVdmSW15dGxySFRVUDBYX1FvY3NRTXR3N3F2V2EwODdaazRMckNvX0kzZm1LUVE1VkdadUwwQlVhV0t3YXBaUXF1dFVz?oc=5",
-      "consulta": "\"pede recuperação judicial\"",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
       "data_publicacao": "Tue, 22 Dec 2026 13:47:00 GMT",
       "empresa": null,
       "fonte": "noticia",
@@ -1753,7 +1837,7 @@
     {
       "buscador": "google_news",
       "chave": "noticia:https://news.google.com/rss/articles/CBMitwFBVV95cUxOV1JScF8yMkpJVUw1MlY4SnJyNXduaXgtTUE4WmVjZ2lkd25laS12OFBZb0toM01iRE5qbFd2UkdwcGdnN09odl9seFFLNm01Y0lwc19lclhaUGpIT0Z3MEdXc05OSFY4Z2UwZlBEWHF4bHl5UFNPbmpOT25ROGgycmF1ZEluMTQ5TEVoUnUtaTNtX281b2xXWXZaMnRmTENWUXV6WmRLN2Mwd3dwb3RVbF95Q1lrd1k?oc=5",
-      "consulta": "\"pede recuperação judicial\"",
+      "consulta": "\"entra com pedido de recuperação judicial\"",
       "data_publicacao": "Tue, 22 Dec 2026 08:00:00 GMT",
       "empresa": null,
       "fonte": "noticia",
@@ -1804,6 +1888,20 @@
       "tipo": "noticia_rj_ou_cautelar",
       "titulo": "Casas Bahia: como será o pagamento aos funcionários na recuperação judicial",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ab1e075ff461aaeebe173a7a77b24&url=https%3a%2f%2fveja.abril.com.br%2feconomia%2fcasas-bahia-deve-a-funcionarios-veja-como-sera-o-pagamento-na-recuperacao-judicial%2f&c=18093598370419111233&mkt=pt-br",
+      "veiculo": ""
+    },
+    {
+      "buscador": "bing_news",
+      "chave": "noticia:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.brasil247.com%2fmidia%2fdiarios-associados-pede-recuperacao-judicial-e-justica-concede-protecao-contra-credores%2f&c=14811431156982999457&mkt=pt-br",
+      "consulta": "\"pede recuperação judicial\"",
+      "data_publicacao": "Tue, 22 Dec 2026 03:11:00 GMT",
+      "empresa": null,
+      "fonte": "noticia",
+      "novo": true,
+      "primeiro_visto": "2026-12-31",
+      "tipo": "noticia_rj_ou_cautelar",
+      "titulo": "Diários Associados pede recuperação judicial e Justiça concede proteção contra credores",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3693b514454ebdbc525b335b821c9c&url=https%3a%2f%2fwww.brasil247.com%2fmidia%2fdiarios-associados-pede-recuperacao-judicial-e-justica-concede-protecao-contra-credores%2f&c=14811431156982999457&mkt=pt-br",
       "veiculo": ""
     },
     {
@@ -7449,12 +7547,12 @@
       "veiculo": "O GLOBO"
     }
   ],
-  "gerado_em": "2026-12-30T17:25:14.949321+00:00",
+  "gerado_em": "2026-12-31T17:39:35.516346+00:00",
   "janela_dias": 30,
-  "novos_hoje": 13,
+  "novos_hoje": 7,
   "por_tipo": {
     "falencia": 6,
-    "noticia_rj_ou_cautelar": 516,
+    "noticia_rj_ou_cautelar": 523,
     "recuperacao_judicial": 10
   },
   "por_tribunal": {
@@ -7467,5 +7565,5 @@
     "TJPR": 2,
     "TJRN": 1
   },
-  "total": 532
+  "total": 539
 }
