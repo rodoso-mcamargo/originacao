@@ -2,13 +2,13 @@
  "fonte": "SND - debentures.com.br (ANBIMA/B3)",
  "urls": {
   "caracteristicas": "https://www.debentures.com.br/exploreosnd/consultaadados/emissoesdedebentures/caracteristicas_e.asp?Ativo=",
-  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=31/12/2026&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
+  "agenda": "https://www.debentures.com.br/exploreosnd/consultaadados/eventosfinanceiros/agenda_e.asp?emissor=&ativo=&evento=&dt_ini=01/01/2027&dt_fim=31/12/2070&dt_pgto_ini=&dt_pgto_fim="
  },
- "data_referencia": "2026-12-31",
- "gerado_em": "2026-12-31T17:27:18+00:00",
+ "data_referencia": "2027-01-01",
+ "gerado_em": "2027-01-01T17:39:34+00:00",
  "fonte_gerado_em": {
-  "caracteristicas": "2026-12-31T14:26:51",
-  "agenda": "2026-12-31T14:26:56"
+  "caracteristicas": "2027-01-01T14:39:08",
+  "agenda": "2027-01-01T14:39:13"
  },
  "universo_codigos": 1250,
  "universo_cnpjs": 379,
@@ -66,7 +66,7 @@
   {
    "cnpj_emissor": "21314559000166",
    "emissor": "MOVIDA PARTICIPACOES S/A",
-   "venc_0_24m": 3072525930.58,
+   "venc_0_24m": 3072880375.58,
    "pct_saldo_0_24m": 18.0,
    "saldo_estimado": false
   },
@@ -88,16 +88,16 @@
  "diagnostico": {
   "lidos": {
    "caracteristicas": 10206,
-   "agenda": 95144
+   "agenda": 95009
   },
   "gravados": {
    "caracteristicas": 2041,
-   "agenda": 30665,
+   "agenda": 30660,
    "vencimentos_emissor": 379
   },
   "descartados": {
    "caracteristicas_fora_do_universo": 8165,
-   "agenda_fora_do_universo": 64479,
+   "agenda_fora_do_universo": 64349,
    "motivo": "CNPJ do emissor sem papel em dados/ultimo.json, ou papel excluido do SND fora do painel",
    "codigos_do_universo_sem_snd": []
   },
