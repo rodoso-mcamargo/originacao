@@ -1,8 +1,8 @@
 {
  "fonte": "CVM dados abertos - oferta-distrib (Res. 160)",
  "url": "https://dados.cvm.gov.br/dados/OFERTA/DISTRIB/DADOS/oferta_distribuicao.zip",
- "data_referencia": "2027-01-01",
- "gerado_em": "2027-01-01T02:21:23+00:00",
+ "data_referencia": "2027-01-02",
+ "gerado_em": "2027-01-02T02:22:18+00:00",
  "janela_meses": 24,
  "ofertas_na_janela": 2421,
  "por_tipo": {
@@ -13,15 +13,15 @@
  "no_universo": 583,
  "volume_debentures_janela": 725040551073.95,
  "diagnostico": {
-  "lidos": 15848,
+  "lidos": 15847,
   "gravados": {
    "base": 2754,
-   "novas_ou_alteradas": 28,
+   "novas_ou_alteradas": 5,
    "primario_vs_secundario": 1234,
    "pvs_com_diferenca": 132
   },
   "descartados": {
-   "outro_valor_mobiliario": 11069,
+   "outro_valor_mobiliario": 11068,
    "fora_janela_24m": 2358
   },
   "erros": {},
@@ -30,8 +30,8 @@
    "status_head": 200,
    "origem": "download",
    "status": 200,
-   "bytes": 6017256,
-   "last_modified": "Thu, 31 Dec 2026 04:49:34 GMT"
+   "bytes": 6017124,
+   "last_modified": "Fri, 01 Jan 2027 04:46:35 GMT"
   }
  }
 }
