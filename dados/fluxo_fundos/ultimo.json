@@ -1,52 +1,52 @@
 {
- "data_referencia": "2026-12-29",
- "gerado_em": "2027-01-01T01:51:51+00:00",
+ "data_referencia": "2026-12-30",
+ "gerado_em": "2027-01-02T01:54:59+00:00",
  "fonte": "CVM - informe diario de fundos (inf_diario_fi) e cadastro pos-175 (registro_fundo_classe)",
- "universo": 2525,
+ "universo": 2528,
  "totais": {
   "credito_privado": {
-   "n_fundos": 1157.0,
-   "pl": 2611602911441.0,
-   "liquido": 2227905810.0,
-   "liq_5d": 3147830020.0,
-   "pct_5d": 0.129,
-   "liq_21d": -17122749856.0,
-   "pct_21d": -0.673,
-   "liq_63d": -17302552608.0,
-   "pct_63d": -0.685
+   "n_fundos": 1104.0,
+   "pl": 2578771513736.0,
+   "liquido": 11299653418.0,
+   "liq_5d": 12916991569.0,
+   "pct_5d": 0.537,
+   "liq_21d": 1088478902.0,
+   "pct_21d": 0.044,
+   "liq_63d": -8649353442.0,
+   "pct_63d": -0.348
   },
   "incentivado_infra": {
-   "n_fundos": 1242.0,
-   "pl": 484253947684.0,
-   "liquido": -367132219.0,
-   "liq_5d": -7083995986.0,
-   "pct_5d": -2.515,
-   "liq_21d": -26597270536.0,
-   "pct_21d": -8.204,
-   "liq_63d": -66520443728.0,
-   "pct_63d": -17.43
+   "n_fundos": 1148.0,
+   "pl": 456172723245.0,
+   "liquido": -332284683.0,
+   "liq_5d": -6726572624.0,
+   "pct_5d": -2.543,
+   "liq_21d": -23501329225.0,
+   "pct_21d": -7.697,
+   "liq_63d": -63273311866.0,
+   "pct_63d": -17.58
   },
   "outros": {
-   "n_fundos": 46.0,
-   "pl": 243305349287.0,
-   "liquido": -139648442.0,
-   "liq_5d": -378403310.0,
-   "pct_5d": -0.16,
-   "liq_21d": -4986998076.0,
-   "pct_21d": -2.039,
-   "liq_63d": 7501590428.0,
-   "pct_63d": 3.3
+   "n_fundos": 45.0,
+   "pl": 243278360352.0,
+   "liquido": -4713680.0,
+   "liq_5d": -358874298.0,
+   "pct_5d": -0.152,
+   "liq_21d": -3242712470.0,
+   "pct_21d": -1.335,
+   "liq_63d": 7736737703.0,
+   "pct_63d": 3.408
   },
   "todas": {
-   "n_fundos": 2445.0,
-   "pl": 3339162208412.0,
-   "liquido": 1721125150.0,
-   "liq_5d": -4314569275.0,
-   "pct_5d": -0.146,
-   "liq_21d": -48707018467.0,
-   "pct_21d": -1.564,
-   "liq_63d": -76321405908.0,
-   "pct_63d": -2.434
+   "n_fundos": 2297.0,
+   "pl": 3278222597333.0,
+   "liquido": 10962655055.0,
+   "liq_5d": 5831544648.0,
+   "pct_5d": 0.201,
+   "liq_21d": -25655562794.0,
+   "pct_21d": -0.847,
+   "liq_63d": -64185927605.0,
+   "pct_63d": -2.088
   }
  },
  "maiores_resgates_21d": [
@@ -55,105 +55,105 @@
    "nome": "ITAÚ RENDA FIXA CRÉDITO PRIVADO DIFERENCIADO FIF RESP LIMITADA",
    "gestor": "ITAU UNIBANCO ASSET MANAGEMENT LTDA",
    "classe": "credito_privado",
-   "pl": 39226046253.68,
-   "liq_21d": -1558795183.35,
-   "pct_21d": -3.864
-  },
-  {
-   "cnpj": "07.096.435/0001-20",
-   "nome": "ITAÚ HIGH GRADE RENDA FIXA CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FINANCEIRO RESP LIMITADA",
-   "gestor": "ITAU UNIBANCO ASSET MANAGEMENT LTDA",
-   "classe": "credito_privado",
-   "pl": 33990009756.29,
-   "liq_21d": -1324403680.74,
-   "pct_21d": -3.792
+   "pl": 39224786573.56,
+   "liq_21d": -1450497508.7,
+   "pct_21d": -3.605
   },
   {
    "cnpj": "58.378.060/0001-22",
    "nome": "BRAM DEB INCENTIVADAS CDI 2412 FIF - CI RF INCENTIVADO DE INVESTIMENTO EM INFRA LP - RESP LIMITADA",
    "gestor": "BANCO BRADESCO S.A.",
    "classe": "incentivado_infra",
-   "pl": 1816254350.88,
-   "liq_21d": -1301891282.41,
-   "pct_21d": -42.33
+   "pl": 1819903589.77,
+   "liq_21d": -1298480180.8,
+   "pct_21d": -42.212
   },
   {
    "cnpj": "23.215.008/0001-70",
    "nome": "CAIXA BRASIL MATRIZ FUNDO DE INVESTIMENTO FINANCEIRO RENDA FIXA - RESPONSABILIDADE LIMITADA",
    "gestor": "CAIXA DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
    "classe": "outros",
-   "pl": 7191434795.54,
-   "liq_21d": -1293862003.59,
-   "pct_21d": -15.398
+   "pl": 7095615854.03,
+   "liq_21d": -1239343420.6,
+   "pct_21d": -15.017
   },
   {
    "cnpj": "54.829.603/0001-20",
    "nome": "BRADESCO DEBÊNTURES INCENTIVADAS CDI II FIF CIC RF INCENTIVADO DE INV EM INFRA LP RESP LIMITADA",
    "gestor": "BANCO BRADESCO S.A.",
    "classe": "incentivado_infra",
-   "pl": 8775332257.9,
-   "liq_21d": -1276963997.75,
-   "pct_21d": -12.909
+   "pl": 8766285425.62,
+   "liq_21d": -1164150257.64,
+   "pct_21d": -11.898
+  },
+  {
+   "cnpj": "07.096.435/0001-20",
+   "nome": "ITAÚ HIGH GRADE RENDA FIXA CRÉDITO PRIVADO FUNDO DE INVESTIMENTO FINANCEIRO RESP LIMITADA",
+   "gestor": "ITAU UNIBANCO ASSET MANAGEMENT LTDA",
+   "classe": "credito_privado",
+   "pl": 34090420057.06,
+   "liq_21d": -1122877365.74,
+   "pct_21d": -3.224
   },
   {
    "cnpj": "11.308.040/0001-11",
    "nome": "FIF  - CLASSE DE INVESTIMENTO MULTIMERCADO SAFIRA CRÉDITO PRIVADO - RESP LIMITADA",
    "gestor": "FUNDAÇÃO VALE DO RIO DOCE DE SEGURIDADE SOCIAL - VALIA",
    "classe": "credito_privado",
-   "pl": 100591567.98,
+   "pl": 100939114.95,
    "liq_21d": -1112515201.79,
-   "pct_21d": -92.137
-  },
-  {
-   "cnpj": "64.203.379/0001-10",
-   "nome": "ICATU VANGUARDA VEÍCULO ESPECIAL BANCÁRIO  FIF - CLASSE DE INVESTIMENTO RF CRED PRIV - RESP LIMITADA",
-   "gestor": "ICATU VANGUARDA GESTÃO DE RECURSOS LTDA",
-   "classe": "credito_privado",
-   "pl": 5061926927.82,
-   "liq_21d": -1088036660.0,
-   "pct_21d": -17.858
+   "pct_21d": -92.102
   },
   {
    "cnpj": "13.135.901/0001-32",
    "nome": "MARTE FUNDO DE INVESTIMENTO FINANCEIRO CLASSE DE INVEST RENDA FIXA CRÉDITO PRIVADO RESP LIMITADA",
    "gestor": "BANCO J. SAFRA S.A",
    "classe": "credito_privado",
-   "pl": 113480340.54,
-   "liq_21d": -925720328.94,
-   "pct_21d": -89.578
-  },
-  {
-   "cnpj": "03.298.200/0001-60",
-   "nome": "BB RENDA FIXA LONGO PRAZO CORPORATE FIC FIF CRÉDITO PRIVADO RESPONSABILIDADE LIMITADA",
-   "gestor": "BB GESTAO DE RECURSOS DTVM S.A",
-   "classe": "credito_privado",
-   "pl": 11973550246.94,
-   "liq_21d": -912697888.08,
-   "pct_21d": -7.155
+   "pl": 112836620.23,
+   "liq_21d": -919733944.13,
+   "pct_21d": -89.535
   },
   {
    "cnpj": "10.583.909/0001-73",
    "nome": "BRADESCO MASTER FI FINANCEIRO - CI RF CRED PRIV - RESP LIMITADA",
    "gestor": "BANCO BRADESCO S.A.",
    "classe": "credito_privado",
-   "pl": 105068184611.61,
-   "liq_21d": -888950713.46,
-   "pct_21d": -0.848
+   "pl": 105105269636.3,
+   "liq_21d": -878943558.43,
+   "pct_21d": -0.838
+  },
+  {
+   "cnpj": "42.847.784/0001-38",
+   "nome": "BRASILPREV PLUS FIC FIF RENDA FIXA CRÉDITO PRIVADO RESPONSABILIDADE LIMITADA",
+   "gestor": "BRASILPREV SEGUROS E PREVIDÊNCIA S.A",
+   "classe": "credito_privado",
+   "pl": 36703026327.94,
+   "liq_21d": -834402960.5,
+   "pct_21d": -2.244
+  },
+  {
+   "cnpj": "57.623.403/0001-04",
+   "nome": "CLASSE A DE COTAS RENDA FIXA CRÉDITO PRIVADO RESPONSABILIDADE LIMITADA DO DUMONT FI FINANCEIRO",
+   "gestor": "BTG PACTUAL ASSET MANAGEMENT S/A DTVM",
+   "classe": "credito_privado",
+   "pl": 201970777.71,
+   "liq_21d": -777382688.77,
+   "pct_21d": -79.966
   }
  ],
- "alertas_ativos": 407,
- "fundos_em_alerta": 309,
+ "alertas_ativos": 371,
+ "fundos_em_alerta": 270,
  "diagnostico": {
   "erros": [],
   "universo": {
-   "fundos": 2525,
+   "fundos": 2528,
    "por_origem": {
-    "filtro_nome": 2301,
+    "filtro_nome": 2305,
     "cda": 341
    },
    "por_classe": {
-    "incentivado_infra": 1289,
-    "credito_privado": 1186,
+    "incentivado_infra": 1291,
+    "credito_privado": 1187,
     "outros": 50
    },
    "descartados_fidc_fii_fip": 0
@@ -192,12 +192,12 @@
    },
    {
     "mes": "202612",
-    "linhas_cnpj_data": 499302,
-    "linhas_brutas": 508436,
-    "fundos": 25429,
+    "linhas_cnpj_data": 522222,
+    "linhas_brutas": 531729,
+    "fundos": 25445,
     "datas": [
      "2026-12-01",
-     "2026-12-30"
+     "2026-12-31"
     ]
    }
   ],
@@ -205,14 +205,14 @@
    "202611",
    "202612"
   ],
-  "linhas_lidas": 2072496,
-  "linhas_universo": 200518,
-  "linhas_gravadas": 97394,
-  "descartadas_fora_universo": 1838027,
-  "dias_uteis_no_calendario": 81,
-  "arquivos_diarios_gravados": 39,
+  "linhas_lidas": 2095789,
+  "linhas_universo": 203074,
+  "linhas_gravadas": 99865,
+  "descartadas_fora_universo": 1858391,
+  "dias_uteis_no_calendario": 82,
+  "arquivos_diarios_gravados": 40,
   "cda_usada": "2026-11.csv",
-  "fundos_com_informe": 2521,
+  "fundos_com_informe": 2524,
   "fundos_sem_informe": 4,
   "amostra_sem_informe": [
    "45.064.129/0001-00",
@@ -221,8 +221,8 @@
    "68.009.155/0001-22"
   ],
   "n_fundos_sem_cadastro": 0,
-  "data_mais_recente": "2026-12-29",
-  "fundos_na_data_mais_recente": 2445,
+  "data_mais_recente": "2026-12-30",
+  "fundos_na_data_mais_recente": 2297,
   "cortes": {
    "resgate_5d_pct": 5.0,
    "resgate_21d_pct": 10.0,
